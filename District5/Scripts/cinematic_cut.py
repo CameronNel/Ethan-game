@@ -159,6 +159,7 @@ def smoke(im, zt, sh, pos, rot, lens, t):
 
 
 SMOKE = dict(dawn=(.62, .60, .66), market=(.80, .78, .76), canal=(.80, .78, .75), rain=(.42, .42, .42), gate=(.62, .70, .82), run=(.52, .62, .76), dusk=(.30, .27, .27), finale=(.20, .17, .16))      # blue, green, red
+LIFT = dict(run=.86, rain=.90, dusk=.94, finale=.90)                      # brighter mid-tones where the foreground is in shade
 TITLE = title(); GLOW = cv2.GaussianBlur(TITLE, (0, 0), 14 * W / 1920); sm = lambda x: (lambda t: t * t * (3 - 2 * t))(min(1.0, max(0.0, x))); out = A[2]
 cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-'] + (['-i', arg('--audio')] if arg('--audio') else []) + ['-c:v', 'libx264', '-preset', 'slow', '-crf', arg('--crf', '19'), '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-movflags', '+faststart'] + (['-c:a', 'aac', '-b:a', '256k', '-shortest'] if arg('--audio') else []) + [out]
 pipe = subprocess.Popen(cmd, stdin=subprocess.PIPE); total = 0; worst = {}
@@ -169,7 +170,7 @@ for sh in [s for s in SHOTS if s['name'] in want]:
         if '--test' in A and u > K[-1]['u']: break
         P_, R_ = basis(sh, u); im, ho, zt = between(K, u, P_, R_); im = smoke(im, zt, sh, P_, R_, sh['lens'], n / FPS); worst[sh['name']] = max(worst.get(sh['name'], 0), ho); t = n / FPS; cy, cx = im.shape[0] // 50, im.shape[1] // 50; im = cv2.resize(im[cy:-cy, cx:-cx], (W, H), interpolation=cv2.INTER_CUBIC); im = im + .35 * (im - cv2.GaussianBlur(im, (0, 0), 1.3))
         if sh['weather'] == 'Rain': im = rainfall(im, t)
-        im = im.clip(0, 1); y = im.mean(2, keepdims=True); im = im + (np.array((.012, .002, -.004), np.float32) * (1 - y) + np.array((-.014, .004, .016), np.float32) * y); im = (im + .10 * (im - .5) * (1 - abs(2 * im - 1))) * VIG           # cool shadows, warm lights, a touch of contrast
+        im = im.clip(0, 1) ** LIFT.get(sh['name'], 1.0); y = im.mean(2, keepdims=True); im = im + (np.array((.012, .002, -.004), np.float32) * (1 - y) + np.array((-.014, .004, .016), np.float32) * y); im = (im + .10 * (im - .5) * (1 - abs(2 * im - 1))) * VIG           # cool shadows, warm lights, a touch of contrast
         if sh['name'] == 'finale':
             a = sm((u * sh['beats'] - 5.9) / 1.6); g = .55 + .45 * sm((u * sh['beats'] - 5.9) / 5); im = im * (1 - .28 * a) + GLOW[..., None] * a * .55 * np.array((.32, .62, 1.0), np.float32); q = (TITLE * a)[..., None] * (.9 + .1 * g); im = im * (1 - q) + q * np.array((.70, .88, .98), np.float32)
         im = im + (GR[n % 8] * .011)[..., None]; k = sm(t / 1.4) * (1 - sm((t - (b0 * BEAT - 1.3)) / 1.25)); edge = min(n - f0, f1 - 1 - n)
