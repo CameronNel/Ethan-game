@@ -1,6 +1,7 @@
 """Films one camera of Data/cameras.json through the 24-hour day, picture by picture. Pictures already there are skipped, so a stopped run can go on.
 python render_cycle.py outdir camera [--weather Sunny|Cloudy|Rain|Windy --from 0 --to 1440 --step 10 --res 960x540 --spp 12]
-then: ffmpeg -framerate 24 -pattern_type glob -i 'outdir/*.jpg' -c:v libx264 -crf 18 -pix_fmt yuv420p day.mp4       (--from, --to and --step count minutes of the day)"""
+then: ffmpeg -framerate 12 -pattern_type glob -i 'outdir/*.jpg' -vf minterpolate=fps=24:mi_mode=blend -c:v libx264 -crf 18 -pix_fmt yuv420p day.mp4
+--from, --to and --step count minutes of the day. Renders/day_cycle.mp4 was made with: roofs_golden --step 10 --spp 6"""
 import sys, os, json, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bpy
