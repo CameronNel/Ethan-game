@@ -53,8 +53,9 @@ def tex(name, src, tint='ffffff', var=1.0, grime=1.0, nstr=1.0, rough=0.0, tile=
     g.set(bs, 'Base Color', k.outputs[0]); g.set(bs, 'Roughness', k.outputs[1]); g.set(bs, 'Metallic', k.outputs[2])
     g.set(bs, 'Normal', g.node('ShaderNodeNormalMap', {'uv_map': 'UVMap'}, Strength=nstr, Color=t('N', True)).outputs[0])
     if emit:
-        fr = g.node('ShaderNodeLayerWeight', Blend=.35).outputs[1]
-        g.set(bs, 'Emission Color', lin(emit[0])); g.set(bs, 'Emission Strength', g.math('MULTIPLY', g.math('ADD', g.math('POWER', fr, 1.5), .12), emit[1]))
+        # only the red veins glow, so the mineral body stays grey (locked in the brief)
+        c = g.node('ShaderNodeSeparateColor', Color=t('BC')); vein = g.math('MINIMUM', g.math('MAXIMUM', g.math('MULTIPLY', g.math('SUBTRACT', g.math('SUBTRACT', c.outputs[0], c.outputs[1]), .03), 12.0), 0.0), 1.0)
+        g.set(bs, 'Emission Color', lin(emit[0])); g.set(bs, 'Emission Strength', g.math('MULTIPLY', vein, emit[1]))
     m.diffuse_color = lin(tint)
     INFO[name] = dict(texture=src, tint=tint, emissive=emit)
     return m
@@ -88,7 +89,7 @@ tex('IronPlate', 'IronPlate', 'c4b3a8', grime=.6); tex('Iron', 'Iron', grime=.4)
 tex('Brass', 'Brass', grime=.5); tex('Copper', 'Copper', grime=.5)
 tex('Fabric', 'Fabric', grime=.4); tex('Fabric_Red', 'Fabric', 'a5503f', grime=.4); tex('Fabric_Green', 'Fabric', '76805c', grime=.4); tex('Fabric_Ochre', 'Fabric', 'cf9a4f', grime=.4)
 tex('Fabric_Blue', 'Fabric', '71879c', grime=.4); tex('Hull_Canvas', 'Fabric', 'b9ad98', grime=.3); tex('Leather', 'Fabric', '6d4630', grime=.4, rough=-.35)
-tex('Crystal', 'Crystal', grime=0, var=.3, emit=('ff2a1c', 2.2))
+tex('Crystal', 'Crystal', 'a4a8ac', grime=0, var=.3, emit=('ff1408', 1.1))
 
 
 # ---- special surfaces
@@ -144,7 +145,7 @@ def pipewater(g, bs, out, oi, pt):
 
 plain('Water', '33524e', .06, alpha=1, build=water, ior=1.33); INFO['Water']['translucent'] = True
 plain('PipeWater', 'a3c4c6', .04, var=.1, emit=('7fb0b8', .1), alpha=1, build=pipewater)
-plain('Flame', 'ff9a3c', .5, emit=('ff8a2a', 14)); plain('LampGlow', 'ffd08a', .3, emit=('ffb050', 9)); plain('CrystalAura', 'ff3a28', .4, emit=('ff2412', 5)); plain('Ember', '7a2a10', .9, emit=('ff4a10', 3))
+plain('Flame', 'ff9a3c', .5, emit=('ff8a2a', 14)); plain('LampGlow', 'ffd08a', .3, emit=('ffb050', 9)); plain('CrystalAura', '8a1a12', .4, emit=('ff1408', 1.4)); plain('Ember', '7a2a10', .9, emit=('ff4a10', 3))
 plain('SignGold', 'd2a24c', .35, .8); plain('SignCream', 'eadfbf', .7); plain('SignRed', '8c2c20', .6); plain('Black', '1b1a19', .6); plain('Soot', '14110f', .95)
 plain('Paper', 'e2d3ac', .9); plain('Wax', 'efe0bd', .5); plain('Terracotta', 'a75f3e', .85); plain('Ceramic', 'cfc5b0', .35); plain('CeramicBlue', '54758c', .3); plain('Bread', 'b87a3c', .85)
 plain('Soil', '3d2c1d', 1); plain('Leaf_Green', '5d7238', .7, var=1.1); plain('Leaf_Rust', 'a35f2c', .7, var=1.1); plain('Leaf_Plum', '5f3a4a', .7, var=1.1); plain('Petal_Red', 'b8392b', .7); plain('Petal_Cream', 'efe0b0', .7)

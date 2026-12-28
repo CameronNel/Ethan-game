@@ -82,6 +82,8 @@ def _master(name, textured, blend):
     else:
         for k, d, pr in (('Roughness', .6, P.MP_ROUGHNESS), ('Metallic', 0.0, P.MP_METALLIC)): MEL.connect_material_property(E(unreal.MaterialExpressionScalarParameter, -400, 100 if k == 'Metallic' else 0, parameter_name=k, default_value=d), '', pr)
     em = mul(glow, '', gs, '', -600, 500)
+    if textured == 'full':                                                  # crystal: only the red veins of the grey texture glow
+        sub = E(unreal.MaterialExpressionSubtract, -800, 700); MEL.connect_material_expressions(S['BC'], 'R', sub, 'A'); MEL.connect_material_expressions(S['BC'], 'G', sub, 'B'); less = E(unreal.MaterialExpressionSubtract, -720, 700, const_b=.03); MEL.connect_material_expressions(sub, '', less, 'A'); twelve = E(unreal.MaterialExpressionConstant, -800, 800, r=12.0); sat = E(unreal.MaterialExpressionSaturate, -500, 700); MEL.connect_material_expressions(mul(less, '', twelve, '', -650, 700), '', sat, ''); em = mul(em, '', sat, '', -400, 600)
     if textured == 'baked': em = mul(em, '', S['BC'], 'RGB', -400, 500)
     MEL.connect_material_property(em, '', P.MP_EMISSIVE_COLOR)
     if blend != 'opaque':

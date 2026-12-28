@@ -206,10 +206,10 @@
  },
  "Crystal": {
   "texture": "Crystal",
-  "tint": "ffffff",
+  "tint": "a4a8ac",
   "emissive": [
-   "ff2a1c",
-   2.2
+   "ff1408",
+   1.1
   ]
  },
  "Glass_Lit": {
@@ -281,12 +281,12 @@
   "translucent": false
  },
  "CrystalAura": {
-  "color": "ff3a28",
+  "color": "8a1a12",
   "roughness": 0.4,
   "metallic": 0,
   "emissive": [
-   "ff2412",
-   5
+   "ff1408",
+   1.4
   ],
   "translucent": false
  },

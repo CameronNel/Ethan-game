@@ -36,7 +36,7 @@ Read [START_HERE.md](START_HERE.md) for the layout of this folder and [README.md
 | Clinic | `STATE_Clinic_Intact` | `STATE_Clinic_Devastated` |
 | Rooftop bunkers | `STATE_Bunkers_Construction` | `STATE_Bunkers_Finished` |
 
-**Materials.** Red crystal glow, lit windows and flames use the `Glow` and `GlowStrength` parameters. Vertex colour red is grime and green is a small shade change from stone to stone.
+**Materials.** Red crystal glow, lit windows and flames use the `Glow` and `GlowStrength` parameters. On crystals only the red veins glow; the body stays grey. Vertex colour red is grime and green is a small shade change from stone to stone.
 
 ## Requirements
 
