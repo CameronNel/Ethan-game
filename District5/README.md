@@ -15,7 +15,7 @@ Environment for Chapter 1, made in Blender 5.3.1 for Unreal Engine 5.6. New here
 
 ![Main street at night](Renders/street_night.jpg)
 
-[Watch the 24-hour day](Renders/day_cycle.mp4) · [All pictures](Renders)
+[Watch the cinematic](Renders/cinematic.mp4) · [Watch the 24-hour day](Renders/day_cycle.mp4) · [All pictures](Renders)
 
 ![Route map](Renders/route_map.png)
 

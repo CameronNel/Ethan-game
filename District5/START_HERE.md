@@ -21,7 +21,7 @@ District 5 is a 500 × 500 m map built entirely in Blender. It has **not been op
 
 **The four 24h scenes are animated.** Drag the timeline: one frame is one minute of the day, so frame 0 is midnight and frame 720 is noon. Sun, moon, stars, lamps and windows all follow it. Press play and a whole day passes in 60 seconds.
 
-To see it without Blender, open `Renders/day_cycle.mp4`.
+To see it without Blender, open `Renders/day_cycle.mp4`. For a 45-second trailer of the whole map, open `Renders/cinematic.mp4` with the sound on.
 
 Each model is also its own file in `Blender/Assets/`. Change one, save it, and the map picks up the change.
 
