@@ -1,0 +1,1 @@
+{"name": "SM_Machine_Condenser", "cat": "Infrastructure/Machinery", "bounds": [[-1.1, -0.7, -0.015], [1.392, 0.7, 2.6]], "tris": 3688, "materials": ["TrimDark", "Glass_Clear", "Brass", "Copper"], "sockets": {}}

@@ -1,0 +1,1 @@
+{"name": "SM_Machine_Boiler", "cat": "Infrastructure/Machinery", "bounds": [[-1.6, -0.973, -0.02], [1.6, 1.063, 3.6]], "tris": 2576, "materials": ["TrimDark", "IronPlate", "Brass", "Iron", "Ember", "Rust", "Copper", "SignRed", "Paper", "Black"], "sockets": {}}

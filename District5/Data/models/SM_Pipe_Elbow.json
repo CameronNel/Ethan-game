@@ -1,0 +1,1 @@
+{"name": "SM_Pipe_Elbow", "cat": "Infrastructure/Pipes", "bounds": [[-0.026, -0.158, -0.154], [0.658, 0.158, 0.526]], "tris": 632, "materials": ["Glass_Pipe", "Brass", "PipeWater"], "sockets": {}}

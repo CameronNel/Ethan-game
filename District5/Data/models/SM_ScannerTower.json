@@ -1,0 +1,1 @@
+{"name": "SM_ScannerTower", "cat": "Hero/Gate", "bounds": [[-18.85, -2.465, -5.3], [18.85, 21.5, 55.061]], "tris": 20760, "materials": ["AshlarDark", "Ashlar", "Trim", "Glass_Lit", "WoodPale", "Flagstone", "Glass_Clear", "Iron", "Paper", "Brass", "Black", "WoodPlank", "Copper", "Crystal"], "sockets": {}, "interior": true}

@@ -1,0 +1,1 @@
+{"name": "SM_Ground_F4", "cat": "Ground", "bounds": [[50.418, 10.886, 0.0], [113.166, 86.5, 0.72]], "tris": 1886, "materials": ["Trim", "CobbleWarm", "Flagstone", "Cobble", "Dirt"], "sockets": {}, "kind": "ground"}

@@ -1,0 +1,1 @@
+{"name": "SM_RoofHouse", "cat": "Props/Roof", "bounds": [[-2.415, -2.33, 0.0], [2.415, 2.33, 4.66]], "tris": 1906, "materials": ["Plaster", "Trim", "Glass_Clear", "WoodPale", "WoodDark", "WoodPlank", "StoneTile", "Copper", "TrimDark", "Iron"], "sockets": {"door": [-0.9500000000000002, -1.9, 0.05]}, "use": "roofhouse", "interior": true}

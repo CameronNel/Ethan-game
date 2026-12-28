@@ -1,0 +1,36 @@
+{
+ "jump_height_m": 1.5,
+ "jump_reach_m": 5.5,
+ "roof_area_m2": 117108,
+ "connected_area_m2": 108935,
+ "connected_pct": 93.0,
+ "buildings": 686,
+ "buildings_on_network": 685,
+ "not_on_network": [
+  "Landmark_ClockTower_001"
+ ],
+ "neighbour_gaps_m": {
+  "pairs": 1859,
+  "median": 3.16,
+  "p90": 5.15
+ },
+ "neighbour_height_difference_m": {
+  "median": 0.5,
+  "p90": 1.1,
+  "max": 3.2
+ },
+ "widest_nearest_gap_m": 4.25,
+ "opening_big_gap_m": [
+  8.51
+ ],
+ "stairs": 43,
+ "stairs_reaching_network": 43,
+ "stairs_failing": [],
+ "highest_point_reached_m": 20.9,
+ "outer_wall_cells_reached_by_jumping": {
+  "iron_wall_west": 0,
+  "side_wall_north": 0,
+  "side_wall_south": 0,
+  "checkpoint_wall_east": 0
+ }
+}

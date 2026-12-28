@@ -1,0 +1,1 @@
+{"name": "SM_Pipe_Regulator", "cat": "Infrastructure/Pipes", "bounds": [[-0.776, -0.292, -0.32], [0.776, 0.292, 0.6]], "tris": 500, "materials": ["Glass_Pipe", "Brass", "PipeWater", "Glass_Clear", "Crystal", "Steel"], "sockets": {}}

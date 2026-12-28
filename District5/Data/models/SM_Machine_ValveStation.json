@@ -1,0 +1,1 @@
+{"name": "SM_Machine_ValveStation", "cat": "Infrastructure/Machinery", "bounds": [[-1.1, -0.385, 0.0], [1.1, 0.175, 2.62]], "tris": 3024, "materials": ["IronPlate", "Brass", "SignRed", "Copper", "Glass_Pipe", "Rust", "Paper", "Black"], "sockets": {}}

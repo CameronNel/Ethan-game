@@ -1,0 +1,1 @@
+{"name": "SM_Sign_Clinic", "cat": "Props/Signs", "bounds": [[-1.64, -0.015, -0.22], [1.64, 0.015, 0.22]], "tris": 512, "materials": ["SignGold"], "sockets": {}, "sign": "CLINIC"}

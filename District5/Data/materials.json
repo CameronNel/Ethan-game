@@ -1,0 +1,611 @@
+{
+ "Ashlar": {
+  "texture": "Ashlar",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "AshlarWarm": {
+  "texture": "Ashlar",
+  "tint": "ffe6bf",
+  "emissive": null
+ },
+ "AshlarDark": {
+  "texture": "Ashlar",
+  "tint": "b0aba6",
+  "emissive": null
+ },
+ "Rubble": {
+  "texture": "Rubble",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "Brick": {
+  "texture": "Brick",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "BrickOchre": {
+  "texture": "Brick",
+  "tint": "fff0b8",
+  "emissive": null
+ },
+ "BrickSoot": {
+  "texture": "Brick",
+  "tint": "a3978f",
+  "emissive": null
+ },
+ "Plaster": {
+  "texture": "Plaster",
+  "tint": "efe2c8",
+  "emissive": null
+ },
+ "PlasterOchre": {
+  "texture": "Plaster",
+  "tint": "dcbc90",
+  "emissive": null
+ },
+ "PlasterGrey": {
+  "texture": "Plaster",
+  "tint": "b4bcbb",
+  "emissive": null
+ },
+ "PlasterRose": {
+  "texture": "Plaster",
+  "tint": "c99a80",
+  "emissive": null
+ },
+ "PlasterSage": {
+  "texture": "Plaster",
+  "tint": "b6bd9a",
+  "emissive": null
+ },
+ "Trim": {
+  "texture": "Trim",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "TrimDark": {
+  "texture": "Trim",
+  "tint": "a39c92",
+  "emissive": null
+ },
+ "CanalStone": {
+  "texture": "CanalStone",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "Cobble": {
+  "texture": "Cobble",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "CobbleWarm": {
+  "texture": "Cobble",
+  "tint": "f3dfc2",
+  "emissive": null
+ },
+ "Flagstone": {
+  "texture": "Flagstone",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "Dirt": {
+  "texture": "Dirt",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "Slate": {
+  "texture": "Slate",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "StoneTile": {
+  "texture": "StoneTile",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "StoneTileRust": {
+  "texture": "StoneTile",
+  "tint": "d8a184",
+  "emissive": null
+ },
+ "WoodPlank": {
+  "texture": "Planks",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "WoodDark": {
+  "texture": "Wood",
+  "tint": "c9b6a6",
+  "emissive": null
+ },
+ "WoodPale": {
+  "texture": "Planks",
+  "tint": "ffe9c9",
+  "emissive": null
+ },
+ "WoodPainted_Green": {
+  "texture": "Planks",
+  "tint": "7f9a82",
+  "emissive": null
+ },
+ "WoodPainted_Red": {
+  "texture": "Planks",
+  "tint": "b0604a",
+  "emissive": null
+ },
+ "WoodPainted_Blue": {
+  "texture": "Planks",
+  "tint": "7d93a8",
+  "emissive": null
+ },
+ "IronPlate": {
+  "texture": "IronPlate",
+  "tint": "c4b3a8",
+  "emissive": null
+ },
+ "Iron": {
+  "texture": "Iron",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "Rust": {
+  "texture": "Rust",
+  "tint": "b39d8e",
+  "emissive": null
+ },
+ "Steel": {
+  "texture": "Steel",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "Brass": {
+  "texture": "Brass",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "Copper": {
+  "texture": "Copper",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "Fabric": {
+  "texture": "Fabric",
+  "tint": "ffffff",
+  "emissive": null
+ },
+ "Fabric_Red": {
+  "texture": "Fabric",
+  "tint": "a5503f",
+  "emissive": null
+ },
+ "Fabric_Green": {
+  "texture": "Fabric",
+  "tint": "76805c",
+  "emissive": null
+ },
+ "Fabric_Ochre": {
+  "texture": "Fabric",
+  "tint": "cf9a4f",
+  "emissive": null
+ },
+ "Fabric_Blue": {
+  "texture": "Fabric",
+  "tint": "71879c",
+  "emissive": null
+ },
+ "Hull_Canvas": {
+  "texture": "Fabric",
+  "tint": "b9ad98",
+  "emissive": null
+ },
+ "Leather": {
+  "texture": "Fabric",
+  "tint": "6d4630",
+  "emissive": null
+ },
+ "Crystal": {
+  "texture": "Crystal",
+  "tint": "ffffff",
+  "emissive": [
+   "ff2a1c",
+   2.2
+  ]
+ },
+ "Glass_Lit": {
+  "color": "171a1b",
+  "roughness": 0.12,
+  "metallic": 0,
+  "emissive": [
+   "ffb45c",
+   2.0
+  ],
+  "translucent": false
+ },
+ "Glass_Dark": {
+  "color": "14181a",
+  "roughness": 0.1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Glass_Clear": {
+  "color": "dfe8e4",
+  "roughness": 0.05,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "Glass_Pipe": {
+  "color": "cfe0dc",
+  "roughness": 0.05,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "Water": {
+  "color": "33524e",
+  "roughness": 0.06,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "PipeWater": {
+  "color": "a3c4c6",
+  "roughness": 0.04,
+  "metallic": 0,
+  "emissive": [
+   "7fb0b8",
+   0.1
+  ],
+  "translucent": false
+ },
+ "Flame": {
+  "color": "ff9a3c",
+  "roughness": 0.5,
+  "metallic": 0,
+  "emissive": [
+   "ff8a2a",
+   14
+  ],
+  "translucent": false
+ },
+ "LampGlow": {
+  "color": "ffd08a",
+  "roughness": 0.3,
+  "metallic": 0,
+  "emissive": [
+   "ffb050",
+   9
+  ],
+  "translucent": false
+ },
+ "CrystalAura": {
+  "color": "ff3a28",
+  "roughness": 0.4,
+  "metallic": 0,
+  "emissive": [
+   "ff2412",
+   5
+  ],
+  "translucent": false
+ },
+ "Ember": {
+  "color": "7a2a10",
+  "roughness": 0.9,
+  "metallic": 0,
+  "emissive": [
+   "ff4a10",
+   3
+  ],
+  "translucent": false
+ },
+ "SignGold": {
+  "color": "d2a24c",
+  "roughness": 0.35,
+  "metallic": 0.8,
+  "emissive": null,
+  "translucent": false
+ },
+ "SignCream": {
+  "color": "eadfbf",
+  "roughness": 0.7,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "SignRed": {
+  "color": "8c2c20",
+  "roughness": 0.6,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Black": {
+  "color": "1b1a19",
+  "roughness": 0.6,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Soot": {
+  "color": "14110f",
+  "roughness": 0.95,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Paper": {
+  "color": "e2d3ac",
+  "roughness": 0.9,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Wax": {
+  "color": "efe0bd",
+  "roughness": 0.5,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Terracotta": {
+  "color": "a75f3e",
+  "roughness": 0.85,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Ceramic": {
+  "color": "cfc5b0",
+  "roughness": 0.35,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "CeramicBlue": {
+  "color": "54758c",
+  "roughness": 0.3,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Bread": {
+  "color": "b87a3c",
+  "roughness": 0.85,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Soil": {
+  "color": "3d2c1d",
+  "roughness": 1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Leaf_Green": {
+  "color": "5d7238",
+  "roughness": 0.7,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Leaf_Rust": {
+  "color": "a35f2c",
+  "roughness": 0.7,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Leaf_Plum": {
+  "color": "5f3a4a",
+  "roughness": 0.7,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Petal_Red": {
+  "color": "b8392b",
+  "roughness": 0.7,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Petal_Cream": {
+  "color": "efe0b0",
+  "roughness": 0.7,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Bark": {
+  "color": "4d3c2c",
+  "roughness": 0.95,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Fish_Orange": {
+  "color": "e8702a",
+  "roughness": 0.35,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Fish_White": {
+  "color": "efeae0",
+  "roughness": 0.35,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Fish_Blue": {
+  "color": "2f5f9a",
+  "roughness": 0.35,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Bottle_Green": {
+  "color": "3f6b46",
+  "roughness": 0.1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Bottle_Amber": {
+  "color": "8a4a18",
+  "roughness": 0.1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Bottle_Blue": {
+  "color": "35566f",
+  "roughness": 0.1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Linen": {
+  "color": "e6dcc6",
+  "roughness": 0.95,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Rope": {
+  "color": "a5855a",
+  "roughness": 0.95,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Straw": {
+  "color": "c9a55a",
+  "roughness": 0.95,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Fruit_Red": {
+  "color": "a8321f",
+  "roughness": 0.4,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Fruit_Green": {
+  "color": "7d8f3a",
+  "roughness": 0.5,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Fruit_Orange": {
+  "color": "cf7a24",
+  "roughness": 0.5,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Smoke": {
+  "color": "8f8778",
+  "roughness": 1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "BackdropHaze": {
+  "color": "8f8573",
+  "roughness": 1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "BackdropRoof": {
+  "color": "4a5058",
+  "roughness": 0.9,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Decal_Damp": {
+  "color": "3a3228",
+  "roughness": 0.6,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "Decal_Rust": {
+  "color": "6e3a1c",
+  "roughness": 0.9,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "Decal_Soot": {
+  "color": "14110f",
+  "roughness": 0.95,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "Decal_Moss": {
+  "color": "4f5d33",
+  "roughness": 1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "Decal_Mud": {
+  "color": "5a4531",
+  "roughness": 0.85,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "Decal_Residue": {
+  "color": "8c1f18",
+  "roughness": 0.3,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "Decal_Ink": {
+  "color": "101820",
+  "roughness": 0.25,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "Puddle": {
+  "color": "2b2f2e",
+  "roughness": 0.02,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": true
+ },
+ "Chalk": {
+  "color": "e9e4d6",
+  "roughness": 1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Chalk_Pink": {
+  "color": "d99a8c",
+  "roughness": 1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ },
+ "Chalk_Blue": {
+  "color": "9db4c4",
+  "roughness": 1,
+  "metallic": 0,
+  "emissive": null,
+  "translucent": false
+ }
+}

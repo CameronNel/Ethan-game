@@ -1,0 +1,1 @@
+{"name": "SM_Ground_D3", "cat": "Ground", "bounds": [[-73.999, -85.826, 0.0], [-11.251, -6.425, 0.72]], "tris": 1868, "materials": ["Cobble", "Flagstone", "Dirt", "Trim", "CobbleWarm"], "sockets": {}, "kind": "ground"}

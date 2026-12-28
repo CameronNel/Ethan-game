@@ -1,0 +1,1 @@
+{"name": "SM_Machine_Lift", "cat": "Infrastructure/Machinery", "bounds": [[-1.1, -1.1, 0.0], [1.1, 1.1, 15.149]], "tris": 2118, "materials": ["Iron", "IronPlate", "Brass", "Crystal"], "sockets": {}}

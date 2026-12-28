@@ -1,0 +1,2891 @@
+type,object_id,x_m,y_m,z_m
+Abandoned kiosks,Kiosk_Abandoned_001,15.055,43.077,0.3
+Barrels,BarrelStack_005,-185.053,12.775,0.12
+Barrels,BarrelStack_006,77.848,-5.531,0.12
+Barrels,BarrelStack_007,-112.606,35.67,0.3
+Barrels,BarrelStack_008,-101.788,35.31,0.3
+Barrels,BarrelStack_009,141.792,49.222,0.3
+Barrels,BarrelStack_010,-210.877,-40.906,0.3
+Barrels,BarrelStack_011,5.722,-42.163,0.3
+Barrels,BarrelStack_012,-146.805,41.862,0.3
+Barrels,BarrelStack_013,-87.517,38.79,0.3
+Barrels,BarrelStack_014,-119.955,-54.291,0.3
+Barrels,BarrelStack_015,-50.219,-52.325,0.3
+Barrels,BarrelStack_016,16.776,-44.072,0.3
+Barrels,BarrelStack_017,-217.129,80.708,0.6
+Barrels,BarrelStack_018,-198.819,-76.141,0.6
+Barrels,BarrelStack_019,115.881,-69.386,0.6
+Barrels,BarrelStack_020,50.369,85.819,0.6
+Barrels,BarrelStack_021,181.678,81.15,0.6
+Barrels,BarrelStack_022,-88.666,-88.177,0.6
+Barrels,BarrelStack_023,-151.548,-115.378,0.9
+Barrels,BarrelStack_024,-46.421,107.975,0.9
+Barrels,BarrelStack_025,160.414,117.578,0.9
+Barrels,BarrelStack_026,-67.448,-120.83,0.9
+Barrels,BarrelStack_027,-153.788,139.374,1.2
+Barrels,BarrelStack_028,-105.73,135.875,1.2
+Barrels,BarrelStack_029,9.627,-142.365,1.2
+Barrels,BarrelStack_030,-145.12,141.796,1.2
+Barrels,BarrelStack_031,-123.345,140.087,1.2
+Barrels,BarrelStack_032,194.437,147.074,1.2
+Barrels,BarrelStack_033,-103.58,169.265,1.5
+Barrels,BarrelStack_034,-35.23,173.037,1.5
+Barrels,BarrelStack_035,52.09,183.479,1.5
+Barrels,BarrelStack_036,-217.426,-173.571,1.5
+Barrels,BarrelStack_037,-175.408,-178.987,1.5
+Barrels,BarrelStack_038,5.476,-176.774,1.5
+Barrels,BarrelStack_039,-204.534,182.256,1.5
+Barrels,BarrelStack_040,-182.586,-181.32,1.5
+Barrels,BarrelStack_041,-13.255,-212.981,1.8
+Barrels,BarrelStack_042,50.373,-205.154,1.8
+Barrels,BarrelStack_043,100.906,-202.718,1.8
+Barrels,BarrelStack_044,-212.393,216.635,1.8
+Barrels,BarrelStack_045,-93.831,206.301,1.8
+Barrels,BarrelStack_046,-31.032,210.766,1.8
+Barrels,BarrelStack_047,32.883,218.836,1.8
+Barrels,BarrelStack_048,98.725,222.223,1.8
+Barrels,BarrelStack_049,142.879,219.506,1.8
+Barrels,BarrelStack_050,10.203,-213.395,1.8
+Barrels,BarrelStack_051,101.139,-206.276,1.8
+Barrels,BarrelStack_052,146.387,-188.131,1.5
+Barrels,Barrel_A_001,-166.141,10.344,0.12
+Barrels,Barrel_A_002,-165.767,9.675,0.12
+Barrels,Barrel_A_003,-147.611,-18.587,0.12
+Barrels,Barrel_A_004,-147.993,-17.923,0.12
+Barrels,Barrel_A_005,-108.284,-21.134,0.12
+Barrels,Barrel_A_006,-108.715,-20.501,0.12
+Barrels,Barrel_A_007,91.569,-5.258,0.12
+Barrels,Barrel_A_008,91.123,-4.635,0.12
+Barrels,Barrel_A_009,-86.505,20.985,0.3
+Barrels,Barrel_A_010,-86.947,20.36,0.3
+Barrels,Barrel_A_011,90.04,36.885,0.3
+Barrels,Barrel_A_012,89.6,36.258,0.3
+Barrels,Barrel_A_013,-230.909,-24.19,0.3
+Barrels,Barrel_A_014,-230.396,-23.62,0.3
+Barrels,Barrel_A_015,-224.551,-39.247,0.3
+Barrels,Barrel_A_016,-224.177,-39.915,0.3
+Barrels,Barrel_A_017,-220.782,-25.323,0.3
+Barrels,Barrel_A_018,-220.262,-24.76,0.3
+Barrels,Barrel_A_019,-196.663,-28.363,0.3
+Barrels,Barrel_A_020,-196.137,-27.807,0.3
+Barrels,Barrel_A_021,-190.129,-43.629,0.3
+Barrels,Barrel_A_022,-189.764,-44.302,0.3
+Barrels,Barrel_A_023,-100.207,-36.98,0.3
+Barrels,Barrel_A_024,-99.746,-36.368,0.3
+Barrels,Barrel_A_025,-20.804,-31.253,0.3
+Barrels,Barrel_A_026,-20.434,-30.582,0.3
+Barrels,Barrel_A_027,55.551,-36.659,0.3
+Barrels,Barrel_A_028,56.044,-37.246,0.3
+Barrels,Barrel_A_029,95.887,54.808,0.3
+Barrels,Barrel_A_030,96.333,54.185,0.3
+Barrels,Barrel_A_031,176.987,-46.102,0.3
+Barrels,Barrel_A_032,176.615,-45.432,0.3
+Barrels,Barrel_A_033,-133.4,56.305,0.6
+Barrels,Barrel_A_034,-133.902,55.727,0.6
+Barrels,Barrel_A_035,-116.006,55.113,0.6
+Barrels,Barrel_A_036,-116.489,54.518,0.6
+Barrels,Barrel_A_037,-98.836,54.508,0.6
+Barrels,Barrel_A_038,-99.3,53.898,0.6
+Barrels,Barrel_A_039,-31.3,58.001,0.6
+Barrels,Barrel_A_040,-31.68,57.336,0.6
+Barrels,Barrel_A_041,20.12,78.89,0.6
+Barrels,Barrel_A_042,19.595,79.448,0.6
+Barrels,Barrel_A_043,91.293,70.388,0.6
+Barrels,Barrel_A_044,90.851,69.762,0.6
+Barrels,Barrel_A_045,-201.814,-61.355,0.6
+Barrels,Barrel_A_046,-201.287,-60.799,0.6
+Barrels,Barrel_A_047,-152.614,-81.838,0.6
+Barrels,Barrel_A_048,-152.224,-82.497,0.6
+Barrels,Barrel_A_049,-26.761,-65.34,0.6
+Barrels,Barrel_A_050,-26.391,-64.67,0.6
+Barrels,Barrel_A_051,175.282,-61.608,0.6
+Barrels,Barrel_A_052,175.804,-61.047,0.6
+Barrels,Barrel_A_053,-217.591,84.219,0.6
+Barrels,Barrel_A_054,-217.212,83.553,0.6
+Barrels,Barrel_A_055,-91.493,72.262,0.6
+Barrels,Barrel_A_056,-91.039,71.646,0.6
+Barrels,Barrel_A_057,27.222,-76.29,0.6
+Barrels,Barrel_A_058,26.702,-75.727,0.6
+Barrels,Barrel_A_059,50.929,-73.928,0.6
+Barrels,Barrel_A_060,50.436,-73.341,0.6
+Barrels,Barrel_A_061,-133.762,89.781,0.9
+Barrels,Barrel_A_062,-134.265,89.202,0.9
+Barrels,Barrel_A_063,-49.624,104.067,0.9
+Barrels,Barrel_A_064,-50.119,104.652,0.9
+Barrels,Barrel_A_065,121.197,117.699,0.9
+Barrels,Barrel_A_066,120.785,118.345,0.9
+Barrels,Barrel_A_067,148.316,115.675,0.9
+Barrels,Barrel_A_068,147.926,116.335,0.9
+Barrels,Barrel_A_069,-186.663,-96.771,0.9
+Barrels,Barrel_A_070,-186.136,-96.214,0.9
+Barrels,Barrel_A_071,26.217,-106.508,0.9
+Barrels,Barrel_A_072,26.735,-107.073,0.9
+Barrels,Barrel_A_073,139.71,-90.313,0.9
+Barrels,Barrel_A_074,140.216,-89.738,0.9
+Barrels,Barrel_A_075,153.801,-91.876,0.9
+Barrels,Barrel_A_076,154.336,-91.328,0.9
+Barrels,Barrel_A_077,132.993,120.426,0.9
+Barrels,Barrel_A_078,133.39,119.771,0.9
+Barrels,Barrel_A_079,-84.472,-121.609,0.9
+Barrels,Barrel_A_080,-84.943,-121.005,0.9
+Barrels,Barrel_A_081,24.402,-110.312,0.9
+Barrels,Barrel_A_082,23.881,-109.75,0.9
+Barrels,Barrel_A_083,93.9,-105.778,0.9
+Barrels,Barrel_A_084,93.454,-105.155,0.9
+Barrels,Barrel_A_085,-161.625,125.909,1.2
+Barrels,Barrel_A_086,-162.143,125.345,1.2
+Barrels,Barrel_A_087,-115.562,121.937,1.2
+Barrels,Barrel_A_088,-116.044,121.342,1.2
+Barrels,Barrel_A_089,-28.204,125.673,1.2
+Barrels,Barrel_A_090,-28.58,125.005,1.2
+Barrels,Barrel_A_091,1.163,129.395,1.2
+Barrels,Barrel_A_092,0.798,128.721,1.2
+Barrels,Barrel_A_093,57.056,150.152,1.2
+Barrels,Barrel_A_094,56.564,150.739,1.2
+Barrels,Barrel_A_095,194.129,143.509,1.2
+Barrels,Barrel_A_096,193.72,144.157,1.2
+Barrels,Barrel_A_097,-231.766,-138.763,1.2
+Barrels,Barrel_A_098,-231.387,-139.429,1.2
+Barrels,Barrel_A_099,-212.801,-126.585,1.2
+Barrels,Barrel_A_100,-212.277,-126.026,1.2
+Barrels,Barrel_A_101,-158.584,-133.503,1.2
+Barrels,Barrel_A_102,-158.067,-132.938,1.2
+Barrels,Barrel_A_103,-121.842,-136.728,1.2
+Barrels,Barrel_A_104,-121.36,-136.132,1.2
+Barrels,Barrel_A_105,-97.047,-137.454,1.2
+Barrels,Barrel_A_106,-96.593,-136.837,1.2
+Barrels,Barrel_A_107,-85.569,-151.613,1.2
+Barrels,Barrel_A_108,-85.101,-152.219,1.2
+Barrels,Barrel_A_109,57.8,-122.813,1.2
+Barrels,Barrel_A_110,58.203,-122.161,1.2
+Barrels,Barrel_A_111,93.472,-121.437,1.2
+Barrels,Barrel_A_112,93.927,-120.82,1.2
+Barrels,Barrel_A_113,-155.643,142.887,1.2
+Barrels,Barrel_A_114,-155.265,142.22,1.2
+Barrels,Barrel_A_115,-106.897,139.41,1.2
+Barrels,Barrel_A_116,-106.458,138.782,1.2
+Barrels,Barrel_A_117,-29.319,143.54,1.2
+Barrels,Barrel_A_118,-28.803,142.975,1.2
+Barrels,Barrel_A_119,77.634,154.993,1.2
+Barrels,Barrel_A_120,78.1,154.385,1.2
+Barrels,Barrel_A_121,141.76,152.942,1.2
+Barrels,Barrel_A_122,142.152,152.284,1.2
+Barrels,Barrel_A_123,-223.743,-142.95,1.2
+Barrels,Barrel_A_124,-224.125,-142.285,1.2
+Barrels,Barrel_A_125,99.541,-139.288,1.2
+Barrels,Barrel_A_126,99.092,-138.667,1.2
+Barrels,Barrel_A_127,-214.513,180.232,1.5
+Barrels,Barrel_A_128,-214.884,180.902,1.5
+Barrels,Barrel_A_129,-94.321,169.215,1.5
+Barrels,Barrel_A_130,-94.778,169.83,1.5
+Barrels,Barrel_A_131,19.673,180.043,1.5
+Barrels,Barrel_A_132,19.148,180.601,1.5
+Barrels,Barrel_A_133,62.153,184.212,1.5
+Barrels,Barrel_A_134,61.659,184.797,1.5
+Barrels,Barrel_A_135,60.288,169.768,1.5
+Barrels,Barrel_A_136,59.884,169.117,1.5
+Barrels,Barrel_A_137,183.666,177.425,1.5
+Barrels,Barrel_A_138,183.243,178.063,1.5
+Barrels,Barrel_A_139,205.044,162.851,1.5
+Barrels,Barrel_A_140,204.605,162.224,1.5
+Barrels,Barrel_A_141,-224.194,-172.79,1.5
+Barrels,Barrel_A_142,-223.812,-173.454,1.5
+Barrels,Barrel_A_143,-148.04,-167.872,1.5
+Barrels,Barrel_A_144,-147.525,-167.305,1.5
+Barrels,Barrel_A_145,-115.765,-184.695,1.5
+Barrels,Barrel_A_146,-115.348,-185.338,1.5
+Barrels,Barrel_A_147,-75.94,-184.899,1.5
+Barrels,Barrel_A_148,-75.47,-185.504,1.5
+Barrels,Barrel_A_149,-33.464,-167.292,1.5
+Barrels,Barrel_A_150,-33.085,-166.626,1.5
+Barrels,Barrel_A_151,-151.093,175.624,1.5
+Barrels,Barrel_A_152,-150.702,174.965,1.5
+Barrels,Barrel_A_153,-176.53,178.584,1.5
+Barrels,Barrel_A_154,-176.16,177.913,1.5
+Barrels,Barrel_A_155,-67.847,173.721,1.5
+Barrels,Barrel_A_156,-67.356,173.133,1.5
+Barrels,Barrel_A_157,-149.048,191.036,1.8
+Barrels,Barrel_A_158,-149.553,190.46,1.8
+Barrels,Barrel_A_159,-106.235,188.491,1.8
+Barrels,Barrel_A_160,-106.701,187.883,1.8
+Barrels,Barrel_A_161,0.758,211.359,1.8
+Barrels,Barrel_A_162,0.231,211.915,1.8
+Barrels,Barrel_A_163,93.94,204.449,1.8
+Barrels,Barrel_A_164,93.484,203.834,1.8
+Barrels,Barrel_A_165,204.952,196.383,1.8
+Barrels,Barrel_A_166,204.512,195.755,1.8
+Barrels,Barrel_A_167,-160.208,-214.138,1.8
+Barrels,Barrel_A_168,-159.837,-214.808,1.8
+Barrels,Barrel_A_169,-157.881,-200.046,1.8
+Barrels,Barrel_A_170,-157.359,-199.486,1.8
+Barrels,Barrel_A_171,-111.968,-203.995,1.8
+Barrels,Barrel_A_172,-111.487,-203.398,1.8
+Barrels,Barrel_A_173,-42.666,-201.962,1.8
+Barrels,Barrel_A_174,-42.28,-201.3,1.8
+Barrels,Barrel_A_175,79.858,-203.104,1.8
+Barrels,Barrel_A_176,80.336,-203.703,1.8
+Barrels,Barrel_A_177,205.444,214.227,1.8
+Barrels,Barrel_A_178,205.904,213.615,1.8
+Barrels,Barrel_A_179,-79.904,-222.16,1.8
+Barrels,Barrel_A_180,-80.374,-221.555,1.8
+Barrels,Barrel_A_181,92.287,-206.317,1.8
+Barrels,Barrel_A_182,91.824,-205.707,1.8
+Barrels,Barrel_Water_001,-165.242,10.288,0.12
+Barrels,Barrel_Water_002,-148.512,-18.541,0.12
+Barrels,Barrel_Water_003,-109.185,-21.157,0.12
+Barrels,Barrel_Water_004,90.669,-5.303,0.12
+Barrels,Barrel_Water_005,-87.406,21.023,0.3
+Barrels,Barrel_Water_006,89.14,36.921,0.3
+Barrels,Barrel_Water_007,-230.019,-24.333,0.3
+Barrels,Barrel_Water_008,-223.651,-39.303,0.3
+Barrels,Barrel_Water_009,-219.894,-25.478,0.3
+Barrels,Barrel_Water_010,-195.777,-28.529,0.3
+Barrels,Barrel_Water_011,-189.23,-43.697,0.3
+Barrels,Barrel_Water_012,-99.308,-37.046,0.3
+Barrels,Barrel_Water_013,-19.905,-31.192,0.3
+Barrels,Barrel_Water_014,56.446,-36.546,0.3
+Barrels,Barrel_Water_015,96.788,54.852,0.3
+Barrels,Barrel_Water_016,176.087,-46.042,0.3
+Barrels,Barrel_Water_017,-134.292,56.434,0.6
+Barrels,Barrel_Water_018,-116.902,55.21,0.6
+Barrels,Barrel_Water_019,-99.734,54.578,0.6
+Barrels,Barrel_Water_020,-32.2,57.954,0.6
+Barrels,Barrel_Water_021,19.234,78.726,0.6
+Barrels,Barrel_Water_022,90.392,70.426,0.6
+Barrels,Barrel_Water_023,-200.928,-61.522,0.6
+Barrels,Barrel_Water_024,-151.714,-81.872,0.6
+Barrels,Barrel_Water_025,-25.862,-65.279,0.6
+Barrels,Barrel_Water_026,176.169,-61.767,0.6
+Barrels,Barrel_Water_027,-216.691,84.169,0.6
+Barrels,Barrel_Water_028,-90.594,72.32,0.6
+Barrels,Barrel_Water_029,26.334,-76.445,0.6
+Barrels,Barrel_Water_030,50.034,-74.041,0.6
+Barrels,Barrel_Water_031,-134.655,89.909,0.9
+Barrels,Barrel_Water_032,-50.518,103.95,0.9
+Barrels,Barrel_Water_033,120.295,117.703,0.9
+Barrels,Barrel_Water_034,147.415,115.71,0.9
+Barrels,Barrel_Water_035,-185.777,-96.937,0.9
+Barrels,Barrel_Water_036,27.106,-106.356,0.9
+Barrels,Barrel_Water_037,140.601,-90.447,0.9
+Barrels,Barrel_Water_038,154.684,-92.056,0.9
+Barrels,Barrel_Water_039,133.894,120.402,0.9
+Barrels,Barrel_Water_040,-85.369,-121.691,0.9
+Barrels,Barrel_Water_041,23.514,-110.469,0.9
+Barrels,Barrel_Water_042,93.0,-105.822,0.9
+Barrels,Barrel_Water_043,-162.514,126.062,1.2
+Barrels,Barrel_Water_044,-116.458,122.035,1.2
+Barrels,Barrel_Water_045,-29.104,125.62,1.2
+Barrels,Barrel_Water_046,0.264,129.326,1.2
+Barrels,Barrel_Water_047,56.162,150.039,1.2
+Barrels,Barrel_Water_048,193.228,143.517,1.2
+Barrels,Barrel_Water_049,-230.866,-138.812,1.2
+Barrels,Barrel_Water_050,-211.915,-126.746,1.2
+Barrels,Barrel_Water_051,-157.696,-133.655,1.2
+Barrels,Barrel_Water_052,-120.946,-136.825,1.2
+Barrels,Barrel_Water_053,-96.148,-137.509,1.2
+Barrels,Barrel_Water_054,-84.671,-151.536,1.2
+Barrels,Barrel_Water_055,58.702,-122.795,1.2
+Barrels,Barrel_Water_056,94.372,-121.493,1.2
+Barrels,Barrel_Water_057,-154.743,142.836,1.2
+Barrels,Barrel_Water_058,-105.996,139.444,1.2
+Barrels,Barrel_Water_059,-28.431,143.691,1.2
+Barrels,Barrel_Water_060,78.533,155.066,1.2
+Barrels,Barrel_Water_061,142.661,152.91,1.2
+Barrels,Barrel_Water_062,-224.643,-142.904,1.2
+Barrels,Barrel_Water_063,98.641,-139.336,1.2
+Barrels,Barrel_Water_064,-215.413,180.293,1.5
+Barrels,Barrel_Water_065,-95.22,169.154,1.5
+Barrels,Barrel_Water_066,18.786,179.88,1.5
+Barrels,Barrel_Water_067,61.259,184.096,1.5
+Barrels,Barrel_Water_068,59.387,169.753,1.5
+Barrels,Barrel_Water_069,182.765,177.413,1.5
+Barrels,Barrel_Water_070,204.144,162.886,1.5
+Barrels,Barrel_Water_071,-223.294,-172.836,1.5
+Barrels,Barrel_Water_072,-147.151,-168.02,1.5
+Barrels,Barrel_Water_073,-114.864,-184.693,1.5
+Barrels,Barrel_Water_074,-75.043,-184.819,1.5
+Barrels,Barrel_Water_075,-32.564,-167.242,1.5
+Barrels,Barrel_Water_076,-150.193,175.591,1.5
+Barrels,Barrel_Water_077,-175.631,178.522,1.5
+Barrels,Barrel_Water_078,-66.952,173.832,1.5
+Barrels,Barrel_Water_079,-149.94,191.169,1.8
+Barrels,Barrel_Water_080,-107.133,188.565,1.8
+Barrels,Barrel_Water_081,-0.127,211.192,1.8
+Barrels,Barrel_Water_082,93.041,204.509,1.8
+Barrels,Barrel_Water_083,204.051,196.417,1.8
+Barrels,Barrel_Water_084,-159.309,-214.198,1.8
+Barrels,Barrel_Water_085,-156.994,-200.206,1.8
+Barrels,Barrel_Water_086,-111.072,-204.09,1.8
+Barrels,Barrel_Water_087,-41.765,-201.922,1.8
+Barrels,Barrel_Water_088,80.755,-203.013,1.8
+Barrels,Barrel_Water_089,206.343,214.292,1.8
+Barrels,Barrel_Water_090,-80.802,-222.239,1.8
+Barrels,Barrel_Water_091,91.388,-206.386,1.8
+Beneath bridges,Bridge_Covered_001,-70.0,-7.326,0.0
+Beneath bridges,Bridge_Iron_001,-190.0,-0.0,0.0
+Beneath bridges,Bridge_Iron_002,50.0,5.886,0.0
+Beneath bridges,Bridge_Iron_003,205.0,-0.125,0.0
+Beneath bridges,Bridge_Stone_001,-130.0,-6.697,0.0
+Beneath bridges,Bridge_Stone_002,-10.0,-1.317,0.0
+Beneath bridges,Bridge_Stone_003,110.0,7.755,0.0
+Beneath bridges,Bridge_Wood_001,165.0,2.779,0.0
+Beneath bridges,Bridge_Wood_002,-162.0,-3.573,0.0
+Beneath bridges,Bridge_Wood_003,20.0,2.598,0.0
+Beneath bridges,Jetty_001,-129.382,-2.919,-1.55
+Beneath bridges,Jetty_002,-9.382,2.522,-1.55
+Beneath bridges,Jetty_003,110.618,11.545,-1.55
+Beneath bridges,Jetty_004,-189.382,3.76,-1.55
+Beneath bridges,Jetty_005,50.618,9.713,-1.55
+Beneath bridges,Jetty_006,-69.382,-3.51,-1.55
+Beneath bridges,Jetty_007,165.618,6.532,-1.55
+Beneath bridges,Jetty_008,-161.382,0.192,-1.55
+Beneath bridges,Jetty_009,20.618,6.435,-1.55
+Beneath bridges,Jetty_010,205.618,3.68,-1.55
+Chimneys,Chimney_A_001,-72.542,7.838,13.6
+Chimneys,Chimney_A_002,-24.226,-18.099,12.8
+Chimneys,Chimney_A_003,-67.861,-55.721,13.1
+Chimneys,Chimney_A_004,-39.197,-53.308,13.1
+Chimneys,Chimney_A_005,-194.208,75.728,13.4
+Chimneys,Chimney_A_006,-163.051,-74.037,14.2
+Chimneys,Chimney_A_007,-98.544,-82.026,14.2
+Chimneys,Chimney_A_008,53.388,-75.876,13.4
+Chimneys,Chimney_A_009,-25.672,100.3,14.5
+Chimneys,Chimney_A_010,31.294,111.888,13.7
+Chimneys,Chimney_A_011,123.368,115.626,13.7
+Chimneys,Chimney_A_012,125.491,-101.481,13.7
+Chimneys,Chimney_A_013,-192.437,116.475,13.7
+Chimneys,Chimney_A_014,176.267,138.875,14.8
+Chimneys,Chimney_A_015,-195.764,-141.034,14.0
+Chimneys,Chimney_A_016,-195.474,150.025,14.0
+Chimneys,Chimney_A_017,-52.224,-155.337,14.0
+Chimneys,Chimney_A_018,-197.121,-174.17,14.3
+Chimneys,Chimney_A_019,-89.491,-183.095,14.3
+Chimneys,Chimney_A_020,-47.812,177.448,15.1
+Chimneys,Chimney_A_021,189.248,182.775,14.3
+Chimneys,Chimney_A_022,-69.549,201.515,14.6
+Chimneys,Chimney_A_023,-206.573,-206.194,14.6
+Chimneys,Chimney_A_024,-141.428,-221.591,15.4
+Chimneys,Chimney_A_025,165.615,-196.7,13.6
+Chimneys,Chimney_B_001,-28.7,-22.272,13.6
+Chimneys,Chimney_B_002,27.193,-11.599,13.6
+Chimneys,Chimney_B_003,136.852,-9.275,12.8
+Chimneys,Chimney_B_004,172.457,43.18,13.1
+Chimneys,Chimney_B_005,-230.052,-36.577,13.1
+Chimneys,Chimney_B_006,-26.963,45.059,13.9
+Chimneys,Chimney_B_007,-144.875,-54.576,13.1
+Chimneys,Chimney_B_008,166.748,-46.9,13.1
+Chimneys,Chimney_B_009,22.959,88.482,14.2
+Chimneys,Chimney_B_010,-101.802,-90.316,13.4
+Chimneys,Chimney_B_011,-61.538,101.132,13.7
+Chimneys,Chimney_B_012,-54.263,-114.216,13.7
+Chimneys,Chimney_B_013,-147.323,110.833,13.7
+Chimneys,Chimney_B_014,144.684,-110.419,13.7
+Chimneys,Chimney_B_015,-229.181,146.674,14.0
+Chimneys,Chimney_B_016,129.17,-134.969,14.0
+Chimneys,Chimney_B_017,-187.424,149.117,14.8
+Chimneys,Chimney_B_018,-175.752,151.49,15.6
+Chimneys,Chimney_B_019,-53.759,143.101,14.0
+Chimneys,Chimney_B_020,-26.078,172.068,15.1
+Chimneys,Chimney_B_021,77.19,-167.589,14.3
+Chimneys,Chimney_B_022,192.06,182.555,14.3
+Chimneys,Chimney_B_023,-176.935,-186.993,15.1
+Chimneys,Chimney_B_024,49.152,-181.239,15.1
+Chimneys,Chimney_B_025,-177.402,204.451,15.4
+Chimneys,Chimney_B_026,10.743,218.208,14.6
+Chimneys,Chimney_B_027,-0.314,-216.844,14.6
+Chimneys,Chimney_B_028,-12.96,58.469,13.1
+Chimneys,Chimney_C_001,182.995,16.168,12.8
+Chimneys,Chimney_C_002,180.674,16.453,12.8
+Chimneys,Chimney_C_003,-219.916,-12.014,12.8
+Chimneys,Chimney_C_004,24.965,55.477,13.9
+Chimneys,Chimney_C_005,-232.807,-44.301,13.1
+Chimneys,Chimney_C_006,-75.543,66.586,13.4
+Chimneys,Chimney_C_007,102.517,82.773,13.4
+Chimneys,Chimney_C_008,16.778,110.094,14.5
+Chimneys,Chimney_C_009,-230.751,-103.666,13.7
+Chimneys,Chimney_C_010,212.258,116.127,13.7
+Chimneys,Chimney_C_011,-217.919,-112.384,13.7
+Chimneys,Chimney_C_012,52.467,-109.85,14.5
+Chimneys,Chimney_C_013,24.51,144.84,14.0
+Chimneys,Chimney_C_014,72.376,-134.28,14.0
+Chimneys,Chimney_C_015,-122.761,-156.817,14.0
+Chimneys,Chimney_C_016,-200.207,176.003,14.3
+Chimneys,Chimney_C_017,-53.97,168.753,14.3
+Chimneys,Chimney_C_018,-14.47,-177.433,15.1
+Chimneys,Chimney_C_019,-214.834,185.528,14.3
+Chimneys,Chimney_C_020,62.097,190.204,14.3
+Chimneys,Chimney_C_021,-215.586,211.213,14.6
+Chimneys,Chimney_C_022,-56.232,202.673,14.6
+Chimneys,Chimney_C_023,140.079,-178.237,13.3
+Chimneys,Chimney_C_024,118.724,-181.201,13.3
+Chimneys,Chimney_D_001,133.093,-8.761,12.8
+Chimneys,Chimney_D_002,182.242,49.487,13.1
+Chimneys,Chimney_D_003,161.261,86.107,13.4
+Chimneys,Chimney_D_004,81.803,-74.249,13.4
+Chimneys,Chimney_D_005,-171.745,-111.186,13.7
+Chimneys,Chimney_D_006,-57.156,-114.602,13.7
+Chimneys,Chimney_D_007,43.46,-99.61,14.5
+Chimneys,Chimney_D_008,-24.94,-118.541,13.7
+Chimneys,Chimney_D_009,59.19,148.417,14.0
+Chimneys,Chimney_D_010,183.568,142.306,14.0
+Chimneys,Chimney_D_011,-157.254,-146.136,14.8
+Chimneys,Chimney_D_012,-16.88,-143.947,14.0
+Chimneys,Chimney_D_013,46.405,154.723,14.0
+Chimneys,Chimney_D_014,-80.68,174.957,14.3
+Chimneys,Chimney_D_015,-13.37,-185.68,15.1
+Chimneys,Chimney_D_016,-165.1,205.244,15.4
+Chimneys,Chimney_D_017,-127.018,201.709,14.6
+Chimneys,Chimney_D_018,-100.114,200.815,15.4
+Chimneys,Chimney_D_019,167.056,210.726,14.6
+Chimneys,Chimney_D_020,-25.912,-212.629,14.6
+Chimneys,Chimney_D_021,81.233,-200.422,15.4
+Chimneys,Chimney_D_022,66.006,224.203,15.4
+Chimneys,Chimney_D_023,-194.887,-214.934,14.6
+Chimneys,Chimney_D_024,-18.185,-218.989,14.6
+Chimneys,Chimney_D_025,19.364,34.178,13.9
+Chimneys,Chimney_D_026,167.941,-186.197,13.3
+Chimneys,Chimney_D_027,165.1,-203.705,13.6
+Chimneys,Chimney_E_001,73.592,22.615,13.6
+Chimneys,Chimney_E_002,-142.591,-20.944,12.8
+Chimneys,Chimney_E_003,65.501,-7.975,12.8
+Chimneys,Chimney_E_004,-79.515,32.637,14.7
+Chimneys,Chimney_E_005,-183.677,-42.581,13.1
+Chimneys,Chimney_E_006,-76.156,-48.852,13.1
+Chimneys,Chimney_E_007,-204.33,50.967,13.1
+Chimneys,Chimney_E_008,-191.405,49.278,13.1
+Chimneys,Chimney_E_009,-87.502,40.67,13.1
+Chimneys,Chimney_E_010,-83.749,-56.427,13.1
+Chimneys,Chimney_E_011,-137.664,69.118,13.4
+Chimneys,Chimney_E_012,-198.897,-74.235,13.4
+Chimneys,Chimney_E_013,62.679,-67.688,13.4
+Chimneys,Chimney_E_014,-218.682,86.231,13.4
+Chimneys,Chimney_E_015,-214.368,85.753,13.4
+Chimneys,Chimney_E_016,-83.378,74.207,13.4
+Chimneys,Chimney_E_017,-79.952,74.235,13.4
+Chimneys,Chimney_E_018,-70.814,74.599,13.4
+Chimneys,Chimney_E_019,-210.26,-79.966,13.4
+Chimneys,Chimney_E_020,-207.222,-80.361,13.4
+Chimneys,Chimney_E_021,6.159,-80.793,13.4
+Chimneys,Chimney_E_022,-50.588,-112.361,14.5
+Chimneys,Chimney_E_023,-218.034,119.484,13.7
+Chimneys,Chimney_E_024,142.517,121.52,13.7
+Chimneys,Chimney_E_025,-220.798,-111.967,13.7
+Chimneys,Chimney_E_026,-175.268,-121.677,14.5
+Chimneys,Chimney_E_027,-161.152,138.326,14.8
+Chimneys,Chimney_E_028,138.048,148.023,14.0
+Chimneys,Chimney_E_029,-222.099,153.14,14.0
+Chimneys,Chimney_E_030,-51.449,143.113,14.0
+Chimneys,Chimney_E_031,-40.964,147.488,14.8
+Chimneys,Chimney_E_032,71.728,156.592,14.0
+Chimneys,Chimney_E_033,-160.135,-154.329,15.6
+Chimneys,Chimney_E_034,-149.646,-155.644,14.8
+Chimneys,Chimney_E_035,-35.351,-156.664,14.8
+Chimneys,Chimney_E_036,89.887,183.13,15.1
+Chimneys,Chimney_E_037,-104.026,176.063,15.9
+Chimneys,Chimney_E_038,-18.038,181.922,15.1
+Chimneys,Chimney_E_039,-195.652,-181.492,14.3
+Chimneys,Chimney_E_040,170.417,210.313,14.6
+Chimneys,Chimney_E_041,-152.575,211.063,15.4
+Chimneys,Chimney_E_042,177.859,216.59,14.6
+Chimneys,Chimney_E_043,200.255,216.355,15.4
+Chimneys,Chimney_E_044,-145.972,-222.085,15.4
+Chimneys,Chimney_E_045,-12.573,56.661,13.1
+Chimneys,Chimney_E_046,168.505,-181.464,13.3
+Chimneys,Chimney_E_047,193.37,-201.142,13.6
+Chimneys,Chimney_E_048,215.074,-205.424,13.6
+Crates,BarrelStack_062,140.119,-188.318,1.545
+Crates,BarrelStack_063,177.544,-192.872,1.533
+Crates,Barrel_A_206,131.498,-139.76,1.2
+Crates,CargoStack_001,192.6,57,0.3
+Crates,CargoStack_002,220.6,28.5,0.172
+Crates,CargoStack_003,204,-122,0.9
+Crates,CargoStack_004,186,-103,0.9
+Crates,CargoStack_005,183,-98,0.9
+Crates,CargoStack_006,208,-88,0.6
+Crates,CargoStack_007,212.5,-88.6,0.6
+Crates,CargoStack_008,178,-108,0.9
+Crates,CargoStack_009,200,-136,1.2
+Crates,Cart_Hand_009,132.304,-187.677,1.543
+Crates,Cart_Hand_010,171.186,-192.634,1.581
+Crates,Cart_Hand_011,127.606,-213.117,1.8
+Crates,Cart_Hand_012,129.88,-189.621,1.72
+Crates,CrateStack_001,235.6,-24,25
+Crates,CrateStack_002,235.6,24,25
+Crates,CrateStack_003,-116.933,5.953,0.12
+Crates,CrateStack_004,78.688,21.053,0.12
+Crates,CrateStack_005,134.88,19.85,0.12
+Crates,CrateStack_006,142.984,-7.889,0.12
+Crates,CrateStack_007,119.773,36.538,0.3
+Crates,CrateStack_008,-62.922,-49.855,0.3
+Crates,CrateStack_009,35.415,-38.437,0.3
+Crates,CrateStack_010,88.125,-35.122,0.3
+Crates,CrateStack_011,-222.609,51.354,0.3
+Crates,CrateStack_012,141.802,52.904,0.3
+Crates,CrateStack_013,147.435,52.387,0.3
+Crates,CrateStack_014,0.581,-46.263,0.3
+Crates,CrateStack_015,-95.573,68.608,0.6
+Crates,CrateStack_016,80.329,70.168,0.6
+Crates,CrateStack_017,128.572,69.606,0.6
+Crates,CrateStack_018,148.696,82.108,0.6
+Crates,CrateStack_019,-128.165,-83.734,0.6
+Crates,CrateStack_020,-96.039,-70.541,0.6
+Crates,CrateStack_021,-80.874,-70.194,0.6
+Crates,CrateStack_022,-68.444,-83.639,0.6
+Crates,CrateStack_023,-48.628,-82.049,0.6
+Crates,CrateStack_024,18.208,-59.628,0.6
+Crates,CrateStack_025,-188.544,-81.023,0.6
+Crates,CrateStack_026,-60.777,-86.837,0.6
+Crates,CrateStack_027,33.68,-75.675,0.6
+Crates,CrateStack_028,-157.811,106.481,0.9
+Crates,CrateStack_029,-58.702,89.18,0.9
+Crates,CrateStack_030,71.699,103.284,0.9
+Crates,CrateStack_031,105.478,118.075,0.9
+Crates,CrateStack_032,159.979,100.045,0.9
+Crates,CrateStack_033,188.582,96.304,0.9
+Crates,CrateStack_034,213.273,110.052,0.9
+Crates,CrateStack_035,-147.512,-101.521,0.9
+Crates,CrateStack_036,-107.297,-118.053,0.9
+Crates,CrateStack_037,-101.033,-118.123,0.9
+Crates,CrateStack_038,-48.978,-101.499,0.9
+Crates,CrateStack_039,69.14,-88.587,0.9
+Crates,CrateStack_040,-39.578,108.733,0.9
+Crates,CrateStack_041,0.523,113.585,0.9
+Crates,CrateStack_042,118.007,121.423,0.9
+Crates,CrateStack_043,-197.709,-113.102,0.9
+Crates,CrateStack_044,-173.875,-116.223,0.9
+Crates,CrateStack_045,-163.107,-117.555,0.9
+Crates,CrateStack_046,-30.716,-117.46,0.9
+Crates,CrateStack_047,8.372,-112.416,0.9
+Crates,CrateStack_048,26.392,-110.174,0.9
+Crates,CrateStack_049,139.762,-108.137,0.9
+Crates,CrateStack_050,-212.053,132.491,1.2
+Crates,CrateStack_051,13.374,131.105,1.2
+Crates,CrateStack_052,117.625,137.068,1.2
+Crates,CrateStack_053,146.804,149.023,1.2
+Crates,CrateStack_054,209.009,129.467,1.2
+Crates,CrateStack_055,-0.848,-129.454,1.2
+Crates,CrateStack_056,68.517,-122.233,1.2
+Crates,CrateStack_057,35.61,151.834,1.2
+Crates,CrateStack_058,125.097,154.386,1.2
+Crates,CrateStack_059,-88.087,-155.351,1.2
+Crates,CrateStack_060,-50.995,157.193,1.5
+Crates,CrateStack_061,-40.455,158.216,1.5
+Crates,CrateStack_062,10.078,178.724,1.5
+Crates,CrateStack_063,72.692,170.585,1.5
+Crates,CrateStack_064,85.247,170.979,1.5
+Crates,CrateStack_065,-175.831,-164.64,1.5
+Crates,CrateStack_066,-44.229,-168.526,1.5
+Crates,CrateStack_067,-0.543,-177.469,1.5
+Crates,CrateStack_068,37.581,-158.52,1.5
+Crates,CrateStack_069,62.042,-156.304,1.5
+Crates,CrateStack_070,72.597,-155.661,1.5
+Crates,CrateStack_071,-157.079,176.367,1.5
+Crates,CrateStack_072,-164.441,177.203,1.5
+Crates,CrateStack_073,19.819,183.762,1.5
+Crates,CrateStack_074,-143.587,-186.141,1.5
+Crates,CrateStack_075,-214.819,199.246,1.8
+Crates,CrateStack_076,-125.619,189.324,1.8
+Crates,CrateStack_077,-53.489,190.644,1.8
+Crates,CrateStack_078,175.375,197.321,1.8
+Crates,CrateStack_079,-191.767,-209.971,1.8
+Crates,CrateStack_080,-83.242,-218.562,1.8
+Crates,CrateStack_081,41.605,-191.799,1.8
+Crates,CrateStack_082,66.57,-203.725,1.8
+Crates,CrateStack_083,64.695,-189.755,1.8
+Crates,CrateStack_084,92.826,-202.648,1.8
+Crates,CrateStack_085,-145.5,208.599,1.8
+Crates,CrateStack_086,-18.791,-217.272,1.8
+Crates,CrateStack_087,-218.373,18.157,0.0
+Crates,CrateStack_088,153.358,-142.619,1.2
+Crates,CrateStack_089,181.729,-190.888,1.5
+Crates,CrateStack_090,200.366,-193.825,1.5
+Crates,CrateStack_091,135.985,-191.783,1.8
+Crates,CrateStack_092,200.245,-198.578,1.8
+Crates,CrateStack_094,197,28,0.128
+Crates,CrateStack_095,214,30,0.282
+Crates,CrateStack_096,206,60,0.318
+Crates,CrateStack_097,192.6,27.5,0.085
+Crates,CrateStack_098,221.6,55,0.3
+Crates,CrateStack_100,172,-96,0.815
+Crates,CrateStack_101,174.5,-96.4,0.846
+Crates,CrateStack_102,216,-118,0.9
+Crates,CrateStack_103,190,-134,1.2
+Crates,CrateStack_112,139.61,-189.163,1.616
+Crates,CrateStack_113,191.401,-196.533,1.726
+Crates,CrateStack_114,195.704,-194.94,1.572
+Crates,CrateStack_115,156.658,-215.872,1.8
+Crates,CrateStack_116,173.412,-194.764,1.736
+Crates,Crate_A_001,235.6,-52,25
+Crates,Crate_A_002,235.6,52,25
+Crates,Crate_A_004,-156.842,9.243,0.12
+Crates,Crate_A_005,-92.096,5.276,0.12
+Crates,Crate_A_006,-123.123,-20.519,0.12
+Crates,Crate_A_007,123.527,-6.235,0.12
+Crates,Crate_A_008,-181.083,28.072,0.3
+Crates,Crate_A_009,36.159,47.471,0.3
+Crates,Crate_A_010,65.283,35.81,0.3
+Crates,Crate_A_011,-125.623,-36.113,0.3
+Crates,Crate_A_012,-82.713,-36.71,0.3
+Crates,Crate_A_013,-6.972,-29.449,0.3
+Crates,Crate_A_014,165.878,-41.178,0.3
+Crates,Crate_A_015,13.119,47.973,0.3
+Crates,Crate_A_016,163.307,50.325,0.3
+Crates,Crate_A_017,-106.811,-54.71,0.3
+Crates,Crate_A_018,-38.286,-51.075,0.3
+Crates,Crate_A_019,-205.774,64.961,0.6
+Crates,Crate_A_020,-193.389,63.361,0.6
+Crates,Crate_A_021,-178.077,75.733,0.6
+Crates,Crate_A_022,-148.747,72.133,0.6
+Crates,Crate_A_023,-80.517,54.543,0.6
+Crates,Crate_A_024,2.805,62.234,0.6
+Crates,Crate_A_025,20.188,64.512,0.6
+Crates,Crate_A_026,106.143,70.395,0.6
+Crates,Crate_A_027,-107.118,-70.381,0.6
+Crates,Crate_A_028,40.731,-57.009,0.6
+Crates,Crate_A_029,121.091,-55.403,0.6
+Crates,Crate_A_030,142.837,-57.163,0.6
+Crates,Crate_A_031,151.526,-58.136,0.6
+Crates,Crate_A_032,-114.796,72.872,0.6
+Crates,Crate_A_033,-75.695,72.525,0.6
+Crates,Crate_A_034,86.842,88.138,0.6
+Crates,Crate_A_035,-112.842,-88.07,0.6
+Crates,Crate_A_036,-168.099,93.474,0.9
+Crates,Crate_A_037,-15.221,93.479,0.9
+Crates,Crate_A_038,-35.008,91.161,0.9
+Crates,Crate_A_039,-32.301,105.814,0.9
+Crates,Crate_A_040,-0.692,109.751,0.9
+Crates,Crate_A_041,61.215,102.471,0.9
+Crates,Crate_A_042,125.226,117.457,0.9
+Crates,Crate_A_043,-89.336,-118.177,0.9
+Crates,Crate_A_044,-79.894,-103.588,0.9
+Crates,Crate_A_045,-20.886,-98.187,0.9
+Crates,Crate_A_046,-56.731,-102.137,0.9
+Crates,Crate_A_047,40.401,-90.621,0.9
+Crates,Crate_A_048,51.196,-103.94,0.9
+Crates,Crate_A_049,51.372,-89.62,0.9
+Crates,Crate_A_050,149.427,-105.656,0.9
+Crates,Crate_A_051,-15.272,111.423,0.9
+Crates,Crate_A_052,1.682,-113.193,0.9
+Crates,Crate_A_053,-206.711,146.102,1.2
+Crates,Crate_A_054,57.46,135.875,1.2
+Crates,Crate_A_055,79.483,137.147,1.2
+Crates,Crate_A_056,86.788,137.359,1.2
+Crates,Crate_A_057,190.328,129.452,1.2
+Crates,Crate_A_058,211.904,143.681,1.2
+Crates,Crate_A_059,199.853,143.503,1.2
+Crates,Crate_A_060,-173.278,-131.721,1.2
+Crates,Crate_A_061,-37.564,-148.309,1.2
+Crates,Crate_A_062,-37.89,-133.984,1.2
+Crates,Crate_A_063,-19.263,-131.759,1.2
+Crates,Crate_A_064,-196.073,147.97,1.2
+Crates,Crate_A_065,-183.75,176.242,1.5
+Crates,Crate_A_066,-169.063,159.981,1.5
+Crates,Crate_A_067,-151.449,157.971,1.5
+Crates,Crate_A_068,-137.962,156.714,1.5
+Crates,Crate_A_069,-75.085,169.716,1.5
+Crates,Crate_A_070,-65.685,155.955,1.5
+Crates,Crate_A_071,-230.757,-172.092,1.5
+Crates,Crate_A_072,-183.379,-177.943,1.5
+Crates,Crate_A_073,-134.977,-169.112,1.5
+Crates,Crate_A_074,11.454,-175.982,1.5
+Crates,Crate_A_075,-96.28,172.77,1.5
+Crates,Crate_A_076,-200.663,-178.927,1.5
+Crates,Crate_A_077,60.631,-174.225,1.5
+Crates,Crate_A_078,-108.749,202.831,1.8
+Crates,Crate_A_079,78.294,218.555,1.8
+Crates,Crate_A_080,83.886,204.389,1.8
+Crates,Crate_A_081,144.352,215.9,1.8
+Crates,Crate_A_082,-226.051,-191.534,1.8
+Crates,Crate_A_083,-120.899,-217.827,1.8
+Crates,Crate_A_084,-49.746,-202.633,1.8
+Crates,Crate_A_085,26.242,-207.846,1.8
+Crates,Crate_A_086,-200.195,215.038,1.8
+Crates,Crate_A_087,-113.756,206.505,1.8
+Crates,Crate_A_088,41.849,-209.543,1.8
+Crates,Crate_A_089,48.764,-208.842,1.8
+Crates,Crate_A_090,77.008,-206.779,1.8
+Crates,Crate_A_091,138.472,-185.436,1.5
+Crates,Crate_A_114,214,-106,0.9
+Crates,Crate_A_115,194,-109.4,0.9
+Crates,Crate_A_120,167.211,-143.906,1.2
+Crates,Crate_B_001,235.6,-66,25
+Crates,Crate_B_002,235.6,66,25
+Crates,Crate_B_004,-155.75,9.114,0.12
+Crates,Crate_B_005,-90.996,5.274,0.12
+Crates,Crate_B_007,-124.222,-20.46,0.12
+Crates,Crate_B_010,122.429,-6.172,0.12
+Crates,Crate_B_011,-182.174,28.215,0.3
+Crates,Crate_B_012,35.065,47.353,0.3
+Crates,Crate_B_013,64.186,35.733,0.3
+Crates,Crate_B_015,-124.525,-36.171,0.3
+Crates,Crate_B_016,-81.614,-36.667,0.3
+Crates,Crate_B_018,-5.882,-29.304,0.3
+Crates,Crate_B_022,166.97,-41.312,0.3
+Crates,Crate_B_023,14.21,48.114,0.3
+Crates,Crate_B_026,164.395,50.165,0.3
+Crates,Crate_B_028,-107.91,-54.685,0.3
+Crates,Crate_B_029,-39.379,-51.2,0.3
+Crates,Crate_B_033,-206.866,65.098,0.6
+Crates,Crate_B_034,-194.48,63.504,0.6
+Crates,Crate_B_035,-179.168,75.876,0.6
+Crates,Crate_B_036,-149.841,72.248,0.6
+Crates,Crate_B_037,-81.617,54.53,0.6
+Crates,Crate_B_038,1.714,62.09,0.6
+Crates,Crate_B_039,19.097,64.372,0.6
+Crates,Crate_B_040,105.043,70.409,0.6
+Crates,Crate_B_042,-106.019,-70.406,0.6
+Crates,Crate_B_043,41.825,-56.895,0.6
+Crates,Crate_B_045,122.189,-55.469,0.6
+Crates,Crate_B_046,143.933,-57.265,0.6
+Crates,Crate_B_047,152.614,-58.296,0.6
+Crates,Crate_B_049,-113.698,72.814,0.6
+Crates,Crate_B_050,-74.596,72.569,0.6
+Crates,Crate_B_051,87.942,88.157,0.6
+Crates,Crate_B_052,-113.942,-88.041,0.6
+Crates,Crate_B_056,-169.191,93.608,0.9
+Crates,Crate_B_058,-16.312,93.342,0.9
+Crates,Crate_B_059,-36.102,91.051,0.9
+Crates,Crate_B_060,-33.394,105.69,0.9
+Crates,Crate_B_061,-1.782,109.607,0.9
+Crates,Crate_B_063,60.118,102.389,0.9
+Crates,Crate_B_064,124.128,117.523,0.9
+Crates,Crate_B_065,-88.237,-118.141,0.9
+Crates,Crate_B_066,-78.795,-103.552,0.9
+Crates,Crate_B_067,-19.794,-98.05,0.9
+Crates,Crate_B_068,-55.634,-102.055,0.9
+Crates,Crate_B_069,41.495,-90.512,0.9
+Crates,Crate_B_070,52.293,-103.86,0.9
+Crates,Crate_B_071,52.469,-89.54,0.9
+Crates,Crate_B_072,150.515,-105.816,0.9
+Crates,Crate_B_074,-14.18,111.557,0.9
+Crates,Crate_B_076,0.591,-113.337,0.9
+Crates,Crate_B_077,-207.802,146.239,1.2
+Crates,Crate_B_080,56.363,135.799,1.2
+Crates,Crate_B_081,78.384,137.103,1.2
+Crates,Crate_B_082,85.688,137.342,1.2
+Crates,Crate_B_084,189.23,129.522,1.2
+Crates,Crate_B_085,210.804,143.665,1.2
+Crates,Crate_B_086,198.753,143.487,1.2
+Crates,Crate_B_087,-172.187,-131.858,1.2
+Crates,Crate_B_088,-36.471,-148.185,1.2
+Crates,Crate_B_089,-36.797,-133.86,1.2
+Crates,Crate_B_090,-18.172,-131.622,1.2
+Crates,Crate_B_092,-194.982,147.827,1.2
+Crates,Crate_B_098,-184.841,176.385,1.5
+Crates,Crate_B_099,-170.155,160.115,1.5
+Crates,Crate_B_100,-152.543,158.089,1.5
+Crates,Crate_B_101,-139.058,156.81,1.5
+Crates,Crate_B_103,-76.185,169.673,1.5
+Crates,Crate_B_104,-66.782,155.88,1.5
+Crates,Crate_B_106,-229.664,-172.208,1.5
+Crates,Crate_B_107,-182.288,-178.086,1.5
+Crates,Crate_B_108,-133.881,-169.21,1.5
+Crates,Crate_B_110,12.545,-175.841,1.5
+Crates,Crate_B_112,-95.18,172.766,1.5
+Crates,Crate_B_113,-201.754,-178.792,1.5
+Crates,Crate_B_117,59.535,-174.311,1.5
+Crates,Crate_B_118,-109.849,202.86,1.8
+Crates,Crate_B_121,77.194,218.534,1.8
+Crates,Crate_B_122,82.786,204.368,1.8
+Crates,Crate_B_123,143.257,216.002,1.8
+Crates,Crate_B_126,-224.957,-191.649,1.8
+Crates,Crate_B_127,-119.8,-217.883,1.8
+Crates,Crate_B_129,-48.649,-202.551,1.8
+Crates,Crate_B_130,27.333,-207.708,1.8
+Crates,Crate_B_131,-199.105,214.895,1.8
+Crates,Crate_B_132,-112.657,206.477,1.8
+Crates,Crate_B_134,40.754,-209.654,1.8
+Crates,Crate_B_135,47.67,-208.953,1.8
+Crates,Crate_B_136,75.909,-206.839,1.8
+Crates,Crate_B_138,139.569,-185.509,1.5
+Crates,Crate_B_144,213,-105,0.9
+Crates,Crate_B_145,199.2,-101,0.9
+Crates,Crate_C_001,-155.797,9.14,0.74
+Crates,Crate_C_002,-91.046,5.294,0.74
+Crates,Crate_C_005,-124.173,-20.483,0.74
+Crates,Crate_C_008,122.478,-6.195,0.74
+Crates,Crate_C_009,-182.122,28.228,0.92
+Crates,Crate_C_012,35.117,47.338,0.92
+Crates,Crate_C_013,64.234,35.756,0.92
+Crates,Crate_C_014,-124.576,-36.189,0.92
+Crates,Crate_C_016,-81.663,-36.689,0.92
+Crates,Crate_C_018,-5.929,-29.331,0.92
+Crates,Crate_C_025,166.922,-41.286,0.92
+Crates,Crate_C_028,14.157,48.128,0.92
+Crates,Crate_C_030,164.349,50.192,0.92
+Crates,Crate_C_031,-107.861,-54.706,0.92
+Crates,Crate_C_033,-39.327,-51.214,0.92
+Crates,Crate_C_035,-206.814,65.112,1.22
+Crates,Crate_C_036,-194.428,63.518,1.22
+Crates,Crate_C_037,-179.121,75.849,1.22
+Crates,Crate_C_039,-149.793,72.223,1.22
+Crates,Crate_C_040,-81.567,54.55,1.22
+Crates,Crate_C_042,1.761,62.116,1.22
+Crates,Crate_C_043,19.144,64.398,1.22
+Crates,Crate_C_044,105.093,70.428,1.22
+Crates,Crate_C_050,-106.069,-70.425,1.22
+Crates,Crate_C_052,41.777,-56.92,1.22
+Crates,Crate_C_054,122.137,-55.486,1.22
+Crates,Crate_C_055,143.881,-57.28,1.22
+Crates,Crate_C_056,152.562,-58.308,1.22
+Crates,Crate_C_057,-113.747,72.837,1.22
+Crates,Crate_C_058,-74.647,72.587,1.22
+Crates,Crate_C_059,87.891,88.176,1.22
+Crates,Crate_C_061,-113.893,-88.063,1.22
+Crates,Crate_C_063,-169.139,93.622,1.52
+Crates,Crate_C_066,-16.265,93.368,1.52
+Crates,Crate_C_067,-36.055,91.076,1.52
+Crates,Crate_C_068,-33.342,105.676,1.52
+Crates,Crate_C_069,-1.73,109.594,1.52
+Crates,Crate_C_070,60.166,102.413,1.52
+Crates,Crate_C_071,124.177,117.5,1.52
+Crates,Crate_C_074,-88.288,-118.123,1.52
+Crates,Crate_C_075,-78.844,-103.573,1.52
+Crates,Crate_C_076,-19.841,-98.076,1.52
+Crates,Crate_C_077,-55.683,-102.078,1.52
+Crates,Crate_C_078,41.447,-90.537,1.52
+Crates,Crate_C_079,52.241,-103.844,1.52
+Crates,Crate_C_080,52.42,-89.563,1.52
+Crates,Crate_C_081,150.468,-105.789,1.52
+Crates,Crate_C_082,-14.232,111.57,1.52
+Crates,Crate_C_083,0.644,-113.35,1.52
+Crates,Crate_C_086,-207.755,146.213,1.82
+Crates,Crate_C_089,56.411,135.822,1.82
+Crates,Crate_C_090,78.433,137.125,1.82
+Crates,Crate_C_091,85.737,137.363,1.82
+Crates,Crate_C_092,189.281,129.539,1.82
+Crates,Crate_C_093,210.855,143.645,1.82
+Crates,Crate_C_094,198.804,143.468,1.82
+Crates,Crate_C_097,-172.239,-131.872,1.82
+Crates,Crate_C_098,-36.523,-148.171,1.82
+Crates,Crate_C_099,-36.844,-133.886,1.82
+Crates,Crate_C_100,-18.219,-131.648,1.82
+Crates,Crate_C_102,-195.029,147.853,1.82
+Crates,Crate_C_107,-184.794,176.359,2.12
+Crates,Crate_C_108,-170.103,160.129,2.12
+Crates,Crate_C_109,-152.491,158.104,2.12
+Crates,Crate_C_110,-139.006,156.826,2.12
+Crates,Crate_C_111,-76.134,169.655,2.12
+Crates,Crate_C_112,-66.734,155.903,2.12
+Crates,Crate_C_115,-229.711,-172.183,2.12
+Crates,Crate_C_116,-182.335,-178.06,2.12
+Crates,Crate_C_117,-133.933,-169.225,2.12
+Crates,Crate_C_119,12.493,-175.828,2.12
+Crates,Crate_C_121,-95.23,172.786,2.12
+Crates,Crate_C_127,-201.707,-178.818,2.12
+Crates,Crate_C_128,59.586,-174.327,2.12
+Crates,Crate_C_131,-109.799,202.839,2.42
+Crates,Crate_C_136,77.245,218.515,2.42
+Crates,Crate_C_137,82.836,204.389,2.42
+Crates,Crate_C_138,143.304,215.977,2.42
+Crates,Crate_C_140,-225.009,-191.663,2.42
+Crates,Crate_C_143,-119.849,-217.86,2.42
+Crates,Crate_C_144,-48.697,-202.574,2.42
+Crates,Crate_C_146,27.281,-207.695,2.42
+Crates,Crate_C_148,-199.152,214.921,2.42
+Crates,Crate_C_149,-112.706,206.498,2.42
+Crates,Crate_C_154,40.806,-209.668,2.42
+Crates,Crate_C_155,47.721,-208.968,2.42
+Crates,Crate_C_157,75.96,-206.856,2.42
+Crates,Crate_C_159,139.521,-185.486,2.12
+Crates,TimberPile_049,160.193,-142.953,1.2
+Crates,TimberPile_050,214.079,-194.471,1.543
+Crates,TimberPile_051,196.908,-196.783,1.728
+Empty boats,Boat_A_001,-197.665,5.055,-2.0
+Empty boats,Boat_A_002,-172.335,-6.346,-2.0
+Empty boats,Boat_A_003,-87.665,-3.946,-2.0
+Empty boats,Boat_A_004,-60.335,-10.697,-2.0
+Empty boats,Boat_A_005,-37.665,-0.702,-2.0
+Empty boats,Boat_A_006,29.665,-0.192,-2.0
+Empty boats,Boat_A_007,62.335,10.838,-2.0
+Empty boats,Boat_A_008,94.665,4.0,-2.0
+Empty boats,Boat_A_009,142.335,9.703,-2.0
+Empty boats,Boat_A_010,179.665,-3.266,-2.0
+Empty boats,Boat_Barge_001,-140.715,-2.395,-2.15
+Empty boats,Boat_Barge_002,1.715,-3.135,-2.15
+Empty boats,Boat_Barge_003,120.285,10.726,-2.15
+Empty wagons,Cart_Hand_001,-16.607,36.065,0.3
+Empty wagons,Cart_Hand_003,104.996,-52.207,0.318
+Empty wagons,Cart_Hand_004,-7.021,-173.16,1.5
+Empty wagons,Cart_Hand_005,-12.264,198.84,1.8
+Empty wagons,Wagon_Open_001,9.145,35.358,0.3
+Empty wagons,Wagon_Open_002,-125.051,85.217,0.6
+Empty wagons,Wagon_Open_003,115.178,77.715,0.6
+Empty wagons,Wagon_Open_004,-15.004,-91.473,0.6
+Empty wagons,Wagon_Open_010,212,-96,0.815
+Empty wagons,Wagon_Open_011,180,-92,0.6
+Empty wagons,Wagon_Smuggler_001,196,-104,0.9
+External stairs,Stair_A_001,-128.845,-110.023,0.9
+External stairs,Stair_B_001,-193.934,-20.198,0.0
+External stairs,Stair_B_002,-136.163,-26.871,0.0
+External stairs,Stair_B_003,-73.899,-27.999,0.0
+External stairs,Stair_B_004,-16.18,-22.408,0.0
+External stairs,Stair_B_005,50.583,-14.38,0.0
+External stairs,Stair_B_006,116.157,28.145,0.0
+External stairs,Stair_B_007,170.036,38.258,0.3
+External stairs,Stair_B_008,-188.649,54.302,0.3
+External stairs,Stair_B_009,110.868,-46.381,0.3
+External stairs,Stair_B_010,163.678,-51.742,0.3
+External stairs,Stair_B_011,-10.563,67.576,0.6
+External stairs,Stair_B_012,-191.587,-87.804,0.6
+External stairs,Stair_B_013,-9.327,-88.223,0.6
+External stairs,Stair_B_014,48.388,-81.344,0.6
+External stairs,Stair_B_015,117.828,110.669,0.9
+External stairs,Stair_B_016,170.607,105.393,0.9
+External stairs,Stair_B_017,-189.986,121.302,0.9
+External stairs,Stair_B_018,-123.228,113.94,0.9
+External stairs,Stair_B_019,-13.407,134.588,1.2
+External stairs,Stair_B_020,48.846,142.218,1.2
+External stairs,Stair_B_021,-191.892,-154.198,1.2
+External stairs,Stair_B_022,-72.61,147.039,1.2
+External stairs,Stair_B_023,-67.381,-161.731,1.2
+External stairs,Stair_B_024,48.118,-148.799,1.2
+External stairs,Stair_B_025,-132.875,-176.378,1.5
+External stairs,Stair_B_026,103.893,177.912,1.5
+External stairs,Stair_B_027,161.072,173.234,1.5
+External stairs,Stair_B_028,-195.135,188.304,1.5
+External stairs,Stair_B_029,48.642,209.6,1.8
+External stairs,Stair_B_030,-188.279,-221.198,1.8
+External stairs,Stair_B_031,-68.245,-228.999,1.8
+External stairs,Stair_B_032,-76.223,214.029,1.8
+External stairs,Stair_B_033,-18.505,219.592,1.8
+External stairs,Stair_C_001,-121.893,46.967,0.3
+External stairs,Stair_C_002,-68.615,46.501,0.3
+External stairs,Stair_C_003,51.715,75.201,0.6
+External stairs,Stair_C_004,-71.614,-94.755,0.6
+External stairs,Stair_C_005,161.583,-133.266,1.2
+External stairs,Stair_C_006,-3.845,-170.724,1.5
+External stairs,Stair_C_007,-138.113,197.102,1.8
+External stairs,Stair_C_008,51.731,-215.799,1.8
+External stairs,Stair_C_009,109.509,-213.588,1.8
+Hanging fabrics,LaundryLine_3m_001,-175.338,26.617,5.75
+Hanging fabrics,LaundryLine_3m_002,-160.802,24.8,5.75
+Hanging fabrics,LaundryLine_3m_003,-109.709,20.562,5.75
+Hanging fabrics,LaundryLine_3m_004,39.207,32.842,6.55
+Hanging fabrics,LaundryLine_3m_005,68.744,35.379,8.95
+Hanging fabrics,LaundryLine_3m_006,100.21,36.24,8.95
+Hanging fabrics,LaundryLine_3m_007,122.833,35.544,5.75
+Hanging fabrics,LaundryLine_3m_008,157.692,32.488,8.95
+Hanging fabrics,LaundryLine_3m_009,179.906,29.239,6.55
+Hanging fabrics,LaundryLine_3m_010,-226.224,66.671,10.05
+Hanging fabrics,LaundryLine_3m_011,-210.074,64.832,6.05
+Hanging fabrics,LaundryLine_3m_012,-141.862,56.401,6.05
+Hanging fabrics,LaundryLine_3m_013,-174.246,60.185,9.25
+Hanging fabrics,LaundryLine_3m_014,-116.471,54.441,6.05
+Hanging fabrics,LaundryLine_3m_015,-100.722,53.85,6.85
+Hanging fabrics,LaundryLine_3m_016,-76.266,53.991,10.05
+Hanging fabrics,LaundryLine_3m_017,-57.004,54.992,6.85
+Hanging fabrics,LaundryLine_3m_018,-31.697,57.314,10.05
+Hanging fabrics,LaundryLine_3m_019,15.739,63.313,6.05
+Hanging fabrics,LaundryLine_3m_020,44.946,66.778,6.05
+Hanging fabrics,LaundryLine_3m_021,87.838,69.618,10.05
+Hanging fabrics,LaundryLine_3m_022,100.866,69.746,6.85
+Hanging fabrics,LaundryLine_3m_023,144.838,67.546,9.25
+Hanging fabrics,LaundryLine_3m_024,162.896,65.461,10.05
+Hanging fabrics,LaundryLine_3m_025,-221.805,99.675,9.55
+Hanging fabrics,LaundryLine_3m_026,-205.198,97.702,9.55
+Hanging fabrics,LaundryLine_3m_027,-138.569,89.566,9.55
+Hanging fabrics,LaundryLine_3m_028,-170.633,93.194,6.35
+Hanging fabrics,LaundryLine_3m_029,-115.242,87.866,7.15
+Hanging fabrics,LaundryLine_3m_030,-73.166,87.609,9.55
+Hanging fabrics,LaundryLine_3m_031,-43.279,89.647,7.15
+Hanging fabrics,LaundryLine_3m_032,-31.095,90.903,6.35
+Hanging fabrics,LaundryLine_3m_033,5.215,95.458,10.35
+Hanging fabrics,LaundryLine_3m_034,20.739,97.481,7.15
+Hanging fabrics,LaundryLine_3m_035,45.548,100.36,6.35
+Hanging fabrics,LaundryLine_3m_036,103.532,103.224,6.35
+Hanging fabrics,LaundryLine_3m_037,90.57,103.179,7.15
+Hanging fabrics,LaundryLine_3m_038,159.084,99.491,10.35
+Hanging fabrics,LaundryLine_3m_039,190.877,95.393,6.35
+Hanging fabrics,LaundryLine_3m_040,204.722,95.078,9.55
+Hanging fabrics,LaundryLine_3m_041,-224.69,133.281,6.65
+Hanging fabrics,LaundryLine_3m_042,-195.825,129.746,6.65
+Hanging fabrics,LaundryLine_3m_043,-179.523,127.596,7.45
+Hanging fabrics,LaundryLine_3m_044,-138.5,122.884,10.65
+Hanging fabrics,LaundryLine_3m_045,-104.343,120.884,6.65
+Hanging fabrics,LaundryLine_3m_046,-91.339,120.754,7.45
+Hanging fabrics,LaundryLine_3m_047,-37.297,123.939,10.65
+Hanging fabrics,LaundryLine_3m_048,-63.125,121.724,6.65
+Hanging fabrics,LaundryLine_3m_049,-23.546,125.504,10.65
+Hanging fabrics,LaundryLine_3m_050,1.984,128.785,9.85
+Hanging fabrics,LaundryLine_3m_051,33.126,132.72,10.65
+Hanging fabrics,LaundryLine_3m_052,44.711,133.97,9.85
+Hanging fabrics,LaundryLine_3m_053,77.931,136.367,7.45
+Hanging fabrics,LaundryLine_3m_054,89.642,136.695,9.85
+Hanging fabrics,LaundryLine_3m_055,122.562,136.031,6.65
+Hanging fabrics,LaundryLine_3m_056,138.375,134.927,6.65
+Hanging fabrics,LaundryLine_3m_057,178.595,129.833,9.85
+Hanging fabrics,LaundryLine_3m_058,-210.474,164.78,6.95
+Hanging fabrics,LaundryLine_3m_059,-195.787,162.881,7.75
+Hanging fabrics,LaundryLine_3m_060,-171.976,159.773,10.95
+Hanging fabrics,LaundryLine_3m_061,-158.104,158.108,7.75
+Hanging fabrics,LaundryLine_3m_062,-117.92,154.769,6.95
+Hanging fabrics,LaundryLine_3m_063,-105.796,154.354,10.95
+Hanging fabrics,LaundryLine_3m_064,-78.775,154.573,10.15
+Hanging fabrics,LaundryLine_3m_065,-22.359,159.485,10.15
+Hanging fabrics,LaundryLine_3m_066,-34.799,158.01,6.95
+Hanging fabrics,LaundryLine_3m_067,16.262,164.504,10.15
+Hanging fabrics,LaundryLine_3m_068,29.511,166.119,10.15
+Hanging fabrics,LaundryLine_3m_069,54.936,168.64,7.75
+Hanging fabrics,LaundryLine_3m_070,99.539,170.216,7.75
+Hanging fabrics,LaundryLine_3m_071,119.21,169.564,10.15
+Hanging fabrics,LaundryLine_3m_072,156.554,166.184,7.75
+Hanging fabrics,LaundryLine_3m_073,174.224,163.535,10.95
+Hanging fabrics,LaundryLine_3m_074,204.799,162.138,10.95
+Hanging fabrics,LaundryLine_3m_075,-232.74,200.608,7.25
+Hanging fabrics,LaundryLine_3m_076,-216.839,198.789,7.25
+Hanging fabrics,LaundryLine_3m_077,-145.595,190.077,8.05
+Hanging fabrics,LaundryLine_3m_078,-185.899,194.777,11.25
+Hanging fabrics,LaundryLine_3m_079,-162.087,191.805,10.45
+Hanging fabrics,LaundryLine_3m_080,-125.178,188.529,8.05
+Hanging fabrics,LaundryLine_3m_081,-86.39,187.904,11.25
+Hanging fabrics,LaundryLine_3m_082,-52.944,189.894,7.25
+Hanging fabrics,LaundryLine_3m_083,-37.15,191.499,10.45
+Hanging fabrics,LaundryLine_3m_084,-2.689,195.827,11.25
+Hanging fabrics,LaundryLine_3m_085,11.022,197.623,11.25
+Hanging fabrics,LaundryLine_3m_086,35.737,200.56,11.25
+Hanging fabrics,LaundryLine_3m_087,98.086,203.706,7.25
+Hanging fabrics,LaundryLine_3m_088,84.697,203.696,11.25
+Hanging fabrics,LaundryLine_3m_089,135.414,201.752,8.05
+Hanging fabrics,LaundryLine_3m_090,148.677,200.445,8.05
+Hanging fabrics,LaundryLine_3m_091,201.123,195.616,8.05
+Hanging fabrics,LaundryLine_3m_092,-231.998,-23.361,9.75
+Hanging fabrics,LaundryLine_3m_093,-181.535,-29.657,6.55
+Hanging fabrics,LaundryLine_3m_094,-169.331,-31.207,9.75
+Hanging fabrics,LaundryLine_3m_095,-139.652,-34.361,6.55
+Hanging fabrics,LaundryLine_3m_096,-83.76,-36.052,9.75
+Hanging fabrics,LaundryLine_3m_097,-47.601,-33.704,6.55
+Hanging fabrics,LaundryLine_3m_098,-30.867,-31.898,6.55
+Hanging fabrics,LaundryLine_3m_099,1.47,-27.761,9.75
+Hanging fabrics,LaundryLine_3m_100,78.506,-20.471,9.75
+Hanging fabrics,LaundryLine_3m_101,57.291,-21.587,8.95
+Hanging fabrics,LaundryLine_3m_102,93.948,-20.252,9.75
+Hanging fabrics,LaundryLine_3m_103,119.669,-21.028,5.75
+Hanging fabrics,LaundryLine_3m_104,153.554,-24.058,8.95
+Hanging fabrics,LaundryLine_3m_105,175.282,-27.243,9.75
+Hanging fabrics,LaundryLine_3m_106,-214.281,-59.098,6.05
+Hanging fabrics,LaundryLine_3m_107,-199.749,-60.97,6.85
+Hanging fabrics,LaundryLine_3m_108,-184.937,-62.924,6.05
+Hanging fabrics,LaundryLine_3m_109,-155.581,-66.481,9.25
+Hanging fabrics,LaundryLine_3m_110,-124.334,-69.05,6.85
+Hanging fabrics,LaundryLine_3m_111,-109.864,-69.618,6.85
+Hanging fabrics,LaundryLine_3m_112,-81.777,-69.433,10.05
+Hanging fabrics,LaundryLine_3m_113,-24.477,-64.426,9.25
+Hanging fabrics,LaundryLine_3m_114,-36.788,-65.895,6.05
+Hanging fabrics,LaundryLine_3m_115,15.604,-59.221,6.05
+Hanging fabrics,LaundryLine_3m_116,53.077,-55.284,10.05
+Hanging fabrics,LaundryLine_3m_117,96.487,-53.781,9.25
+Hanging fabrics,LaundryLine_3m_118,151.413,-57.484,10.05
+Hanging fabrics,LaundryLine_3m_119,170.541,-60.354,9.25
+Hanging fabrics,LaundryLine_3m_120,-231.366,-90.578,10.35
+Hanging fabrics,LaundryLine_3m_121,-221.333,-91.714,7.15
+Hanging fabrics,LaundryLine_3m_122,-147.402,-100.788,7.15
+Hanging fabrics,LaundryLine_3m_123,-184.372,-96.472,9.55
+Hanging fabrics,LaundryLine_3m_124,-158.41,-99.652,10.35
+Hanging fabrics,LaundryLine_3m_125,-122.116,-102.655,6.35
+Hanging fabrics,LaundryLine_3m_126,-98.392,-103.25,7.15
+Hanging fabrics,LaundryLine_3m_127,-84.087,-103.019,9.55
+Hanging fabrics,LaundryLine_3m_128,-64.191,-101.987,9.55
+Hanging fabrics,LaundryLine_3m_129,-37.753,-99.526,6.35
+Hanging fabrics,LaundryLine_3m_130,-2.353,-95.079,6.35
+Hanging fabrics,LaundryLine_3m_131,11.718,-93.24,6.35
+Hanging fabrics,LaundryLine_3m_132,37.652,-90.202,6.35
+Hanging fabrics,LaundryLine_3m_133,94.462,-87.261,7.15
+Hanging fabrics,LaundryLine_3m_134,71.869,-87.662,6.35
+Hanging fabrics,LaundryLine_3m_135,84.374,-87.303,9.55
+Hanging fabrics,LaundryLine_3m_136,137.082,-89.43,6.35
+Hanging fabrics,LaundryLine_3m_137,151.471,-90.964,10.35
+Hanging fabrics,LaundryLine_3m_138,-232.105,-123.796,9.85
+Hanging fabrics,LaundryLine_3m_139,-198.944,-127.797,9.85
+Hanging fabrics,LaundryLine_3m_140,-183.19,-129.875,9.85
+Hanging fabrics,LaundryLine_3m_141,-157.315,-133.06,9.85
+Hanging fabrics,LaundryLine_3m_142,-142.487,-134.567,9.85
+Hanging fabrics,LaundryLine_3m_143,-111.163,-136.523,6.65
+Hanging fabrics,LaundryLine_3m_144,-96.299,-136.75,6.65
+Hanging fabrics,LaundryLine_3m_145,-63.76,-135.591,7.45
+Hanging fabrics,LaundryLine_3m_146,-48.045,-134.296,6.65
+Hanging fabrics,LaundryLine_3m_147,-22.319,-131.422,7.45
+Hanging fabrics,LaundryLine_3m_148,-2.287,-128.825,6.65
+Hanging fabrics,LaundryLine_3m_149,23.077,-125.561,9.85
+Hanging fabrics,LaundryLine_3m_150,38.822,-123.78,9.85
+Hanging fabrics,LaundryLine_3m_151,57.611,-122.101,9.85
+Hanging fabrics,LaundryLine_3m_152,70.484,-121.312,10.65
+Hanging fabrics,LaundryLine_3m_153,119.846,-121.51,6.65
+Hanging fabrics,LaundryLine_3m_154,137.317,-122.779,10.65
+Hanging fabrics,LaundryLine_3m_155,-213.181,-159.134,7.75
+Hanging fabrics,LaundryLine_3m_156,-197.369,-161.145,10.15
+Hanging fabrics,LaundryLine_3m_157,-163.471,-165.526,7.75
+Hanging fabrics,LaundryLine_3m_158,-154.523,-166.566,10.15
+Hanging fabrics,LaundryLine_3m_159,-120.578,-169.489,6.95
+Hanging fabrics,LaundryLine_3m_160,-106.94,-170.067,10.15
+Hanging fabrics,LaundryLine_3m_161,-79.273,-170.014,6.95
+Hanging fabrics,LaundryLine_3m_162,-19.631,-164.928,7.75
+Hanging fabrics,LaundryLine_3m_163,-46.034,-167.865,6.95
+Hanging fabrics,LaundryLine_3m_164,-32.537,-166.464,7.75
+Hanging fabrics,LaundryLine_3m_165,18.208,-160.006,10.95
+Hanging fabrics,LaundryLine_3m_166,28.813,-158.701,6.95
+Hanging fabrics,LaundryLine_3m_167,95.565,-154.25,6.95
+Hanging fabrics,LaundryLine_3m_168,60.104,-155.619,6.95
+Hanging fabrics,LaundryLine_3m_169,86.134,-154.357,10.15
+Hanging fabrics,LaundryLine_3m_170,-227.053,-190.802,11.25
+Hanging fabrics,LaundryLine_3m_171,-208.689,-192.908,7.25
+Hanging fabrics,LaundryLine_3m_172,-138.394,-201.484,11.25
+Hanging fabrics,LaundryLine_3m_173,-180.037,-196.633,10.45
+Hanging fabrics,LaundryLine_3m_174,-116.047,-203.112,7.25
+Hanging fabrics,LaundryLine_3m_175,-86.66,-203.722,10.45
+Hanging fabrics,LaundryLine_3m_176,-72.27,-203.34,11.25
+Hanging fabrics,LaundryLine_3m_177,-44.379,-201.421,7.25
+Hanging fabrics,LaundryLine_3m_178,-27.326,-199.627,8.05
+Hanging fabrics,LaundryLine_3m_179,4.14,-195.635,10.45
+Hanging fabrics,LaundryLine_3m_180,21.909,-193.324,7.25
+Hanging fabrics,LaundryLine_3m_181,46.683,-190.488,7.25
+Hanging fabrics,LaundryLine_3m_182,59.552,-189.334,8.05
+Hanging fabrics,LaundryLine_3m_183,86.942,-187.89,11.25
+Hanging fabrics,LaundryLine_3m_184,103.482,-187.78,11.25
+Hanging fabrics,LaundryLine_5m_001,-177.395,43.766,5.9
+Hanging fabrics,LaundryLine_5m_002,-97.138,37.032,9.9
+Hanging fabrics,LaundryLine_5m_003,-87.124,37.024,6.7
+Hanging fabrics,LaundryLine_5m_004,40.85,49.661,5.9
+Hanging fabrics,LaundryLine_5m_005,102.686,52.978,6.7
+Hanging fabrics,LaundryLine_5m_006,90.716,52.938,5.9
+Hanging fabrics,LaundryLine_5m_007,156.581,49.522,6.7
+Hanging fabrics,LaundryLine_5m_008,-220.813,82.854,7.0
+Hanging fabrics,LaundryLine_5m_009,-205.64,81.051,7.0
+Hanging fabrics,LaundryLine_5m_010,-178.876,77.558,10.2
+Hanging fabrics,LaundryLine_5m_011,-134.31,72.464,10.2
+Hanging fabrics,LaundryLine_5m_012,-115.544,71.149,10.2
+Hanging fabrics,LaundryLine_5m_013,-84.439,70.547,9.4
+Hanging fabrics,LaundryLine_5m_014,-73.897,70.818,6.2
+Hanging fabrics,LaundryLine_5m_015,-45.841,72.629,9.4
+Hanging fabrics,LaundryLine_5m_016,-34.598,73.735,7.0
+Hanging fabrics,LaundryLine_5m_017,4.658,78.588,7.0
+Hanging fabrics,LaundryLine_5m_018,18.429,80.392,10.2
+Hanging fabrics,LaundryLine_5m_019,45.624,83.582,10.2
+Hanging fabrics,LaundryLine_5m_020,68.489,85.504,7.0
+Hanging fabrics,LaundryLine_5m_021,91.203,86.434,9.4
+Hanging fabrics,LaundryLine_5m_022,103.357,86.479,10.2
+Hanging fabrics,LaundryLine_5m_023,143.159,84.46,6.2
+Hanging fabrics,LaundryLine_5m_024,159.953,82.667,10.2
+Hanging fabrics,LaundryLine_5m_025,-207.372,114.626,7.3
+Hanging fabrics,LaundryLine_5m_026,-193.666,112.861,6.5
+Hanging fabrics,LaundryLine_5m_027,-165.622,109.213,9.7
+Hanging fabrics,LaundryLine_5m_028,-147.5,107.124,6.5
+Hanging fabrics,LaundryLine_5m_029,-116.222,104.626,10.5
+Hanging fabrics,LaundryLine_5m_030,-77.122,104.245,9.7
+Hanging fabrics,LaundryLine_5m_031,-15.46,109.614,9.7
+Hanging fabrics,LaundryLine_5m_032,-39.216,106.873,9.7
+Hanging fabrics,LaundryLine_5m_033,22.068,114.498,7.3
+Hanging fabrics,LaundryLine_5m_034,34.066,115.947,7.3
+Hanging fabrics,LaundryLine_5m_035,87.32,119.879,9.7
+Hanging fabrics,LaundryLine_5m_036,60.741,118.54,7.3
+Hanging fabrics,LaundryLine_5m_037,101.337,119.987,6.5
+Hanging fabrics,LaundryLine_5m_038,127.654,119.049,7.3
+Hanging fabrics,LaundryLine_5m_039,161.868,115.717,9.7
+Hanging fabrics,LaundryLine_5m_040,175.794,113.591,9.7
+Hanging fabrics,LaundryLine_5m_041,203.867,111.828,9.7
+Hanging fabrics,LaundryLine_5m_042,-226.599,150.092,7.6
+Hanging fabrics,LaundryLine_5m_043,-209.156,148.039,6.8
+Hanging fabrics,LaundryLine_5m_044,-142.29,139.859,6.8
+Hanging fabrics,LaundryLine_5m_045,-183.589,144.703,10.8
+Hanging fabrics,LaundryLine_5m_046,-158.344,141.544,10.8
+Hanging fabrics,LaundryLine_5m_047,-118.366,138.109,10.0
+Hanging fabrics,LaundryLine_5m_048,-79.294,137.756,10.0
+Hanging fabrics,LaundryLine_5m_049,-45.505,139.997,10.8
+Hanging fabrics,LaundryLine_5m_050,-32.546,141.357,7.6
+Hanging fabrics,LaundryLine_5m_051,1.816,145.69,10.0
+Hanging fabrics,LaundryLine_5m_052,13.848,147.267,10.8
+Hanging fabrics,LaundryLine_5m_053,41.381,150.518,10.8
+Hanging fabrics,LaundryLine_5m_054,101.456,153.46,10.0
+Hanging fabrics,LaundryLine_5m_055,87.487,153.432,10.0
+Hanging fabrics,LaundryLine_5m_056,139.771,151.44,10.8
+Hanging fabrics,LaundryLine_5m_057,157.125,149.554,10.0
+Hanging fabrics,LaundryLine_5m_058,188.12,145.613,6.8
+Hanging fabrics,LaundryLine_5m_059,204.777,145.366,6.8
+Hanging fabrics,LaundryLine_5m_060,-230.661,183.743,7.1
+Hanging fabrics,LaundryLine_5m_061,-199.944,180.011,11.1
+Hanging fabrics,LaundryLine_5m_062,-182.481,177.709,7.1
+Hanging fabrics,LaundryLine_5m_063,-156.375,174.524,11.1
+Hanging fabrics,LaundryLine_5m_064,-142.907,173.17,7.9
+Hanging fabrics,LaundryLine_5m_065,-106.878,171.1,10.3
+Hanging fabrics,LaundryLine_5m_066,-64.315,172.159,10.3
+Hanging fabrics,LaundryLine_5m_067,-50.383,173.287,7.9
+Hanging fabrics,LaundryLine_5m_068,-22.389,176.389,10.3
+Hanging fabrics,LaundryLine_5m_069,-2.221,179.008,7.1
+Hanging fabrics,LaundryLine_5m_070,42.398,184.387,10.3
+Hanging fabrics,LaundryLine_5m_071,75.191,186.666,10.3
+Hanging fabrics,LaundryLine_5m_072,87.265,186.968,11.1
+Hanging fabrics,LaundryLine_5m_073,121.659,186.101,10.3
+Hanging fabrics,LaundryLine_5m_074,137.021,184.948,7.9
+Hanging fabrics,LaundryLine_5m_075,171.646,180.456,7.9
+Hanging fabrics,LaundryLine_5m_076,188.182,178.98,7.1
+Hanging fabrics,LaundryLine_5m_077,-214.034,215.119,11.4
+Hanging fabrics,LaundryLine_5m_078,-201.027,213.445,11.4
+Hanging fabrics,LaundryLine_5m_079,-124.578,205.212,10.6
+Hanging fabrics,LaundryLine_5m_080,-109.782,204.63,7.4
+Hanging fabrics,LaundryLine_5m_081,-80.442,204.868,11.4
+Hanging fabrics,LaundryLine_5m_082,-25.786,209.663,10.6
+Hanging fabrics,LaundryLine_5m_083,-51.906,206.793,8.2
+Hanging fabrics,LaundryLine_5m_084,-38.944,208.116,7.4
+Hanging fabrics,LaundryLine_5m_085,54.182,219.053,7.4
+Hanging fabrics,LaundryLine_5m_086,65.918,219.815,11.4
+Hanging fabrics,LaundryLine_5m_087,94.761,220.486,11.4
+Hanging fabrics,LaundryLine_5m_088,118.798,219.678,8.2
+Hanging fabrics,LaundryLine_5m_089,153.722,216.431,11.4
+Hanging fabrics,LaundryLine_5m_090,172.981,213.586,10.6
+Hanging fabrics,LaundryLine_5m_091,202.477,212.396,11.4
+Hanging fabrics,LaundryLine_5m_092,-203.227,-43.684,6.7
+Hanging fabrics,LaundryLine_5m_093,-184.532,-46.147,5.9
+Hanging fabrics,LaundryLine_5m_094,-172.125,-47.736,9.9
+Hanging fabrics,LaundryLine_5m_095,-122.504,-52.365,9.9
+Hanging fabrics,LaundryLine_5m_096,-106.18,-52.931,9.9
+Hanging fabrics,LaundryLine_5m_097,-78.321,-52.57,5.9
+Hanging fabrics,LaundryLine_5m_098,-65.891,-51.883,9.1
+Hanging fabrics,LaundryLine_5m_099,-37.159,-49.256,6.7
+Hanging fabrics,LaundryLine_5m_100,-22.908,-47.557,5.9
+Hanging fabrics,LaundryLine_5m_101,96.747,-37.027,5.9
+Hanging fabrics,LaundryLine_5m_102,58.768,-38.161,9.1
+Hanging fabrics,LaundryLine_5m_103,83.161,-37.081,6.7
+Hanging fabrics,LaundryLine_5m_104,119.263,-37.813,5.9
+Hanging fabrics,LaundryLine_5m_105,151.25,-40.628,9.1
+Hanging fabrics,LaundryLine_5m_106,173.06,-43.847,5.9
+Hanging fabrics,LaundryLine_5m_107,-215.824,-75.674,7.0
+Hanging fabrics,LaundryLine_5m_108,-201.442,-77.517,9.4
+Hanging fabrics,LaundryLine_5m_109,-170.956,-81.474,9.4
+Hanging fabrics,LaundryLine_5m_110,-158.941,-82.881,9.4
+Hanging fabrics,LaundryLine_5m_111,-123.68,-85.843,10.2
+Hanging fabrics,LaundryLine_5m_112,-108.99,-86.391,10.2
+Hanging fabrics,LaundryLine_5m_113,-84.03,-86.257,10.2
+Hanging fabrics,LaundryLine_5m_114,-65.319,-85.292,7.0
+Hanging fabrics,LaundryLine_5m_115,-37.537,-82.714,9.4
+Hanging fabrics,LaundryLine_5m_116,-23.181,-80.996,6.2
+Hanging fabrics,LaundryLine_5m_117,1.252,-77.808,10.2
+Hanging fabrics,LaundryLine_5m_118,37.932,-73.388,10.2
+Hanging fabrics,LaundryLine_5m_119,55.761,-71.821,9.4
+Hanging fabrics,LaundryLine_5m_120,93.748,-70.508,9.4
+Hanging fabrics,LaundryLine_5m_121,138.674,-72.858,10.2
+Hanging fabrics,LaundryLine_5m_122,151.309,-74.239,10.2
+Hanging fabrics,LaundryLine_5m_123,-215.918,-109.023,7.3
+Hanging fabrics,LaundryLine_5m_124,-199.362,-111.141,6.5
+Hanging fabrics,LaundryLine_5m_125,-183.99,-113.169,7.3
+Hanging fabrics,LaundryLine_5m_126,-170.997,-114.829,7.3
+Hanging fabrics,LaundryLine_5m_127,-122.151,-119.363,10.5
+Hanging fabrics,LaundryLine_5m_128,-111.385,-119.801,9.7
+Hanging fabrics,LaundryLine_5m_129,-82.21,-119.734,7.3
+Hanging fabrics,LaundryLine_5m_130,-23.217,-114.643,9.7
+Hanging fabrics,LaundryLine_5m_131,-45.224,-117.157,7.3
+Hanging fabrics,LaundryLine_5m_132,-34.359,-115.981,7.3
+Hanging fabrics,LaundryLine_5m_133,16.16,-109.526,10.5
+Hanging fabrics,LaundryLine_5m_134,58.266,-105.222,6.5
+Hanging fabrics,LaundryLine_5m_135,70.433,-104.51,6.5
+Hanging fabrics,LaundryLine_5m_136,96.195,-104.018,6.5
+Hanging fabrics,LaundryLine_5m_137,121.753,-104.94,9.7
+Hanging fabrics,LaundryLine_5m_138,154.57,-108.045,9.7
+Hanging fabrics,LaundryLine_5m_139,-226.598,-140.99,10.0
+Hanging fabrics,LaundryLine_5m_140,-210.728,-142.858,10.0
+Hanging fabrics,LaundryLine_5m_141,-142.203,-151.22,10.8
+Hanging fabrics,LaundryLine_5m_142,-182.942,-146.481,7.6
+Hanging fabrics,LaundryLine_5m_143,-158.341,-149.542,7.6
+Hanging fabrics,LaundryLine_5m_144,-118.762,-152.909,10.8
+Hanging fabrics,LaundryLine_5m_145,-109.195,-153.292,10.8
+Hanging fabrics,LaundryLine_5m_146,-83.625,-153.349,7.6
+Hanging fabrics,LaundryLine_5m_147,-48.859,-151.248,10.0
+Hanging fabrics,LaundryLine_5m_148,-34.626,-149.792,6.8
+Hanging fabrics,LaundryLine_5m_149,-2.818,-145.823,10.8
+Hanging fabrics,LaundryLine_5m_150,11.926,-143.884,10.8
+Hanging fabrics,LaundryLine_5m_151,43.546,-140.187,10.0
+Hanging fabrics,LaundryLine_5m_152,59.257,-138.829,10.0
+Hanging fabrics,LaundryLine_5m_153,82.354,-137.664,7.6
+Hanging fabrics,LaundryLine_5m_154,97.573,-137.51,7.6
+Hanging fabrics,LaundryLine_5m_155,-227.652,-174.093,7.9
+Hanging fabrics,LaundryLine_5m_156,-199.417,-177.462,11.1
+Hanging fabrics,LaundryLine_5m_157,-177.716,-180.317,7.1
+Hanging fabrics,LaundryLine_5m_158,-153.329,-183.308,11.1
+Hanging fabrics,LaundryLine_5m_159,-136.037,-185.034,7.1
+Hanging fabrics,LaundryLine_5m_160,-104.076,-186.859,11.1
+Hanging fabrics,LaundryLine_5m_161,-93.096,-187.0,7.9
+Hanging fabrics,LaundryLine_5m_162,-61.338,-185.947,7.1
+Hanging fabrics,LaundryLine_5m_163,-47.621,-184.877,10.3
+Hanging fabrics,LaundryLine_5m_164,-20.348,-181.924,10.3
+Hanging fabrics,LaundryLine_5m_165,1.476,-179.107,11.1
+Hanging fabrics,LaundryLine_5m_166,42.752,-174.037,7.1
+Hanging fabrics,LaundryLine_5m_167,75.844,-171.497,10.3
+Hanging fabrics,LaundryLine_5m_168,88.859,-171.077,7.9
+Hanging fabrics,LaundryLine_5m_169,-210.905,-209.315,7.4
+Hanging fabrics,LaundryLine_5m_170,-193.162,-211.573,7.4
+Hanging fabrics,LaundryLine_5m_171,-165.14,-215.222,7.4
+Hanging fabrics,LaundryLine_5m_172,-149.73,-217.03,7.4
+Hanging fabrics,LaundryLine_5m_173,-113.351,-219.966,11.4
+Hanging fabrics,LaundryLine_5m_174,-100.956,-220.395,7.4
+Hanging fabrics,LaundryLine_5m_175,-71.967,-220.102,11.4
+Hanging fabrics,LaundryLine_5m_176,-17.918,-215.319,7.4
+Hanging fabrics,LaundryLine_5m_177,-40.832,-217.889,7.4
+Hanging fabrics,LaundryLine_5m_178,-27.077,-216.417,11.4
+Hanging fabrics,LaundryLine_5m_179,36.196,-208.424,8.2
+Hanging fabrics,LaundryLine_5m_180,62.825,-205.879,11.4
+Hanging fabrics,LaundryLine_5m_181,79.222,-204.918,11.4
+Hanging fabrics,LaundryLine_5m_182,102.553,-204.515,8.2
+Hanging fabrics,Laundry_B_090,-219.262,40.038,0.3
+Hanging laundry,Laundry_A_001,-73.457,13.962,13.6
+Hanging laundry,Laundry_A_002,127.434,27.236,12.8
+Hanging laundry,Laundry_A_003,-200.302,-15.89,12.8
+Hanging laundry,Laundry_A_004,-95.547,-33.395,12.8
+Hanging laundry,Laundry_A_005,-23.803,-22.816,12.8
+Hanging laundry,Laundry_A_006,80.631,-17.674,12.8
+Hanging laundry,Laundry_A_007,45.572,36.738,13.1
+Hanging laundry,Laundry_A_008,82.439,40.734,13.1
+Hanging laundry,Laundry_A_009,90.691,39.946,12.3
+Hanging laundry,Laundry_A_010,-201.415,-31.085,12.3
+Hanging laundry,Laundry_A_011,-24.804,-36.254,13.1
+Hanging laundry,Laundry_A_012,129.773,-32.381,13.1
+Hanging laundry,Laundry_A_013,-71.829,49.054,13.9
+Hanging laundry,Laundry_A_014,-41.281,47.906,13.1
+Hanging laundry,Laundry_A_015,87.203,65.148,13.1
+Hanging laundry,Laundry_A_016,-232.334,-51.154,13.1
+Hanging laundry,Laundry_A_017,-123.127,-65.613,13.1
+Hanging laundry,Laundry_A_018,26.39,-46.795,13.1
+Hanging laundry,Laundry_A_019,36.901,-46.078,13.1
+Hanging laundry,Laundry_A_020,86.78,-49.473,13.1
+Hanging laundry,Laundry_A_021,137.011,-46.933,13.1
+Hanging laundry,Laundry_A_022,-224.232,70.726,12.6
+Hanging laundry,Laundry_A_023,-180.06,65.46,13.4
+Hanging laundry,Laundry_A_024,-161.797,62.727,14.2
+Hanging laundry,Laundry_A_025,-100.778,57.53,13.4
+Hanging laundry,Laundry_A_026,-89.562,59.3,14.2
+Hanging laundry,Laundry_A_027,-31.691,60.06,13.4
+Hanging laundry,Laundry_A_028,-15.851,62.715,13.4
+Hanging laundry,Laundry_A_029,146.977,71.164,12.6
+Hanging laundry,Laundry_A_030,176.27,67.603,13.4
+Hanging laundry,Laundry_A_031,-150.47,-73.904,14.2
+Hanging laundry,Laundry_A_032,-121.896,-77.873,13.4
+Hanging laundry,Laundry_A_033,4.386,-67.562,13.4
+Hanging laundry,Laundry_A_034,120.067,-58.441,13.4
+Hanging laundry,Laundry_A_035,-217.86,93.456,13.4
+Hanging laundry,Laundry_A_036,-180.244,90.119,13.4
+Hanging laundry,Laundry_A_037,-61.46,83.008,13.4
+Hanging laundry,Laundry_A_038,-32.257,86.19,13.4
+Hanging laundry,Laundry_A_039,17.707,86.26,14.2
+Hanging laundry,Laundry_A_040,102.469,98.912,13.4
+Hanging laundry,Laundry_A_041,104.851,95.484,13.4
+Hanging laundry,Laundry_A_042,127.19,97.15,13.4
+Hanging laundry,Laundry_A_043,159.366,94.993,13.4
+Hanging laundry,Laundry_A_044,-145.608,-97.807,13.4
+Hanging laundry,Laundry_A_045,-188.116,-84.763,13.4
+Hanging laundry,Laundry_A_046,-175.512,-86.475,14.2
+Hanging laundry,Laundry_A_047,-66.625,-98.208,14.2
+Hanging laundry,Laundry_A_048,-3.125,-91.178,13.4
+Hanging laundry,Laundry_A_049,97.784,-83.084,13.4
+Hanging laundry,Laundry_A_050,-223.741,104.696,13.7
+Hanging laundry,Laundry_A_051,-193.853,101.029,13.7
+Hanging laundry,Laundry_A_052,-182.881,102.89,13.7
+Hanging laundry,Laundry_A_053,-17.512,102.751,13.7
+Hanging laundry,Laundry_A_054,33.638,105.21,13.7
+Hanging laundry,Laundry_A_055,208.325,98.643,13.7
+Hanging laundry,Laundry_A_056,-186.528,-103.295,13.7
+Hanging laundry,Laundry_A_057,-66.09,-105.096,13.7
+Hanging laundry,Laundry_A_058,-48.026,-109.093,14.5
+Hanging laundry,Laundry_A_059,73.128,-92.451,13.7
+Hanging laundry,Laundry_A_060,97.658,-94.51,12.9
+Hanging laundry,Laundry_A_061,-164.133,117.124,13.7
+Hanging laundry,Laundry_A_062,-100.262,115.48,12.9
+Hanging laundry,Laundry_A_063,-58.81,111.715,12.9
+Hanging laundry,Laundry_A_064,-25.009,120.665,13.7
+Hanging laundry,Laundry_A_065,5.879,121.529,13.7
+Hanging laundry,Laundry_A_066,183.456,117.566,13.7
+Hanging laundry,Laundry_A_067,211.733,123.601,13.7
+Hanging laundry,Laundry_A_068,135.224,-118.788,13.7
+Hanging laundry,Laundry_A_069,155.587,-121.677,13.7
+Hanging laundry,Laundry_A_070,-192.981,134.001,14.0
+Hanging laundry,Laundry_A_071,-198.969,134.085,14.0
+Hanging laundry,Laundry_A_072,-105.785,125.663,13.2
+Hanging laundry,Laundry_A_073,-45.165,126.556,14.0
+Hanging laundry,Laundry_A_074,-14.921,131.649,14.0
+Hanging laundry,Laundry_A_075,29.262,138.585,14.0
+Hanging laundry,Laundry_A_076,101.921,147.645,14.0
+Hanging laundry,Laundry_A_077,153.943,144.461,14.8
+Hanging laundry,Laundry_A_078,192.076,131.534,14.0
+Hanging laundry,Laundry_A_079,207.811,133.179,14.0
+Hanging laundry,Laundry_A_080,-157.152,-138.019,14.8
+Hanging laundry,Laundry_A_081,-83.452,-145.357,13.2
+Hanging laundry,Laundry_A_082,43.073,-127.085,14.0
+Hanging laundry,Laundry_A_083,58.344,-126.645,14.0
+Hanging laundry,Laundry_A_084,-223.414,161.878,14.0
+Hanging laundry,Laundry_A_085,-154.667,150.342,14.8
+Hanging laundry,Laundry_A_086,-90.73,149.033,14.0
+Hanging laundry,Laundry_A_087,-74.644,144.272,14.0
+Hanging laundry,Laundry_A_088,-34.61,154.548,14.0
+Hanging laundry,Laundry_A_089,67.582,165.895,14.0
+Hanging laundry,Laundry_A_090,87.112,159.739,14.0
+Hanging laundry,Laundry_A_091,134.397,158.83,13.2
+Hanging laundry,Laundry_A_092,158.382,161.001,14.0
+Hanging laundry,Laundry_A_093,15.113,-155.241,13.2
+Hanging laundry,Laundry_A_094,-138.543,160.404,14.3
+Hanging laundry,Laundry_A_095,-52.897,160.562,14.3
+Hanging laundry,Laundry_A_096,-36.73,163.069,15.1
+Hanging laundry,Laundry_A_097,118.408,173.19,14.3
+Hanging laundry,Laundry_A_098,-138.849,-172.752,14.3
+Hanging laundry,Laundry_A_099,-82.889,-174.968,14.3
+Hanging laundry,Laundry_A_100,-48.793,-172.559,14.3
+Hanging laundry,Laundry_A_101,-18.422,-167.559,15.1
+Hanging laundry,Laundry_A_102,-21.922,-169.643,15.1
+Hanging laundry,Laundry_A_103,76.882,-163.046,14.3
+Hanging laundry,Laundry_A_104,-201.844,191.665,14.3
+Hanging laundry,Laundry_A_105,-97.611,176.903,15.9
+Hanging laundry,Laundry_A_106,97.282,198.896,14.3
+Hanging laundry,Laundry_A_107,122.722,197.582,14.3
+Hanging laundry,Laundry_A_108,172.206,192.782,14.3
+Hanging laundry,Laundry_A_109,-139.945,-188.648,14.3
+Hanging laundry,Laundry_A_110,-159.519,-194.299,14.3
+Hanging laundry,Laundry_A_111,-119.988,-197.416,14.3
+Hanging laundry,Laundry_A_112,-86.964,-196.068,13.5
+Hanging laundry,Laundry_A_113,-90.888,-195.588,13.5
+Hanging laundry,Laundry_A_114,73.477,-183.957,14.3
+Hanging laundry,Laundry_A_115,91.123,-182.779,14.3
+Hanging laundry,Laundry_A_116,-228.37,205.154,13.8
+Hanging laundry,Laundry_A_117,-56.552,194.687,14.6
+Hanging laundry,Laundry_A_118,118.42,208.203,13.8
+Hanging laundry,Laundry_A_119,167.323,202.607,14.6
+Hanging laundry,Laundry_A_120,177.604,200.594,14.6
+Hanging laundry,Laundry_A_121,-20.909,-203.188,14.6
+Hanging laundry,Laundry_A_122,21.792,-198.522,14.6
+Hanging laundry,Laundry_A_123,-224.415,228.023,13.8
+Hanging laundry,Laundry_A_124,-213.212,226.718,13.8
+Hanging laundry,Laundry_A_125,-94.405,217.128,15.4
+Hanging laundry,Laundry_A_126,-62.471,219.359,14.6
+Hanging laundry,Laundry_A_127,-32.706,221.716,14.6
+Hanging laundry,Laundry_A_128,6.136,226.264,14.6
+Hanging laundry,Laundry_A_129,-192.895,-225.099,14.6
+Hanging laundry,Laundry_A_130,17.938,-218.711,14.6
+Hanging laundry,Laundry_A_131,69.672,-211.629,15.4
+Hanging laundry,Laundry_A_132,-55.985,26.985,14.7
+Hanging laundry,Laundry_A_133,27.194,41.809,13.9
+Hanging laundry,Laundry_B_001,-90.791,10.991,12.8
+Hanging laundry,Laundry_B_002,122.962,32.869,12.8
+Hanging laundry,Laundry_B_003,-183.513,-23.687,12.8
+Hanging laundry,Laundry_B_004,33.366,-20.445,13.6
+Hanging laundry,Laundry_B_005,99.405,-17.145,13.6
+Hanging laundry,Laundry_B_006,119.4,-12.38,13.6
+Hanging laundry,Laundry_B_007,-111.564,26.299,13.9
+Hanging laundry,Laundry_B_008,60.545,40.708,13.1
+Hanging laundry,Laundry_B_009,176.064,37.151,13.1
+Hanging laundry,Laundry_B_010,-222.13,-30.055,13.1
+Hanging laundry,Laundry_B_011,-3.223,-38.432,12.3
+Hanging laundry,Laundry_B_012,40.368,-34.532,13.1
+Hanging laundry,Laundry_B_013,178.288,-33.488,13.1
+Hanging laundry,Laundry_B_014,-170.03,55.403,13.1
+Hanging laundry,Laundry_B_015,-78.459,42.543,13.9
+Hanging laundry,Laundry_B_016,8.244,65.942,14.2
+Hanging laundry,Laundry_B_017,126.003,74.894,13.4
+Hanging laundry,Laundry_B_018,177.178,69.943,13.4
+Hanging laundry,Laundry_B_019,-212.389,-64.536,12.6
+Hanging laundry,Laundry_B_020,-69.63,-74.814,14.2
+Hanging laundry,Laundry_B_021,120.494,-60.926,13.4
+Hanging laundry,Laundry_B_022,-170.889,86.091,13.4
+Hanging laundry,Laundry_B_023,-113.324,82.431,13.4
+Hanging laundry,Laundry_B_024,-73.578,84.215,13.4
+Hanging laundry,Laundry_B_025,-15.156,83.079,13.4
+Hanging laundry,Laundry_B_026,130.149,94.651,13.4
+Hanging laundry,Laundry_B_027,204.219,90.211,12.6
+Hanging laundry,Laundry_B_028,-200.974,-90.562,13.4
+Hanging laundry,Laundry_B_029,-89.068,-97.216,12.6
+Hanging laundry,Laundry_B_030,-65.923,-93.588,14.2
+Hanging laundry,Laundry_B_031,10.196,-87.879,13.4
+Hanging laundry,Laundry_B_032,119.546,-82.86,13.4
+Hanging laundry,Laundry_B_033,114.918,-82.732,13.4
+Hanging laundry,Laundry_B_034,125.206,107.3,13.7
+Hanging laundry,Laundry_B_035,190.002,100.054,13.7
+Hanging laundry,Laundry_B_036,-173.167,-101.933,13.7
+Hanging laundry,Laundry_B_037,-149.336,119.54,13.7
+Hanging laundry,Laundry_B_038,-102.446,112.927,12.9
+Hanging laundry,Laundry_B_039,3.677,121.225,13.7
+Hanging laundry,Laundry_B_040,16.913,125.336,13.7
+Hanging laundry,Laundry_B_041,163.05,123.717,13.7
+Hanging laundry,Laundry_B_042,-217.63,-117.26,13.7
+Hanging laundry,Laundry_B_043,-183.617,-124.567,13.7
+Hanging laundry,Laundry_B_044,-82.594,-128.905,13.7
+Hanging laundry,Laundry_B_045,68.161,-116.788,13.7
+Hanging laundry,Laundry_B_046,-139.875,125.598,14.0
+Hanging laundry,Laundry_B_047,37.12,139.092,14.0
+Hanging laundry,Laundry_B_048,202.2,136.747,14.0
+Hanging laundry,Laundry_B_049,-230.425,-129.415,13.2
+Hanging laundry,Laundry_B_050,-49.57,-137.508,14.0
+Hanging laundry,Laundry_B_051,118.423,-124.088,14.0
+Hanging laundry,Laundry_B_052,-197.156,158.596,14.0
+Hanging laundry,Laundry_B_053,-20.651,150.735,14.0
+Hanging laundry,Laundry_B_054,-52.427,150.148,14.0
+Hanging laundry,Laundry_B_055,121.573,165.224,14.0
+Hanging laundry,Laundry_B_056,-206.488,-154.186,13.2
+Hanging laundry,Laundry_B_057,-62.886,-161.917,14.0
+Hanging laundry,Laundry_B_058,-210.138,168.253,13.5
+Hanging laundry,Laundry_B_059,-198.313,167.678,14.3
+Hanging laundry,Laundry_B_060,-154.771,160.693,15.1
+Hanging laundry,Laundry_B_061,-142.519,164.182,14.3
+Hanging laundry,Laundry_B_062,149.871,173.394,14.3
+Hanging laundry,Laundry_B_063,194.042,167.594,13.5
+Hanging laundry,Laundry_B_064,-92.378,-176.243,14.3
+Hanging laundry,Laundry_B_065,-79.715,-175.459,14.3
+Hanging laundry,Laundry_B_066,19.513,-168.602,14.3
+Hanging laundry,Laundry_B_067,64.172,-164.251,15.1
+Hanging laundry,Laundry_B_068,-219.266,195.37,14.3
+Hanging laundry,Laundry_B_069,-51.54,185.726,15.1
+Hanging laundry,Laundry_B_070,-226.133,-183.283,14.3
+Hanging laundry,Laundry_B_071,-201.985,-187.048,13.5
+Hanging laundry,Laundry_B_072,-211.222,-184.5,13.5
+Hanging laundry,Laundry_B_073,-154.559,-195.847,14.3
+Hanging laundry,Laundry_B_074,-54.441,-198.717,14.3
+Hanging laundry,Laundry_B_075,60.346,-182.781,15.1
+Hanging laundry,Laundry_B_076,71.464,-183.371,14.3
+Hanging laundry,Laundry_B_077,-24.36,198.55,14.6
+Hanging laundry,Laundry_B_078,-48.429,194.394,14.6
+Hanging laundry,Laundry_B_079,191.472,199.661,15.4
+Hanging laundry,Laundry_B_080,-25.838,-207.693,14.6
+Hanging laundry,Laundry_B_081,-179.735,221.04,14.6
+Hanging laundry,Laundry_B_082,-153.172,220.172,15.4
+Hanging laundry,Laundry_B_083,-80.893,214.04,14.6
+Hanging laundry,Laundry_B_084,-177.531,-227.314,14.6
+Hanging laundry,Laundry_B_085,-137.318,-231.228,15.4
+Hanging laundry,Laundry_B_086,-79.327,-230.488,14.6
+Hanging laundry,Laundry_B_087,-208.369,29.514,11.2
+Hanging laundry,Laundry_B_088,-21.994,54.014,13.1
+Hanging laundry,Laundry_B_089,162.975,-199.467,13.6
+Hanging laundry,Laundry_C_001,-140.996,17.962,12.8
+Hanging laundry,Laundry_C_002,-110.062,8.986,13.6
+Hanging laundry,Laundry_C_003,174.665,25.129,12.8
+Hanging laundry,Laundry_C_004,-107.041,-26.568,12.0
+Hanging laundry,Laundry_C_005,60.725,-17.547,12.8
+Hanging laundry,Laundry_C_006,93.23,-12.439,13.6
+Hanging laundry,Laundry_C_007,-228.634,60.507,13.1
+Hanging laundry,Laundry_C_008,185.739,50.464,13.1
+Hanging laundry,Laundry_C_009,-144.802,-63.125,13.1
+Hanging laundry,Laundry_C_010,-80.373,-65.049,13.1
+Hanging laundry,Laundry_C_011,-203.376,-65.553,13.4
+Hanging laundry,Laundry_C_012,-187.741,-66.862,13.4
+Hanging laundry,Laundry_C_013,-35.862,-71.543,13.4
+Hanging laundry,Laundry_C_014,-115.925,77.507,13.4
+Hanging laundry,Laundry_C_015,-73.145,82.196,13.4
+Hanging laundry,Laundry_C_016,-19.166,82.511,13.4
+Hanging laundry,Laundry_C_017,28.852,94.781,13.4
+Hanging laundry,Laundry_C_018,-233.337,-86.822,12.6
+Hanging laundry,Laundry_C_019,-210.965,105.642,12.9
+Hanging laundry,Laundry_C_020,-191.648,120.491,13.7
+Hanging laundry,Laundry_C_021,19.95,127.038,13.7
+Hanging laundry,Laundry_C_022,155.788,129.469,13.7
+Hanging laundry,Laundry_C_023,-215.011,-122.789,13.7
+Hanging laundry,Laundry_C_024,-181.824,132.414,14.8
+Hanging laundry,Laundry_C_025,-159.205,128.489,14.8
+Hanging laundry,Laundry_C_026,-84.205,125.633,13.2
+Hanging laundry,Laundry_C_027,18.292,135.433,14.0
+Hanging laundry,Laundry_C_028,-174.124,-136.213,14.8
+Hanging laundry,Laundry_C_029,122.603,-126.544,14.0
+Hanging laundry,Laundry_C_030,-106.148,150.895,14.0
+Hanging laundry,Laundry_C_031,-55.911,150.955,14.0
+Hanging laundry,Laundry_C_032,-108.196,-159.656,14.0
+Hanging laundry,Laundry_C_033,87.913,-149.842,13.2
+Hanging laundry,Laundry_C_034,-122.138,159.872,14.3
+Hanging laundry,Laundry_C_035,186.436,165.573,13.5
+Hanging laundry,Laundry_C_036,-114.872,-180.076,14.3
+Hanging laundry,Laundry_C_037,15.419,-169.015,14.3
+Hanging laundry,Laundry_C_038,-120.021,178.052,14.3
+Hanging laundry,Laundry_C_039,-65.044,184.764,14.3
+Hanging laundry,Laundry_C_040,86.97,196.577,15.1
+Hanging laundry,Laundry_C_041,-224.949,-187.837,14.3
+Hanging laundry,Laundry_C_042,-138.084,-197.509,14.3
+Hanging laundry,Laundry_C_043,-76.711,-192.615,14.3
+Hanging laundry,Laundry_C_044,-60.691,-198.628,14.3
+Hanging laundry,Laundry_C_045,77.697,-182.491,14.3
+Hanging laundry,Laundry_C_046,-139.541,198.993,15.4
+Hanging laundry,Laundry_C_047,-20.219,202.343,14.6
+Hanging laundry,Laundry_C_048,-2.277,206.981,14.6
+Hanging laundry,Laundry_C_049,50.879,213.389,14.6
+Hanging laundry,Laundry_C_050,204.389,206.229,15.4
+Hanging laundry,Laundry_C_051,-176.396,-207.088,14.6
+Hanging laundry,Laundry_C_052,-168.828,-203.287,15.4
+Hanging laundry,Laundry_C_053,9.642,-199.774,14.6
+Hanging laundry,Laundry_C_054,35.344,-200.472,15.4
+Hanging laundry,Laundry_C_055,-158.822,220.924,15.4
+Hanging laundry,Laundry_C_056,-125.682,218.589,14.6
+Hanging laundry,Laundry_C_057,-98.884,209.957,15.4
+Hanging laundry,Laundry_C_058,55.909,225.713,14.6
+Hanging laundry,Laundry_C_059,77.042,-216.949,15.4
+Hanging laundry,Laundry_C_060,19.164,20.214,14.4
+Hanging laundry,Laundry_C_061,28.141,37.67,13.9
+Market stalls,Stall_Bread_001,-36.097,16.319,0.0
+Market stalls,Stall_Bread_002,-47.994,34.625,0.3
+Market stalls,Stall_Bread_003,12.963,34.569,0.3
+Market stalls,Stall_Cloth_001,-44.897,15.428,0.0
+Market stalls,Stall_Cloth_002,-21.594,37.435,0.3
+Market stalls,Stall_Cloth_003,12.327,25.369,0.0
+Market stalls,Stall_Fish_001,-22.897,17.835,0.0
+Market stalls,Stall_Fish_002,-34.794,35.919,0.3
+Market stalls,Stall_Fish_003,0.327,23.788,0.0
+Market stalls,Stall_Fruit_001,-49.297,15.025,0.0
+Market stalls,Stall_Fruit_002,-25.994,36.909,0.3
+Market stalls,Stall_Fruit_003,0.963,32.988,0.3
+Market stalls,Stall_Herbs_001,-18.497,18.377,0.0
+Market stalls,Stall_Herbs_002,0.655,28.388,0.181
+Market stalls,Stall_Lamps_001,-40.497,15.86,0.0
+Market stalls,Stall_Lamps_002,-17.194,37.977,0.3
+Market stalls,Stall_Lamps_003,12.655,29.969,0.181
+Market stalls,Stall_Pottery_001,-43.594,35.028,0.3
+Market stalls,Stall_Scrap_001,-27.297,17.309,0.0
+Market stalls,Stall_Scrap_002,-39.194,35.46,0.3
+Narrow passages,BrickPile_008,83.245,36.73,0.3
+Narrow passages,BrickPile_011,-141.5,-34.924,0.3
+Narrow passages,BrickPile_016,-224.758,67.196,0.6
+Narrow passages,BrickPile_017,-16.496,59.739,0.6
+Narrow passages,BrickPile_019,-230.983,-57.813,0.6
+Narrow passages,BrickPile_021,-183.009,-63.833,0.6
+Narrow passages,BrickPile_028,-225.312,100.681,0.9
+Narrow passages,BrickPile_029,-147.113,91.042,0.9
+Narrow passages,BrickPile_030,-27.069,92.048,0.9
+Narrow passages,BrickPile_031,46.891,101.192,0.9
+Narrow passages,BrickPile_032,83.198,103.717,0.9
+Narrow passages,BrickPile_037,201.259,95.735,0.9
+Narrow passages,BrickPile_039,-157.191,-100.415,0.9
+Narrow passages,BrickPile_040,-171.804,-98.684,0.9
+Narrow passages,BrickPile_042,24.455,-92.346,0.9
+Narrow passages,BrickPile_050,-221.046,133.468,1.2
+Narrow passages,BrickPile_052,-104.923,121.577,1.2
+Narrow passages,BrickPile_053,-21.824,126.43,1.2
+Narrow passages,BrickPile_055,-52.57,-135.449,1.2
+Narrow passages,BrickPile_057,82.061,-121.6,1.2
+Narrow passages,BrickPile_061,-125.814,155.836,1.5
+Narrow passages,BrickPile_062,41.207,168.119,1.5
+Narrow passages,BrickPile_063,155.162,166.936,1.5
+Narrow passages,BrickPile_064,174.769,164.012,1.5
+Narrow passages,BrickPile_065,194.447,162.688,1.5
+Narrow passages,BrickPile_067,-167.977,-165.543,1.5
+Narrow passages,BrickPile_068,-64.425,-170.048,1.5
+Narrow passages,BrickPile_070,-164.489,192.695,1.8
+Narrow passages,BrickPile_071,-68.522,189.401,1.8
+Narrow passages,BrickPile_073,56.355,203.132,1.8
+Narrow passages,BrickPile_074,64.939,203.693,1.8
+Narrow passages,BrickPile_076,-14.195,-198.717,1.8
+Narrow passages,BrickPile_077,-31.433,-200.788,1.8
+Narrow passages,BrickPile_078,79.396,-188.84,1.8
+Narrow passages,Bucket_013,82.345,36.695,0.3
+Narrow passages,Bucket_016,-140.604,-35.007,0.3
+Narrow passages,Bucket_024,-225.652,67.295,0.6
+Narrow passages,Bucket_026,-17.39,59.629,0.6
+Narrow passages,Bucket_029,-230.088,-57.908,0.6
+Narrow passages,Bucket_032,-182.116,-63.95,0.6
+Narrow passages,Bucket_044,-226.207,100.776,0.9
+Narrow passages,Bucket_045,-148.008,91.137,0.9
+Narrow passages,Bucket_047,-27.964,91.947,0.9
+Narrow passages,Bucket_048,45.995,101.101,0.9
+Narrow passages,Bucket_049,82.298,103.696,0.9
+Narrow passages,Bucket_054,200.359,95.724,0.9
+Narrow passages,Bucket_057,-156.297,-100.517,0.9
+Narrow passages,Bucket_058,-170.911,-98.795,0.9
+Narrow passages,Bucket_060,25.349,-92.245,0.9
+Narrow passages,Bucket_075,-221.94,133.567,1.2
+Narrow passages,Bucket_079,-105.823,121.602,1.2
+Narrow passages,Bucket_080,-22.717,126.318,1.2
+Narrow passages,Bucket_082,-51.673,-135.364,1.2
+Narrow passages,Bucket_084,82.961,-121.577,1.2
+Narrow passages,Bucket_091,-126.713,155.884,1.5
+Narrow passages,Bucket_093,40.312,168.03,1.5
+Narrow passages,Bucket_094,154.27,167.06,1.5
+Narrow passages,Bucket_095,173.877,164.131,1.5
+Narrow passages,Bucket_096,193.548,162.725,1.5
+Narrow passages,Bucket_098,-167.083,-165.654,1.5
+Narrow passages,Bucket_099,-63.527,-169.987,1.5
+Narrow passages,Bucket_104,-165.383,192.797,1.8
+Narrow passages,Bucket_105,-69.42,189.342,1.8
+Narrow passages,Bucket_108,55.458,203.062,1.8
+Narrow passages,Bucket_109,64.04,203.647,1.8
+Narrow passages,Bucket_111,-13.302,-198.605,1.8
+Narrow passages,Bucket_112,-30.539,-200.687,1.8
+Narrow passages,Bucket_113,80.296,-188.8,1.8
+Narrow passages,Crate_C_010,-115.335,21.517,0.3
+Narrow passages,Crate_C_011,-101.34,21.032,0.3
+Narrow passages,Crate_C_015,-88.717,-36.864,0.3
+Narrow passages,Crate_C_019,9.513,-27.281,0.3
+Narrow passages,Crate_C_020,24.663,-25.395,0.3
+Narrow passages,Crate_C_021,72.701,-21.359,0.3
+Narrow passages,Crate_C_022,86.59,-20.977,0.3
+Narrow passages,Crate_C_023,118.444,-21.676,0.3
+Narrow passages,Crate_C_024,134.488,-22.796,0.3
+Narrow passages,Crate_C_046,-212.871,-59.932,0.6
+Narrow passages,Crate_C_049,-125.562,-69.682,0.6
+Narrow passages,Crate_C_051,2.637,-61.515,0.6
+Narrow passages,Crate_C_065,-96.731,87.973,0.9
+Narrow passages,Crate_C_072,175.105,97.633,0.9
+Narrow passages,Crate_C_087,-198.015,130.593,1.2
+Narrow passages,Crate_C_088,-96.272,121.456,1.2
+Narrow passages,Crate_C_095,-220.641,-125.638,1.2
+Narrow passages,Crate_C_106,-232.347,167.902,1.5
+Narrow passages,Crate_C_113,-24.013,160.001,1.5
+Narrow passages,Crate_C_118,-74.034,-170.558,1.5
+Narrow passages,Crate_C_120,26.725,-159.673,1.5
+Narrow passages,Crate_C_129,-231.629,201.118,1.8
+Narrow passages,Crate_C_133,-34.952,192.44,1.8
+Narrow passages,Crate_C_134,4.046,197.4,1.8
+Narrow passages,Crate_C_139,195.498,196.217,1.8
+Narrow passages,Crate_C_141,-148.076,-201.147,1.8
+Narrow passages,Crate_C_142,-133.537,-202.561,1.8
+Narrow passages,Crate_C_147,86.427,-188.598,1.8
+Narrow passages,WheelBroken_005,-114.336,21.468,0.3
+Narrow passages,WheelBroken_006,-100.34,21.018,0.3
+Narrow passages,WheelBroken_007,-89.717,-36.879,0.3
+Narrow passages,WheelBroken_009,8.521,-27.41,0.3
+Narrow passages,WheelBroken_010,23.67,-25.515,0.3
+Narrow passages,WheelBroken_011,71.702,-21.4,0.3
+Narrow passages,WheelBroken_012,85.59,-20.995,0.3
+Narrow passages,WheelBroken_013,117.446,-21.619,0.3
+Narrow passages,WheelBroken_014,133.491,-22.71,0.3
+Narrow passages,WheelBroken_023,-213.863,-59.81,0.6
+Narrow passages,WheelBroken_026,-126.561,-69.629,0.6
+Narrow passages,WheelBroken_027,1.645,-61.646,0.6
+Narrow passages,WheelBroken_032,-95.731,87.967,0.9
+Narrow passages,WheelBroken_033,176.095,97.492,0.9
+Narrow passages,WheelBroken_037,-197.023,130.463,1.2
+Narrow passages,WheelBroken_038,-95.272,121.452,1.2
+Narrow passages,WheelBroken_039,-221.634,-125.528,1.2
+Narrow passages,WheelBroken_045,-231.353,167.796,1.5
+Narrow passages,WheelBroken_046,-23.021,160.124,1.5
+Narrow passages,WheelBroken_048,-75.033,-170.591,1.5
+Narrow passages,WheelBroken_049,25.732,-159.792,1.5
+Narrow passages,WheelBroken_055,-230.635,201.008,1.8
+Narrow passages,WheelBroken_058,-33.958,192.552,1.8
+Narrow passages,WheelBroken_059,5.038,197.531,1.8
+Narrow passages,WheelBroken_061,196.498,196.197,1.8
+Narrow passages,WheelBroken_062,-149.07,-201.041,1.8
+Narrow passages,WheelBroken_063,-134.534,-202.473,1.8
+Narrow passages,WheelBroken_065,85.427,-188.617,1.8
+Outhouses,Outhouse_001,-152.194,36.247,0.3
+Outhouses,Outhouse_002,-227.929,46.817,0.3
+Raised machinery,RoofMachine_A_001,40.981,29.258,12.0
+Raised machinery,RoofMachine_A_002,178.603,25.136,12.8
+Raised machinery,RoofMachine_A_003,-212.735,-21.256,12.8
+Raised machinery,RoofMachine_A_004,175.448,-16.15,12.0
+Raised machinery,RoofMachine_A_005,-186.315,-32.07,13.1
+Raised machinery,RoofMachine_A_006,-125.398,-39.164,13.1
+Raised machinery,RoofMachine_A_007,-68.149,-40.416,13.1
+Raised machinery,RoofMachine_A_008,-48.292,-39.818,13.1
+Raised machinery,RoofMachine_A_009,4.723,-31.995,13.1
+Raised machinery,RoofMachine_A_010,82.141,-23.728,13.1
+Raised machinery,RoofMachine_A_011,-156.382,53.789,13.9
+Raised machinery,RoofMachine_A_012,15.313,59.408,13.1
+Raised machinery,RoofMachine_A_013,127.266,65.94,13.1
+Raised machinery,RoofMachine_A_014,-108.351,-65.316,13.9
+Raised machinery,RoofMachine_A_015,98.971,-49.631,13.1
+Raised machinery,RoofMachine_A_016,-194.509,67.817,13.4
+Raised machinery,RoofMachine_A_017,-136.425,60.818,13.4
+Raised machinery,RoofMachine_A_018,-82.599,58.735,14.2
+Raised machinery,RoofMachine_A_019,141.192,74.258,12.6
+Raised machinery,RoofMachine_A_020,-214.401,-63.151,12.6
+Raised machinery,RoofMachine_A_021,-146.163,-73.864,14.2
+Raised machinery,RoofMachine_A_022,71.587,-57.774,12.6
+Raised machinery,RoofMachine_A_023,2.765,91.23,14.2
+Raised machinery,RoofMachine_A_024,38.932,-84.548,13.4
+Raised machinery,RoofMachine_A_025,-51.694,93.694,13.7
+Raised machinery,RoofMachine_A_026,49.031,104.653,13.7
+Raised machinery,RoofMachine_A_027,98.121,-99.105,12.9
+Raised machinery,RoofMachine_A_028,-51.436,118.199,13.7
+Raised machinery,RoofMachine_A_029,-45.335,-123.908,13.7
+Raised machinery,RoofMachine_A_030,43.284,-119.491,13.7
+Raised machinery,RoofMachine_A_031,-145.661,132.845,14.0
+Raised machinery,RoofMachine_A_032,4.542,133.228,14.0
+Raised machinery,RoofMachine_A_033,158.634,-135.87,14.8
+Raised machinery,RoofMachine_A_034,44.611,162.949,14.0
+Raised machinery,RoofMachine_A_035,171.646,159.895,14.0
+Raised machinery,RoofMachine_A_036,-183.575,165.763,14.3
+Raised machinery,RoofMachine_A_037,-78.893,163.639,15.1
+Raised machinery,RoofMachine_A_038,-179.521,-166.626,15.1
+Raised machinery,RoofMachine_A_039,29.416,-163.068,14.3
+Raised machinery,RoofMachine_A_040,54.286,198.098,14.3
+Raised machinery,RoofMachine_A_041,168.782,193.742,14.3
+Raised machinery,RoofMachine_A_042,-105.118,-199.438,14.3
+Raised machinery,RoofMachine_A_043,3.219,-191.526,15.1
+Raised machinery,RoofMachine_A_044,68.645,210.897,15.4
+Raised machinery,RoofMachine_A_045,-17.615,-202.313,14.6
+Raised machinery,RoofMachine_A_046,-145.056,218.714,15.4
+Raised machinery,RoofMachine_A_047,20.783,228.287,14.6
+Raised machinery,RoofMachine_A_048,205.248,218.282,15.4
+Raised machinery,RoofMachine_A_049,90.94,-218.218,14.6
+Raised machinery,RoofMachine_A_050,-210.494,23.942,11.2
+Raised machinery,RoofMachine_A_051,126.863,-152.21,13.6
+Raised machinery,RoofMachine_B_001,78.684,32.503,12.8
+Raised machinery,RoofMachine_B_002,128.677,30.327,12.8
+Raised machinery,RoofMachine_B_003,138.409,29.36,12.0
+Raised machinery,RoofMachine_B_004,-186.064,-20.54,12.8
+Raised machinery,RoofMachine_B_005,-110.923,-31.775,12.0
+Raised machinery,RoofMachine_B_006,-83.609,-32.423,12.8
+Raised machinery,RoofMachine_B_007,175.655,-23.812,12.0
+Raised machinery,RoofMachine_B_008,39.325,36.438,13.1
+Raised machinery,RoofMachine_B_009,78.605,39.611,13.1
+Raised machinery,RoofMachine_B_010,-210.255,-33.129,12.3
+Raised machinery,RoofMachine_B_011,-110.6,-39.841,13.1
+Raised machinery,RoofMachine_B_012,-39.528,-36.219,13.1
+Raised machinery,RoofMachine_B_013,37.173,-27.272,13.1
+Raised machinery,RoofMachine_B_014,-193.089,59.369,13.1
+Raised machinery,RoofMachine_B_015,49.137,61.309,13.1
+Raised machinery,RoofMachine_B_016,-222.563,-53.944,13.1
+Raised machinery,RoofMachine_B_017,-157.765,-62.999,13.9
+Raised machinery,RoofMachine_B_018,-68.001,-63.762,13.1
+Raised machinery,RoofMachine_B_019,-35.34,-62.078,13.1
+Raised machinery,RoofMachine_B_020,80.149,-42.839,13.1
+Raised machinery,RoofMachine_B_021,132.623,-44.765,13.1
+Raised machinery,RoofMachine_B_022,178.927,-56.344,13.1
+Raised machinery,RoofMachine_B_023,-221.991,77.233,12.6
+Raised machinery,RoofMachine_B_024,6.11,71.807,14.2
+Raised machinery,RoofMachine_B_025,-142.085,-71.891,14.2
+Raised machinery,RoofMachine_B_026,60.797,-58.353,13.4
+Raised machinery,RoofMachine_B_027,91.92,-63.596,12.6
+Raised machinery,RoofMachine_B_028,133.629,-59.798,13.4
+Raised machinery,RoofMachine_B_029,142.784,-63.08,13.4
+Raised machinery,RoofMachine_B_030,-58.244,84.543,13.4
+Raised machinery,RoofMachine_B_031,9.411,87.554,14.2
+Raised machinery,RoofMachine_B_032,33.527,94.901,13.4
+Raised machinery,RoofMachine_B_033,-220.565,-79.837,13.4
+Raised machinery,RoofMachine_B_034,-148.968,-90.86,13.4
+Raised machinery,RoofMachine_B_035,-58.393,-97.342,14.2
+Raised machinery,RoofMachine_B_036,21.957,-81.409,14.2
+Raised machinery,RoofMachine_B_037,-179.135,99.01,13.7
+Raised machinery,RoofMachine_B_038,-168.931,103.703,13.7
+Raised machinery,RoofMachine_B_039,65.654,106.629,13.7
+Raised machinery,RoofMachine_B_040,157.677,103.761,13.7
+Raised machinery,RoofMachine_B_041,-232.312,-94.159,13.7
+Raised machinery,RoofMachine_B_042,-214.787,-96.496,12.9
+Raised machinery,RoofMachine_B_043,-22.931,-105.78,13.7
+Raised machinery,RoofMachine_B_044,2.865,-102.888,13.7
+Raised machinery,RoofMachine_B_045,32.154,-102.082,13.7
+Raised machinery,RoofMachine_B_046,118.851,-92.892,13.7
+Raised machinery,RoofMachine_B_047,143.086,-99.822,13.7
+Raised machinery,RoofMachine_B_048,-206.671,121.046,13.7
+Raised machinery,RoofMachine_B_049,-114.137,109.936,13.7
+Raised machinery,RoofMachine_B_050,46.044,129.806,13.7
+Raised machinery,RoofMachine_B_051,-220.723,-119.211,13.7
+Raised machinery,RoofMachine_B_052,-160.474,-128.482,13.7
+Raised machinery,RoofMachine_B_053,-106.824,131.45,13.2
+Raised machinery,RoofMachine_B_054,-77.08,126.073,13.2
+Raised machinery,RoofMachine_B_055,-29.56,134.018,14.8
+Raised machinery,RoofMachine_B_056,138.04,139.395,14.0
+Raised machinery,RoofMachine_B_057,-197.491,-132.835,14.0
+Raised machinery,RoofMachine_B_058,-145.857,-137.717,14.0
+Raised machinery,RoofMachine_B_059,156.141,-128.733,14.8
+Raised machinery,RoofMachine_B_060,-220.727,161.648,14.0
+Raised machinery,RoofMachine_B_061,-59.902,149.702,14.0
+Raised machinery,RoofMachine_B_062,145.007,162.807,13.2
+Raised machinery,RoofMachine_B_063,154.5,161.81,14.0
+Raised machinery,RoofMachine_B_064,185.359,157.644,13.2
+Raised machinery,RoofMachine_B_065,-217.903,-149.761,13.2
+Raised machinery,RoofMachine_B_066,-195.757,-157.459,14.0
+Raised machinery,RoofMachine_B_067,-106.045,-165.802,14.0
+Raised machinery,RoofMachine_B_068,-39.693,-161.363,14.0
+Raised machinery,RoofMachine_B_069,43.251,-153.213,14.0
+Raised machinery,RoofMachine_B_070,-118.903,159.687,14.3
+Raised machinery,RoofMachine_B_071,126.518,172.535,14.3
+Raised machinery,RoofMachine_B_072,-30.135,-175.816,15.1
+Raised machinery,RoofMachine_B_073,-234.066,196.259,13.5
+Raised machinery,RoofMachine_B_074,-149.419,187.024,14.3
+Raised machinery,RoofMachine_B_075,-38.002,180.415,15.1
+Raised machinery,RoofMachine_B_076,155.87,188.522,13.5
+Raised machinery,RoofMachine_B_077,192.001,186.07,14.3
+Raised machinery,RoofMachine_B_078,-57.245,-195.696,14.3
+Raised machinery,RoofMachine_B_079,-147.354,194.317,15.4
+Raised machinery,RoofMachine_B_080,15.578,205.579,14.6
+Raised machinery,RoofMachine_B_081,-161.259,-202.539,15.4
+Raised machinery,RoofMachine_B_082,6.02,-204.112,14.6
+Raised machinery,RoofMachine_B_083,64.096,-192.711,15.4
+Raised machinery,RoofMachine_B_084,16.209,226.983,14.6
+Raised machinery,RoofMachine_B_085,68.164,227.31,15.4
+Raised machinery,RoofMachine_B_086,-202.822,-222.673,14.6
+Raised machinery,RoofMachine_B_087,-60.093,-231.887,14.6
+Raised machinery,RoofMachine_B_088,32.938,-218.313,15.4
+Raised machinery,RoofMachine_B_089,28.922,-221.704,15.4
+Raised machinery,RoofMachine_B_090,-63.366,11.159,13.6
+Raised machinery,RoofMachine_B_091,138.423,-146.999,13.6
+Raised machinery,RoofMachine_B_092,178.782,-184.649,13.3
+Raised machinery,RoofMachine_B_093,155.618,-200.15,13.6
+Raised machinery,RoofMachine_B_094,200.334,-203.777,13.6
+Raised machinery,RoofMachine_C_001,-97.352,15.783,12.8
+Raised machinery,RoofMachine_C_002,-46.135,-26.044,12.8
+Raised machinery,RoofMachine_C_003,16.545,-21.343,14.4
+Raised machinery,RoofMachine_C_004,-135.378,33.169,13.1
+Raised machinery,RoofMachine_C_005,-87.758,26.796,13.9
+Raised machinery,RoofMachine_C_006,-76.644,29.466,14.7
+Raised machinery,RoofMachine_C_007,123.267,39.166,13.1
+Raised machinery,RoofMachine_C_008,-163.575,-38.899,13.1
+Raised machinery,RoofMachine_C_009,-63.812,-39.869,13.1
+Raised machinery,RoofMachine_C_010,10.094,-30.626,13.1
+Raised machinery,RoofMachine_C_011,72.15,-24.564,12.3
+Raised machinery,RoofMachine_C_012,87.296,-30.912,13.1
+Raised machinery,RoofMachine_C_013,-162.226,50.441,13.9
+Raised machinery,RoofMachine_C_014,-27.709,47.322,13.9
+Raised machinery,RoofMachine_C_015,-185.219,-58.907,13.1
+Raised machinery,RoofMachine_C_016,76.173,-49.397,13.1
+Raised machinery,RoofMachine_C_017,-107.016,65.281,13.4
+Raised machinery,RoofMachine_C_018,158.639,69.823,13.4
+Raised machinery,RoofMachine_C_019,-93.992,-81.771,14.2
+Raised machinery,RoofMachine_C_020,77.637,-59.083,12.6
+Raised machinery,RoofMachine_C_021,-134.169,85.803,13.4
+Raised machinery,RoofMachine_C_022,-126.429,-97.841,13.4
+Raised machinery,RoofMachine_C_023,29.111,-87.183,14.2
+Raised machinery,RoofMachine_C_024,99.337,-78.23,13.4
+Raised machinery,RoofMachine_C_025,-73.817,99.165,12.9
+Raised machinery,RoofMachine_C_026,20.459,103.223,14.5
+Raised machinery,RoofMachine_C_027,160.784,107.406,13.7
+Raised machinery,RoofMachine_C_028,-146.373,-104.723,13.7
+Raised machinery,RoofMachine_C_029,56.857,-95.052,14.5
+Raised machinery,RoofMachine_C_030,115.167,-91.467,13.7
+Raised machinery,RoofMachine_C_031,135.764,-94.0,13.7
+Raised machinery,RoofMachine_C_032,42.645,129.497,13.7
+Raised machinery,RoofMachine_C_033,183.567,126.035,13.7
+Raised machinery,RoofMachine_C_034,-182.224,-127.194,13.7
+Raised machinery,RoofMachine_C_035,-146.281,-130.37,13.7
+Raised machinery,RoofMachine_C_036,65.4,-109.798,13.7
+Raised machinery,RoofMachine_C_037,-232.531,-126.885,13.2
+Raised machinery,RoofMachine_C_038,-162.52,-136.272,14.8
+Raised machinery,RoofMachine_C_039,-111.969,-140.904,13.2
+Raised machinery,RoofMachine_C_040,-64.081,-141.397,14.0
+Raised machinery,RoofMachine_C_041,-112.568,147.259,14.0
+Raised machinery,RoofMachine_C_042,-177.022,-158.646,14.8
+Raised machinery,RoofMachine_C_043,-137.316,-164.297,14.0
+Raised machinery,RoofMachine_C_044,-38.732,-164.157,14.0
+Raised machinery,RoofMachine_C_045,62.15,-152.18,14.0
+Raised machinery,RoofMachine_C_046,-181.02,164.321,14.3
+Raised machinery,RoofMachine_C_047,174.011,168.686,14.3
+Raised machinery,RoofMachine_C_048,-184.511,189.13,14.3
+Raised machinery,RoofMachine_C_049,-163.67,189.043,14.3
+Raised machinery,RoofMachine_C_050,-109.13,177.384,15.1
+Raised machinery,RoofMachine_C_051,157.908,191.54,13.5
+Raised machinery,RoofMachine_C_052,-206.484,-190.102,13.5
+Raised machinery,RoofMachine_C_053,-40.412,-196.46,14.3
+Raised machinery,RoofMachine_C_054,-24.586,-187.847,14.3
+Raised machinery,RoofMachine_C_055,-13.672,-187.746,15.1
+Raised machinery,RoofMachine_C_056,-64.39,192.307,14.6
+Raised machinery,RoofMachine_C_057,37.24,205.51,13.8
+Raised machinery,RoofMachine_C_058,66.53,206.553,15.4
+Raised machinery,RoofMachine_C_059,-205.336,-203.525,14.6
+Raised machinery,RoofMachine_C_060,58.344,-201.157,15.4
+Raised machinery,RoofMachine_C_061,-199.343,226.912,14.6
+Raised machinery,RoofMachine_C_062,-82.538,210.542,14.6
+Raised machinery,RoofMachine_C_063,-44.37,212.843,14.6
+Raised machinery,RoofMachine_C_064,-19.746,215.752,14.6
+Raised machinery,RoofMachine_C_065,166.967,226.645,14.6
+Raised machinery,RoofMachine_C_066,-227.116,-214.229,14.6
+Raised machinery,RoofMachine_C_067,-213.036,-215.065,14.6
+Raised machinery,RoofMachine_C_068,-141.962,-230.245,15.4
+Raised machinery,RoofMachine_C_069,-104.704,-232.546,13.8
+Raised machinery,RoofMachine_C_070,14.929,-224.098,14.6
+Recessed doorways,Bld_A01_010,-204.19,78.42,0.76
+Recessed doorways,Bld_A01_017,-219.89,-77.62,0.76
+Recessed doorways,Bld_A01_019,96.21,-73.03,0.76
+Recessed doorways,Bld_A01_020,-17.48,106.85,1.06
+Recessed doorways,Bld_A01_023,-207.32,117.0,1.06
+Recessed doorways,Bld_A01_038,204.76,176.4,1.66
+Recessed doorways,Bld_A02_005,-82.5,-83.71,0.76
+Recessed doorways,Bld_A02_018,-51.22,175.74,1.66
+Recessed doorways,Bld_A02_020,-160.62,205.89,1.96
+Recessed doorways,Bld_A03_007,50.66,-41.22,0.46
+Recessed doorways,Bld_A03_019,21.48,-111.39,1.06
+Recessed doorways,Bld_A04_022,-42.89,75.38,0.76
+Recessed doorways,Bld_A04_034,62.5,121.2,1.06
+Recessed doorways,Bld_A04_039,40.69,147.9,1.36
+Recessed doorways,Bld_A04_046,1.52,-147.79,1.36
+Recessed doorways,Bld_A04_051,-145.46,175.82,1.66
+Recessed doorways,Bld_A04_075,57.65,183.16,1.66
+Recessed doorways,Bld_A05_002,-166.54,-17.18,0.16
+Recessed doorways,Bld_A05_005,-212.17,-45.03,0.46
+Recessed doorways,Bld_A05_014,-97.82,-117.5,1.06
+Recessed doorways,Bld_A05_019,-95.57,135.0,1.36
+Recessed doorways,Bld_A05_035,152.31,219.05,1.96
+Recessed doorways,Bld_A07_010,40.56,-104.22,1.06
+Recessed doorways,Bld_A07_029,-149.06,-219.55,1.96
+Recessed doorways,Bld_A10_005,-102.11,39.62,0.46
+Recessed doorways,Bld_A10_013,61.6,116.09,1.06
+Recessed doorways,Bld_A10_023,-103.46,140.07,1.36
+Recessed doorways,Bld_A10_025,172.51,149.54,1.36
+Recessed doorways,Bld_A10_026,-140.03,-153.82,1.36
+Recessed doorways,Bld_A10_028,-104.8,-184.36,1.66
+Recessed doorways,Bld_A10_036,89.98,-202.08,1.96
+Recessed doorways,Bld_A10_037,-123.32,207.63,1.96
+Recessed doorways,Bld_A10_040,10.0,-40.88,0.46
+Recessed doorways,Bld_A11_002,-112.32,-122.25,1.06
+Recessed doorways,Bld_A12_001,-177.92,12.57,0.16
+Recessed doorways,Bld_A12_005,157.33,46.91,0.46
+Recessed doorways,Bld_A12_013,-217.38,-73.03,0.76
+Recessed doorways,Bld_A12_029,-212.41,179.25,1.66
+Recessed doorways,Bld_A12_032,-208.31,-178.71,1.66
+Recessed doorways,Bld_A12_035,120.29,217.12,1.96
+Recessed doorways,Bld_A12_036,-54.67,-216.59,1.96
+Recessed doorways,Bld_A12_040,150.17,-37.98,0.46
+Recessed doorways,Bld_A12_042,-85.31,-88.8,0.76
+Recessed doorways,Bld_A14_022,74.23,189.15,1.66
+Recessed doorways,Bld_A15_009,-80.62,-55.14,0.46
+Recessed doorways,Bld_A15_024,-233.51,-104.6,1.06
+Recessed doorways,Bld_A15_040,28.9,-173.06,1.66
+Recessed doorways,Bld_A15_049,8.59,216.6,1.96
+Recessed doorways,Bld_A15_058,-192.57,110.34,1.06
+Recessed doorways,Bld_A15_060,209.89,114.42,1.06
+Recessed doorways,Bld_A15_066,-15.82,-217.52,1.96
+Recessed doorways,Bld_A15_070,-73.03,68.36,0.76
+Recessed doorways,Bld_A15_071,-74.15,-189.14,1.66
+Recessed doorways,Bld_A16_007,12.64,-141.25,1.36
+Recessed doorways,Bld_A19_001,-88.23,34.51,0.46
+Recessed doorways,Bld_A19_015,-80.61,168.78,1.66
+Recessed doorways,Bld_A19_021,57.13,-175.22,1.66
+Recessed doorways,Bld_A20_002,120.71,-6.79,0.16
+Recessed doorways,Bld_A20_012,153.24,-138.67,1.36
+Recessed doorways,Bld_A21_004,-123.08,-49.82,0.46
+Recessed doorways,Bld_A21_027,-121.46,-150.32,1.36
+Recessed doorways,Bld_A21_041,-37.48,205.79,1.96
+Recessed doorways,Bld_A21_048,61.86,54.05,0.46
+Recessed doorways,Bld_A21_061,-179.49,-210.97,1.96
+Recessed doorways,Bld_A22_002,100.61,21.98,0.16
+Recessed doorways,Bld_A22_009,-76.24,106.79,1.06
+Recessed doorways,Bld_A22_013,30.85,151.91,1.36
+Recessed doorways,Bld_A23_001,79.98,88.61,0.76
+Recessed doorways,Bld_A24_016,57.73,-69.2,0.76
+Recessed doorways,Bld_A24_037,188.17,143.17,1.36
+Recessed doorways,Bld_A24_055,-223.17,147.34,1.36
+Recessed doorways,Bld_Warehouse_B_005,180.53,-197.83,1.9
+Recessed doorways,Enter_Home_A_002,-156.89,77.24,0.76
+Recessed doorways,Enter_Home_B_001,67.61,82.97,0.76
+Recessed doorways,Enter_Shop_C_001,-32.42,-17.85,0.16
+Recessed doorways,Story_Clinic_001,-214.86,18.36,0.16
+Recessed doorways,Story_ConfiscatedWarehouse_001,158.3,-143.95,1.3
+Rooftop gardens,RoofGarden_A_001,-174.979,21.544,12.0
+Rooftop gardens,RoofGarden_A_002,-145.48,18.169,12.8
+Rooftop gardens,RoofGarden_A_003,-116.768,16.811,13.6
+Rooftop gardens,RoofGarden_A_004,-76.745,14.544,13.6
+Rooftop gardens,RoofGarden_A_005,84.2,27.288,12.8
+Rooftop gardens,RoofGarden_A_006,158.561,27.569,12.8
+Rooftop gardens,RoofGarden_A_007,55.3,-17.278,12.8
+Rooftop gardens,RoofGarden_A_008,121.019,-16.815,13.6
+Rooftop gardens,RoofGarden_A_009,-100.255,25.409,13.9
+Rooftop gardens,RoofGarden_A_010,-85.321,30.399,13.9
+Rooftop gardens,RoofGarden_A_011,125.646,42.479,13.1
+Rooftop gardens,RoofGarden_A_012,179.76,35.059,13.1
+Rooftop gardens,RoofGarden_A_013,-174.395,-34.929,13.1
+Rooftop gardens,RoofGarden_A_014,-102.241,-39.691,13.1
+Rooftop gardens,RoofGarden_A_015,-80.641,-41.491,13.1
+Rooftop gardens,RoofGarden_A_016,95.83,-24.127,13.1
+Rooftop gardens,RoofGarden_A_017,124.079,-30.992,13.1
+Rooftop gardens,RoofGarden_A_018,-146.045,50.011,13.1
+Rooftop gardens,RoofGarden_A_019,-89.136,50.088,13.1
+Rooftop gardens,RoofGarden_A_020,-70.967,44.389,13.9
+Rooftop gardens,RoofGarden_A_021,-202.069,-56.299,12.3
+Rooftop gardens,RoofGarden_A_022,-167.596,-56.581,13.9
+Rooftop gardens,RoofGarden_A_023,-94.669,-65.707,13.1
+Rooftop gardens,RoofGarden_A_024,54.514,-45.093,12.3
+Rooftop gardens,RoofGarden_A_025,95.042,-44.244,13.1
+Rooftop gardens,RoofGarden_A_026,113.311,-49.167,13.1
+Rooftop gardens,RoofGarden_A_027,-191.108,67.326,13.4
+Rooftop gardens,RoofGarden_A_028,-20.662,62.972,13.4
+Rooftop gardens,RoofGarden_A_029,122.167,73.21,13.4
+Rooftop gardens,RoofGarden_A_030,-218.606,-62.477,12.6
+Rooftop gardens,RoofGarden_A_031,-121.903,-74.671,13.4
+Rooftop gardens,RoofGarden_A_032,-109.051,-77.879,13.4
+Rooftop gardens,RoofGarden_A_033,65.088,98.312,12.6
+Rooftop gardens,RoofGarden_A_034,189.591,84.352,13.4
+Rooftop gardens,RoofGarden_A_035,-210.244,-85.324,13.4
+Rooftop gardens,RoofGarden_A_036,-111.011,-99.66,13.4
+Rooftop gardens,RoofGarden_A_037,61.909,-83.337,13.4
+Rooftop gardens,RoofGarden_A_038,-15.465,96.897,13.7
+Rooftop gardens,RoofGarden_A_039,75.69,112.071,12.9
+Rooftop gardens,RoofGarden_A_040,14.483,-97.612,13.7
+Rooftop gardens,RoofGarden_A_041,141.38,-94.237,13.7
+Rooftop gardens,RoofGarden_A_042,-221.932,127.663,13.7
+Rooftop gardens,RoofGarden_A_043,-208.87,126.846,13.7
+Rooftop gardens,RoofGarden_A_044,-182.521,124.47,14.5
+Rooftop gardens,RoofGarden_A_045,-113.488,117.281,13.7
+Rooftop gardens,RoofGarden_A_046,-62.756,111.468,12.9
+Rooftop gardens,RoofGarden_A_047,14.063,126.261,13.7
+Rooftop gardens,RoofGarden_A_048,-228.852,-117.65,13.7
+Rooftop gardens,RoofGarden_A_049,-200.114,-123.38,12.9
+Rooftop gardens,RoofGarden_A_050,-164.011,-123.953,13.7
+Rooftop gardens,RoofGarden_A_051,55.948,-117.432,14.5
+Rooftop gardens,RoofGarden_A_052,27.312,135.573,14.0
+Rooftop gardens,RoofGarden_A_053,184.403,133.567,14.0
+Rooftop gardens,RoofGarden_A_054,70.641,-125.852,14.0
+Rooftop gardens,RoofGarden_A_055,-230.401,163.638,14.0
+Rooftop gardens,RoofGarden_A_056,57.713,163.673,14.0
+Rooftop gardens,RoofGarden_A_057,59.857,157.124,14.0
+Rooftop gardens,RoofGarden_A_058,1.741,-151.026,14.0
+Rooftop gardens,RoofGarden_A_059,77.348,-150.93,14.0
+Rooftop gardens,RoofGarden_A_060,73.649,-150.929,14.0
+Rooftop gardens,RoofGarden_A_061,101.552,173.8,14.3
+Rooftop gardens,RoofGarden_A_062,139.788,171.763,14.3
+Rooftop gardens,RoofGarden_A_063,186.782,171.4,13.5
+Rooftop gardens,RoofGarden_A_064,-227.728,-161.454,14.3
+Rooftop gardens,RoofGarden_A_065,-228.643,-168.106,14.3
+Rooftop gardens,RoofGarden_A_066,-167.166,-173.634,15.1
+Rooftop gardens,RoofGarden_A_067,-139.152,-179.46,14.3
+Rooftop gardens,RoofGarden_A_068,-44.938,-176.297,14.3
+Rooftop gardens,RoofGarden_A_069,58.59,-160.199,15.1
+Rooftop gardens,RoofGarden_A_070,-159.428,186.576,14.3
+Rooftop gardens,RoofGarden_A_071,-111.245,184.066,15.1
+Rooftop gardens,RoofGarden_A_072,-83.387,184.197,14.3
+Rooftop gardens,RoofGarden_A_073,-115.837,-198.157,14.3
+Rooftop gardens,RoofGarden_A_074,-27.451,-193.369,14.3
+Rooftop gardens,RoofGarden_A_075,22.475,-182.555,15.1
+Rooftop gardens,RoofGarden_A_076,24.074,-189.479,15.1
+Rooftop gardens,RoofGarden_A_077,-213.094,203.384,14.6
+Rooftop gardens,RoofGarden_A_078,-186.222,198.473,14.6
+Rooftop gardens,RoofGarden_A_079,-82.806,193.135,14.6
+Rooftop gardens,RoofGarden_A_080,19.48,203.08,14.6
+Rooftop gardens,RoofGarden_A_081,-226.826,-195.271,14.6
+Rooftop gardens,RoofGarden_A_082,-193.045,-206.061,14.6
+Rooftop gardens,RoofGarden_A_083,-72.62,-208.279,13.8
+Rooftop gardens,RoofGarden_A_084,31.877,-196.809,15.4
+Rooftop gardens,RoofGarden_A_085,-233.166,222.824,13.8
+Rooftop gardens,RoofGarden_A_086,-233.287,229.493,13.8
+Rooftop gardens,RoofGarden_A_087,-110.016,211.213,15.4
+Rooftop gardens,RoofGarden_A_088,-195.089,-222.077,14.6
+Rooftop gardens,RoofGarden_A_089,-26.403,-229.203,14.6
+Rooftop gardens,RoofGarden_A_090,-14.939,-226.934,14.6
+Rooftop gardens,RoofGarden_B_001,-180.923,23.07,12.0
+Rooftop gardens,RoofGarden_B_002,-89.679,15.472,12.8
+Rooftop gardens,RoofGarden_B_003,84.175,32.346,12.8
+Rooftop gardens,RoofGarden_B_004,183.664,23.54,12.8
+Rooftop gardens,RoofGarden_B_005,-218.029,-21.06,12.8
+Rooftop gardens,RoofGarden_B_006,-199.106,-23.046,12.8
+Rooftop gardens,RoofGarden_B_007,-177.201,-24.954,12.8
+Rooftop gardens,RoofGarden_B_008,-140.215,-28.786,12.8
+Rooftop gardens,RoofGarden_B_009,117.559,-15.991,13.6
+Rooftop gardens,RoofGarden_B_010,143.498,-19.151,12.8
+Rooftop gardens,RoofGarden_B_011,34.408,42.856,13.1
+Rooftop gardens,RoofGarden_B_012,102.699,40.05,13.1
+Rooftop gardens,RoofGarden_B_013,-141.415,-38.93,13.1
+Rooftop gardens,RoofGarden_B_014,-141.227,-43.571,13.1
+Rooftop gardens,RoofGarden_B_015,-121.196,-39.77,13.1
+Rooftop gardens,RoofGarden_B_016,58.271,-32.254,12.3
+Rooftop gardens,RoofGarden_B_017,-139.739,49.097,13.1
+Rooftop gardens,RoofGarden_B_018,-159.979,54.393,13.9
+Rooftop gardens,RoofGarden_B_019,28.817,53.74,13.9
+Rooftop gardens,RoofGarden_B_020,63.653,58.921,13.1
+Rooftop gardens,RoofGarden_B_021,106.616,59.297,13.1
+Rooftop gardens,RoofGarden_B_022,97.264,63.934,13.1
+Rooftop gardens,RoofGarden_B_023,131.992,62.815,13.1
+Rooftop gardens,RoofGarden_B_024,145.826,62.769,13.1
+Rooftop gardens,RoofGarden_B_025,148.983,57.247,13.1
+Rooftop gardens,RoofGarden_B_026,140.909,64.169,13.1
+Rooftop gardens,RoofGarden_B_027,186.407,53.87,13.1
+Rooftop gardens,RoofGarden_B_028,-226.987,-52.794,13.1
+Rooftop gardens,RoofGarden_B_029,-171.609,-55.256,13.9
+Rooftop gardens,RoofGarden_B_030,-158.809,-56.838,13.9
+Rooftop gardens,RoofGarden_B_031,-68.315,-59.447,13.1
+Rooftop gardens,RoofGarden_B_032,26.34,-53.548,13.1
+Rooftop gardens,RoofGarden_B_033,174.582,-56.48,13.1
+Rooftop gardens,RoofGarden_B_034,-214.819,69.479,12.6
+Rooftop gardens,RoofGarden_B_035,-174.928,69.268,13.4
+Rooftop gardens,RoofGarden_B_036,-159.753,68.875,14.2
+Rooftop gardens,RoofGarden_B_037,-116.886,58.293,13.4
+Rooftop gardens,RoofGarden_B_038,-105.182,58.511,13.4
+Rooftop gardens,RoofGarden_B_039,105.347,74.387,13.4
+Rooftop gardens,RoofGarden_B_040,142.641,78.552,12.6
+Rooftop gardens,RoofGarden_B_041,-106.763,-73.507,13.4
+Rooftop gardens,RoofGarden_B_042,-78.579,-79.777,14.2
+Rooftop gardens,RoofGarden_B_043,-80.64,-74.014,14.2
+Rooftop gardens,RoofGarden_B_044,-56.746,-72.249,13.4
+Rooftop gardens,RoofGarden_B_045,-39.012,-69.908,13.4
+Rooftop gardens,RoofGarden_B_046,30.967,-61.839,13.4
+Rooftop gardens,RoofGarden_B_047,50.447,-60.161,13.4
+Rooftop gardens,RoofGarden_B_048,89.089,-59.928,12.6
+Rooftop gardens,RoofGarden_B_049,139.506,-60.376,13.4
+Rooftop gardens,RoofGarden_B_050,170.135,-64.72,12.6
+Rooftop gardens,RoofGarden_B_051,-214.638,94.007,13.4
+Rooftop gardens,RoofGarden_B_052,-143.139,86.156,13.4
+Rooftop gardens,RoofGarden_B_053,-83.351,80.722,13.4
+Rooftop gardens,RoofGarden_B_054,-28.254,85.851,13.4
+Rooftop gardens,RoofGarden_B_055,60.153,97.56,12.6
+Rooftop gardens,RoofGarden_B_056,78.802,99.074,11.8
+Rooftop gardens,RoofGarden_B_057,-150.415,-95.521,13.4
+Rooftop gardens,RoofGarden_B_058,-188.294,-89.632,13.4
+Rooftop gardens,RoofGarden_B_059,-160.469,-95.0,13.4
+Rooftop gardens,RoofGarden_B_060,122.484,-83.561,13.4
+Rooftop gardens,RoofGarden_B_061,133.674,-85.375,12.6
+Rooftop gardens,RoofGarden_B_062,135.03,-78.225,12.6
+Rooftop gardens,RoofGarden_B_063,-206.454,101.574,12.9
+Rooftop gardens,RoofGarden_B_064,-117.038,93.487,13.7
+Rooftop gardens,RoofGarden_B_065,4.766,104.457,13.7
+Rooftop gardens,RoofGarden_B_066,183.645,102.956,13.7
+Rooftop gardens,RoofGarden_B_067,212.491,99.191,13.7
+Rooftop gardens,RoofGarden_B_068,-216.056,-100.412,12.9
+Rooftop gardens,RoofGarden_B_069,-181.859,-101.494,13.7
+Rooftop gardens,RoofGarden_B_070,-125.646,-105.835,12.1
+Rooftop gardens,RoofGarden_B_071,-124.034,-112.057,12.1
+Rooftop gardens,RoofGarden_B_072,-87.506,-107.974,13.7
+Rooftop gardens,RoofGarden_B_073,-80.722,-107.3,13.7
+Rooftop gardens,RoofGarden_B_074,-60.859,-105.327,13.7
+Rooftop gardens,RoofGarden_B_075,26.307,-96.088,13.7
+Rooftop gardens,RoofGarden_B_076,123.037,-93.227,13.7
+Rooftop gardens,RoofGarden_B_077,-218.947,122.708,13.7
+Rooftop gardens,RoofGarden_B_078,-177.771,122.662,14.5
+Rooftop gardens,RoofGarden_B_079,-178.82,116.033,14.5
+Rooftop gardens,RoofGarden_B_080,-158.724,114.87,13.7
+Rooftop gardens,RoofGarden_B_081,121.928,129.212,13.7
+Rooftop gardens,RoofGarden_B_082,193.423,125.175,14.5
+Rooftop gardens,RoofGarden_B_083,-47.479,-129.783,13.7
+Rooftop gardens,RoofGarden_B_084,138.697,-112.729,13.7
+Rooftop gardens,RoofGarden_B_085,-221.206,137.488,14.0
+Rooftop gardens,RoofGarden_B_086,-17.422,136.661,14.0
+Rooftop gardens,RoofGarden_B_087,63.639,139.262,14.0
+Rooftop gardens,RoofGarden_B_088,59.381,139.24,14.0
+Rooftop gardens,RoofGarden_B_089,67.735,140.465,14.0
+Rooftop gardens,RoofGarden_B_090,90.619,147.777,13.2
+Rooftop gardens,RoofGarden_B_091,121.84,143.83,14.0
+Rooftop gardens,RoofGarden_B_092,122.818,140.02,14.0
+Rooftop gardens,RoofGarden_B_093,158.501,136.212,14.8
+Rooftop gardens,RoofGarden_B_094,183.027,138.375,14.0
+Rooftop gardens,RoofGarden_B_095,-139.492,-139.982,14.0
+Rooftop gardens,RoofGarden_B_096,-143.02,-144.766,14.0
+Rooftop gardens,RoofGarden_B_097,-77.17,-146.067,13.2
+Rooftop gardens,RoofGarden_B_098,-158.803,154.138,14.8
+Rooftop gardens,RoofGarden_B_099,-138.659,151.873,14.0
+Rooftop gardens,RoofGarden_B_100,-0.239,157.719,14.0
+Rooftop gardens,RoofGarden_B_101,123.269,159.265,14.0
+Rooftop gardens,RoofGarden_B_102,127.089,164.294,14.0
+Rooftop gardens,RoofGarden_B_103,-211.704,-155.515,13.2
+Rooftop gardens,RoofGarden_B_104,-48.573,-163.185,14.0
+Rooftop gardens,RoofGarden_B_105,7.898,-155.367,14.0
+Rooftop gardens,RoofGarden_B_106,18.138,-149.791,13.2
+Rooftop gardens,RoofGarden_B_107,58.054,-151.4,14.0
+Rooftop gardens,RoofGarden_B_108,-149.296,162.242,15.1
+Rooftop gardens,RoofGarden_B_109,-110.952,159.487,15.1
+Rooftop gardens,RoofGarden_B_110,-101.997,159.008,15.1
+Rooftop gardens,RoofGarden_B_111,-33.48,166.488,15.1
+Rooftop gardens,RoofGarden_B_112,41.624,176.955,12.7
+Rooftop gardens,RoofGarden_B_113,205.346,166.63,14.3
+Rooftop gardens,RoofGarden_B_114,-193.85,-171.452,14.3
+Rooftop gardens,RoofGarden_B_115,-102.251,-175.718,14.3
+Rooftop gardens,RoofGarden_B_116,-76.403,-177.044,14.3
+Rooftop gardens,RoofGarden_B_117,-211.846,193.969,14.3
+Rooftop gardens,RoofGarden_B_118,-141.571,184.949,14.3
+Rooftop gardens,RoofGarden_B_119,-79.748,180.873,14.3
+Rooftop gardens,RoofGarden_B_120,-35.736,186.834,15.1
+Rooftop gardens,RoofGarden_B_121,-21.4,183.089,15.1
+Rooftop gardens,RoofGarden_B_122,93.794,199.471,14.3
+Rooftop gardens,RoofGarden_B_123,-143.925,-192.175,14.3
+Rooftop gardens,RoofGarden_B_124,-181.966,-186.242,15.1
+Rooftop gardens,RoofGarden_B_125,-44.384,-197.071,14.3
+Rooftop gardens,RoofGarden_B_126,16.296,-182.302,15.1
+Rooftop gardens,RoofGarden_B_127,87.793,-183.516,14.3
+Rooftop gardens,RoofGarden_B_128,-233.173,204.422,13.8
+Rooftop gardens,RoofGarden_B_129,-163.315,197.098,15.4
+Rooftop gardens,RoofGarden_B_130,-113.334,194.549,15.4
+Rooftop gardens,RoofGarden_B_131,-110.691,198.306,15.4
+Rooftop gardens,RoofGarden_B_132,3.593,200.869,14.6
+Rooftop gardens,RoofGarden_B_133,65.591,214.312,15.4
+Rooftop gardens,RoofGarden_B_134,84.339,212.852,14.6
+Rooftop gardens,RoofGarden_B_135,124.89,213.583,13.8
+Rooftop gardens,RoofGarden_B_136,-176.093,-201.925,14.6
+Rooftop gardens,RoofGarden_B_137,-146.875,-206.058,15.4
+Rooftop gardens,RoofGarden_B_138,-30.234,-204.176,14.6
+Rooftop gardens,RoofGarden_B_139,20.089,-203.548,14.6
+Rooftop gardens,RoofGarden_B_140,60.378,-194.192,15.4
+Rooftop gardens,RoofGarden_B_141,89.152,-198.42,14.6
+Rooftop gardens,RoofGarden_B_142,-100.96,217.033,15.4
+Rooftop gardens,RoofGarden_B_143,-51.866,212.346,14.6
+Rooftop gardens,RoofGarden_B_144,24.862,228.897,14.6
+Rooftop gardens,RoofGarden_B_145,59.485,226.876,14.6
+Rooftop gardens,RoofGarden_B_146,82.248,232.499,14.6
+Rooftop gardens,RoofGarden_B_147,120.225,231.362,13.8
+Rooftop gardens,RoofGarden_B_148,177.745,222.827,14.6
+Rooftop gardens,RoofGarden_B_149,187.318,224.647,15.4
+Rooftop gardens,RoofGarden_B_150,-76.292,-233.225,14.6
+Rooftop gardens,RoofGarden_B_151,209.171,-205.324,13.6
+Scaffolding,Scaffold_Bay_001,-93.05,15.842,12.8
+Scaffolding,Scaffold_Bay_002,-187.138,-24.511,12.8
+Scaffolding,Scaffold_Bay_003,37.596,-18.275,13.6
+Scaffolding,Scaffold_Bay_004,-85.015,24.182,13.9
+Scaffolding,Scaffold_Bay_005,-179.149,56.402,13.1
+Scaffolding,Scaffold_Bay_006,94.492,-49.073,13.1
+Scaffolding,Scaffold_Bay_007,-86.297,57.092,14.2
+Scaffolding,Scaffold_Bay_008,-84.017,-73.865,14.2
+Scaffolding,Scaffold_Bay_009,192.942,91.209,13.4
+Scaffolding,Scaffold_Bay_010,-61.788,-97.268,14.2
+Scaffolding,Scaffold_Bay_011,-226.366,103.971,13.7
+Scaffolding,Scaffold_Bay_012,201.691,100.379,13.7
+Scaffolding,Scaffold_Bay_013,-204.956,126.856,13.7
+Scaffolding,Scaffold_Bay_014,2.295,125.503,13.7
+Scaffolding,Scaffold_Bay_015,-18.141,-125.859,13.7
+Scaffolding,Scaffold_Bay_016,15.012,135.431,14.0
+Scaffolding,Scaffold_Bay_017,-207.11,-130.55,14.0
+Scaffolding,Scaffold_Bay_018,-198.716,-156.035,14.0
+Scaffolding,Scaffold_Bay_019,18.76,-155.43,13.2
+Scaffolding,Scaffold_Bay_020,-142.098,-171.792,14.3
+Scaffolding,Scaffold_Bay_021,71.893,-159.076,14.3
+Scaffolding,Scaffold_Bay_022,-62.629,184.077,14.3
+Scaffolding,Scaffold_Bay_023,155.273,196.859,13.5
+Scaffolding,Scaffold_Bay_024,-71.05,-198.915,14.3
+Scaffolding,Scaffold_Bay_025,-0.3,201.246,14.6
+Scaffolding,Scaffold_Bay_026,-224.135,-196.094,14.6
+Scaffolding,Scaffold_Bay_027,50.599,231.426,14.6
+Scaffolding,Scaffold_Bay_028,-154.829,39.25,0.3
+Scaffolding,Scaffold_Bay_029,-154.829,39.25,6.45
+Scaffolding,Scaffold_Bay_030,-158.205,39.652,0.3
+Scaffolding,Scaffold_Bay_031,-158.205,39.652,6.45
+Scaffolding,Scaffold_Bay_032,-161.581,40.055,0.3
+Scaffolding,Scaffold_Bay_033,-161.581,40.055,6.45
+Scaffolding,Scaffold_Bay_034,-164.958,40.458,0.3
+Scaffolding,Scaffold_Bay_035,-164.958,40.458,6.45
+Sloping roofs,Bld_A01_010,-205.0,71.97,13.4
+Sloping roofs,Bld_A01_017,-220.66,-84.07,13.4
+Sloping roofs,Bld_A01_019,96.14,-79.53,13.4
+Sloping roofs,Bld_A01_020,-16.67,100.4,13.7
+Sloping roofs,Bld_A01_023,-206.51,123.45,13.7
+Sloping roofs,Bld_A01_038,204.87,169.9,14.3
+Sloping roofs,Bld_A02_005,-82.72,-77.21,14.2
+Sloping roofs,Bld_A02_018,-51.81,182.21,15.1
+Sloping roofs,Bld_A02_020,-161.35,199.43,15.4
+Sloping roofs,Bld_A03_007,53.13,-47.55,12.3
+Sloping roofs,Bld_A03_019,24.22,-117.61,12.9
+Sloping roofs,Bld_A04_022,-43.5,81.86,13.4
+Sloping roofs,Bld_A04_034,62.03,127.68,13.7
+Sloping roofs,Bld_A04_039,41.37,141.44,14.0
+Sloping roofs,Bld_A04_046,2.38,-154.24,14.0
+Sloping roofs,Bld_A04_051,-144.86,182.3,14.3
+Sloping roofs,Bld_A04_075,58.12,176.68,14.3
+Sloping roofs,Bld_A05_002,-167.32,-23.63,12.0
+Sloping roofs,Bld_A05_005,-212.98,-51.48,12.3
+Sloping roofs,Bld_A05_014,-97.83,-111.0,12.9
+Sloping roofs,Bld_A05_019,-95.6,128.5,13.2
+Sloping roofs,Bld_A05_035,153.26,225.48,13.8
+Sloping roofs,Bld_A07_010,39.92,-97.75,14.5
+Sloping roofs,Bld_A07_029,-149.76,-226.01,15.4
+Sloping roofs,Bld_A10_005,-101.96,46.12,13.1
+Sloping roofs,Bld_A10_013,62.08,109.61,13.7
+Sloping roofs,Bld_A10_023,-103.35,146.57,14.0
+Sloping roofs,Bld_A10_025,173.37,155.98,14.0
+Sloping roofs,Bld_A10_026,-140.62,-160.3,14.0
+Sloping roofs,Bld_A10_028,-104.64,-177.86,14.3
+Sloping roofs,Bld_A10_036,89.85,-195.58,14.6
+Sloping roofs,Bld_A10_037,-122.99,214.12,14.6
+Sloping roofs,Bld_A10_040,9.16,-34.44,13.1
+Sloping roofs,Bld_A11_002,-110.54,-128.81,12.1
+Sloping roofs,Bld_A12_001,-177.08,19.02,12.0
+Sloping roofs,Bld_A12_005,156.49,40.47,12.3
+Sloping roofs,Bld_A12_013,-216.59,-66.58,12.6
+Sloping roofs,Bld_A12_029,-213.21,172.79,13.5
+Sloping roofs,Bld_A12_032,-209.11,-185.16,13.5
+Sloping roofs,Bld_A12_035,119.9,210.63,13.8
+Sloping roofs,Bld_A12_036,-55.15,-210.11,13.8
+Sloping roofs,Bld_A12_040,151.01,-31.53,12.3
+Sloping roofs,Bld_A12_042,-85.11,-95.29,12.6
+Sloping roofs,Bld_A14_022,73.97,195.64,15.1
+Sloping roofs,Bld_A15_009,-80.37,-61.64,13.1
+Sloping roofs,Bld_A15_024,-232.83,-98.14,13.7
+Sloping roofs,Bld_A15_040,28.13,-166.61,14.3
+Sloping roofs,Bld_A15_049,7.76,223.04,14.6
+Sloping roofs,Bld_A15_058,-193.42,103.89,13.7
+Sloping roofs,Bld_A15_060,209.78,120.92,13.7
+Sloping roofs,Bld_A15_066,-15.01,-223.97,14.6
+Sloping roofs,Bld_A15_070,-72.78,61.86,13.4
+Sloping roofs,Bld_A15_071,-73.89,-195.64,14.3
+Sloping roofs,Bld_A16_007,11.81,-134.8,12.4
+Sloping roofs,Bld_A19_001,-86.17,28.04,13.9
+Sloping roofs,Bld_A19_015,-78.38,162.36,15.1
+Sloping roofs,Bld_A19_021,59.61,-181.55,15.1
+Sloping roofs,Bld_A20_002,120.33,-13.28,13.6
+Sloping roofs,Bld_A20_012,154.13,-132.23,14.8
+Sloping roofs,Bld_A21_004,-122.74,-43.33,13.1
+Sloping roofs,Bld_A21_027,-121.12,-143.83,14.0
+Sloping roofs,Bld_A21_041,-36.75,199.33,14.6
+Sloping roofs,Bld_A21_048,61.37,60.53,13.1
+Sloping roofs,Bld_A21_061,-178.65,-204.52,14.6
+Sloping roofs,Bld_A22_002,100.67,28.48,12.0
+Sloping roofs,Bld_A22_009,-76.47,113.29,12.9
+Sloping roofs,Bld_A22_013,30.1,158.36,13.2
+Sloping roofs,Bld_A23_001,79.72,95.1,11.8
+Sloping roofs,Bld_A24_016,57.28,-62.71,13.4
+Sloping roofs,Bld_A24_037,187.76,136.68,14.0
+Sloping roofs,Bld_A24_055,-223.88,140.88,14.0
+Sloping roofs,Bld_Warehouse_B_005,179.28,-207.75,14.2
+Sloping roofs,Enter_Home_A_002,-156.14,83.69,12.6
+Sloping roofs,Enter_Home_B_001,69.97,76.6,11.8
+Sloping roofs,Enter_Shop_C_001,-31.67,-24.31,13.6
+Sloping roofs,Story_Clinic_001,-215.65,26.51,11.2
+Sloping roofs,Story_ConfiscatedWarehouse_001,156.75,-154.84,13.0
+Stone decorations,Gargoyle_001,-169.482,16.905,12.0
+Stone decorations,Gargoyle_002,160.154,18.929,12.8
+Stone decorations,Gargoyle_003,16.093,-13.2,14.4
+Stone decorations,Gargoyle_004,126.011,-18.153,13.6
+Stone decorations,Gargoyle_005,-178.245,40.169,13.1
+Stone decorations,Gargoyle_006,107.024,41.494,13.1
+Stone decorations,Gargoyle_007,-183.298,-31.887,13.1
+Stone decorations,Gargoyle_008,-78.219,-38.64,13.1
+Stone decorations,Gargoyle_009,87.166,-23.072,13.1
+Stone decorations,Gargoyle_010,-201.182,56.444,13.1
+Stone decorations,Gargoyle_011,-107.228,48.323,13.1
+Stone decorations,Gargoyle_012,107.958,65.891,13.1
+Stone decorations,Gargoyle_013,-119.564,-66.284,13.1
+Stone decorations,Gargoyle_014,158.155,-48.773,13.1
+Stone decorations,Gargoyle_015,-154.659,70.229,14.2
+Stone decorations,Gargoyle_016,-69.332,58.565,13.4
+Stone decorations,Gargoyle_017,102.052,79.273,13.4
+Stone decorations,Gargoyle_018,-128.291,-76.797,13.4
+Stone decorations,Gargoyle_019,65.344,-66.074,13.4
+Stone decorations,Gargoyle_020,-170.398,90.425,13.4
+Stone decorations,Gargoyle_021,-40.309,77.188,13.4
+Stone decorations,Gargoyle_022,-122.85,-100.2,13.4
+Stone decorations,Gargoyle_023,-37.55,-97.075,13.4
+Stone decorations,Gargoyle_024,100.076,-80.009,13.4
+Stone decorations,Gargoyle_025,-12.326,100.429,13.7
+Stone decorations,Gargoyle_026,-167.831,114.559,13.7
+Stone decorations,Gargoyle_027,23.091,120.051,13.7
+Stone decorations,Gargoyle_028,-162.115,-119.856,13.7
+Stone decorations,Gargoyle_029,-3.168,138.868,14.0
+Stone decorations,Gargoyle_030,180.233,135.602,14.0
+Stone decorations,Gargoyle_031,-197.855,160.845,14.0
+Stone decorations,Gargoyle_032,178.46,156.706,14.0
+Stone decorations,Gargoyle_033,70.146,-144.062,14.0
+Stone decorations,Gargoyle_034,95.466,182.95,14.3
+Stone decorations,Gargoyle_035,208.808,170.522,14.3
+Stone decorations,Gargoyle_036,-147.378,-176.541,15.1
+Stone decorations,Gargoyle_037,-229.647,190.477,13.5
+Stone decorations,Gargoyle_038,-158.969,178.4,14.3
+Stone decorations,Gargoyle_039,-49.802,187.727,15.1
+Stone decorations,Gargoyle_040,-119.132,-190.268,14.3
+Stone decorations,Gargoyle_041,-200.313,199.399,14.6
+Stone decorations,Gargoyle_042,73.609,210.98,15.4
+Stone decorations,Gargoyle_043,-180.551,-199.285,14.6
+Stone decorations,Gargoyle_044,-80.918,-215.11,14.6
+Stone decorations,Gargoyle_045,-0.464,-198.679,14.6
+Stone decorations,Gargoyle_046,84.47,-192.018,14.6
+Stone decorations,Gargoyle_047,-86.008,212.579,14.6
+Stone decorations,Gargoyle_048,203.871,216.109,15.4
+Stone decorations,Gargoyle_049,-62.545,-223.714,14.6
+Stone decorations,Gargoyle_050,38.274,-221.591,15.4
+Stone decorations,Statue_Lion_001,31.528,22.561,12.0
+Stone decorations,Statue_Lion_002,-86.441,-33.163,12.8
+Stone decorations,Statue_Lion_003,162.403,45.011,12.3
+Stone decorations,Statue_Lion_004,14.943,-38.055,13.1
+Stone decorations,Statue_Lion_005,20.402,50.966,13.1
+Stone decorations,Statue_Lion_006,50.117,-50.951,12.3
+Stone decorations,Statue_Lion_007,15.76,72.07,14.2
+Stone decorations,Statue_Lion_008,-219.158,-71.571,12.6
+Stone decorations,Statue_Lion_009,-37.945,-78.539,13.4
+Stone decorations,Statue_Lion_010,-213.594,89.394,13.4
+Stone decorations,Statue_Lion_011,-216.809,-79.749,13.4
+Stone decorations,Statue_Lion_012,31.089,107.408,13.7
+Stone decorations,Statue_Lion_013,119.345,106.372,13.7
+Stone decorations,Statue_Lion_014,-235.085,-93.289,13.7
+Stone decorations,Statue_Lion_015,-146.344,-113.378,13.7
+Stone decorations,Statue_Lion_016,-69.942,-108.675,13.7
+Stone decorations,Statue_Lion_017,37.263,-98.821,14.5
+Stone decorations,Statue_Lion_018,140.809,-102.79,13.7
+Stone decorations,Statue_Lion_019,206.493,122.121,13.7
+Stone decorations,Statue_Lion_020,-62.645,-122.963,13.7
+Stone decorations,Statue_Lion_021,20.627,-115.122,12.9
+Stone decorations,Statue_Lion_022,124.849,-119.355,13.7
+Stone decorations,Statue_Lion_023,-147.495,127.409,14.0
+Stone decorations,Statue_Lion_024,-89.656,-143.0,13.2
+Stone decorations,Statue_Lion_025,-98.128,143.79,14.0
+Stone decorations,Statue_Lion_026,-38.067,152.493,14.0
+Stone decorations,Statue_Lion_027,72.585,160.024,14.0
+Stone decorations,Statue_Lion_028,-182.094,-160.809,14.8
+Stone decorations,Statue_Lion_029,8.189,-158.782,14.0
+Stone decorations,Statue_Lion_030,-81.612,161.414,15.1
+Stone decorations,Statue_Lion_031,-60.157,-181.583,14.3
+Stone decorations,Statue_Lion_032,24.494,-163.764,14.3
+Stone decorations,Statue_Lion_033,-216.959,-185.32,13.5
+Stone decorations,Statue_Lion_034,-34.428,-189.98,14.3
+Stone decorations,Statue_Lion_035,58.309,-176.363,15.1
+Stone decorations,Statue_Lion_036,-104.687,199.303,15.4
+Stone decorations,Statue_Lion_037,-33.042,194.447,14.6
+Stone decorations,Statue_Lion_038,180.004,200.811,14.6
+Stone decorations,Statue_Lion_039,10.57,222.726,14.6
+Stone decorations,Statue_Lion_040,-152.62,-222.081,15.4
+Stone decorations,Statue_Lion_041,-218.45,33.664,11.2
+Stone decorations,Statue_Lion_042,29.318,35.952,13.9
+Stone decorations,Statue_Lion_043,214.467,-202.681,13.6
+Storage sheds,RoofShed_001,-143.319,12.88,12.8
+Storage sheds,RoofShed_002,69.554,31.058,13.6
+Storage sheds,RoofShed_003,-32.176,-23.236,13.6
+Storage sheds,RoofShed_004,-18.112,-26.489,12.8
+Storage sheds,RoofShed_005,133.996,-17.711,12.8
+Storage sheds,RoofShed_006,-172.799,30.126,13.1
+Storage sheds,RoofShed_007,-72.389,31.741,14.7
+Storage sheds,RoofShed_008,129.344,38.891,13.1
+Storage sheds,RoofShed_009,156.976,36.37,12.3
+Storage sheds,RoofShed_010,-55.536,-39.717,13.1
+Storage sheds,RoofShed_011,74.229,-28.546,12.3
+Storage sheds,RoofShed_012,147.221,-27.384,12.3
+Storage sheds,RoofShed_013,178.53,-38.808,13.1
+Storage sheds,RoofShed_014,-207.768,60.61,13.1
+Storage sheds,RoofShed_015,-168.643,52.214,13.1
+Storage sheds,RoofShed_016,122.571,64.304,13.1
+Storage sheds,RoofShed_017,-188.431,-54.041,13.1
+Storage sheds,RoofShed_018,-205.715,75.103,13.4
+Storage sheds,RoofShed_019,-58.118,59.539,11.8
+Storage sheds,RoofShed_020,129.631,72.412,13.4
+Storage sheds,RoofShed_021,159.49,73.133,13.4
+Storage sheds,RoofShed_022,-96.523,-78.825,14.2
+Storage sheds,RoofShed_023,-48.484,-78.556,13.4
+Storage sheds,RoofShed_024,-1.175,-64.857,13.4
+Storage sheds,RoofShed_025,174.529,-65.074,12.6
+Storage sheds,RoofShed_026,-232.793,-82.015,12.6
+Storage sheds,RoofShed_027,-122.731,-97.416,13.4
+Storage sheds,RoofShed_028,1.888,-89.684,13.4
+Storage sheds,RoofShed_029,85.227,-82.664,13.4
+Storage sheds,RoofShed_030,-79.326,97.537,12.9
+Storage sheds,RoofShed_031,-60.668,94.348,13.7
+Storage sheds,RoofShed_032,1.49,99.283,13.7
+Storage sheds,RoofShed_033,123.098,112.651,13.7
+Storage sheds,RoofShed_034,-140.83,-106.117,13.7
+Storage sheds,RoofShed_035,2.229,-98.971,13.7
+Storage sheds,RoofShed_036,38.845,-101.739,14.5
+Storage sheds,RoofShed_037,50.992,-93.441,14.5
+Storage sheds,RoofShed_038,156.232,-95.428,13.7
+Storage sheds,RoofShed_039,61.246,130.608,13.7
+Storage sheds,RoofShed_040,139.887,129.83,13.7
+Storage sheds,RoofShed_041,176.477,126.442,13.7
+Storage sheds,RoofShed_042,25.074,-120.518,12.9
+Storage sheds,RoofShed_043,39.315,-119.824,13.7
+Storage sheds,RoofShed_044,59.559,-118.532,14.5
+Storage sheds,RoofShed_045,-181.674,136.917,14.8
+Storage sheds,RoofShed_046,-119.094,125.312,14.0
+Storage sheds,RoofShed_047,-79.6,129.947,13.2
+Storage sheds,RoofShed_048,-63.254,125.92,14.0
+Storage sheds,RoofShed_049,-40.912,128.507,14.0
+Storage sheds,RoofShed_050,127.802,141.904,14.0
+Storage sheds,RoofShed_051,145.711,137.667,14.0
+Storage sheds,RoofShed_052,-223.116,-128.368,13.2
+Storage sheds,RoofShed_053,-19.876,-134.518,14.0
+Storage sheds,RoofShed_054,-44.088,145.925,14.8
+Storage sheds,RoofShed_055,3.817,157.528,14.0
+Storage sheds,RoofShed_056,78.172,164.687,14.0
+Storage sheds,RoofShed_057,195.807,151.911,13.2
+Storage sheds,RoofShed_058,-111.967,-165.608,14.0
+Storage sheds,RoofShed_059,-50.106,161.222,14.3
+Storage sheds,RoofShed_060,57.128,174.67,14.3
+Storage sheds,RoofShed_061,98.222,174.287,14.3
+Storage sheds,RoofShed_062,116.445,176.364,14.3
+Storage sheds,RoofShed_063,-213.912,-165.304,13.5
+Storage sheds,RoofShed_064,-205.123,-164.069,14.3
+Storage sheds,RoofShed_065,-100.685,-180.04,14.3
+Storage sheds,RoofShed_066,40.343,-161.609,15.1
+Storage sheds,RoofShed_067,-89.896,184.346,14.3
+Storage sheds,RoofShed_068,62.737,195.681,14.3
+Storage sheds,RoofShed_069,122.304,192.046,14.3
+Storage sheds,RoofShed_070,-81.605,-198.874,13.5
+Storage sheds,RoofShed_071,-74.995,-198.475,14.3
+Storage sheds,RoofShed_072,-17.833,-187.026,15.1
+Storage sheds,RoofShed_073,-107.109,192.185,15.4
+Storage sheds,RoofShed_074,172.255,201.793,14.6
+Storage sheds,RoofShed_075,-57.745,-207.319,13.8
+Storage sheds,RoofShed_076,5.436,-199.352,14.6
+Storage sheds,RoofShed_077,90.682,-192.008,14.6
+Storage sheds,RoofShed_078,-223.751,222.575,13.8
+Storage sheds,RoofShed_079,-204.707,226.375,14.6
+Storage sheds,RoofShed_080,-185.474,224.418,14.6
+Storage sheds,RoofShed_081,-121.143,215.484,14.6
+Storage sheds,RoofShed_082,-24.423,222.525,14.6
+Storage sheds,RoofShed_083,-5.985,225.075,14.6
+Storage sheds,RoofShed_084,9.389,226.075,14.6
+Storage sheds,RoofShed_085,54.577,230.988,14.6
+Storage sheds,RoofShed_086,114.905,233.266,13.8
+Storage sheds,RoofShed_087,184.366,218.808,15.4
+Storage sheds,RoofShed_088,-56.386,-229.061,14.6
+Ventilation machinery,Vent_A_001,69.802,22.38,13.6
+Ventilation machinery,Vent_A_002,174.861,43.055,13.1
+Ventilation machinery,Vent_A_003,-206.747,51.256,13.1
+Ventilation machinery,Vent_A_004,-33.87,48.088,13.9
+Ventilation machinery,Vent_A_005,-235.378,-43.494,13.1
+Ventilation machinery,Vent_A_006,175.148,76.671,13.4
+Ventilation machinery,Vent_A_007,-92.108,-79.594,14.2
+Ventilation machinery,Vent_A_008,-177.491,80.974,13.4
+Ventilation machinery,Vent_A_009,-44.072,-110.274,14.5
+Ventilation machinery,Vent_A_010,48.051,121.131,13.7
+Ventilation machinery,Vent_A_011,176.791,142.071,14.8
+Ventilation machinery,Vent_A_012,181.115,142.453,14.0
+Ventilation machinery,Vent_A_013,-180.641,150.621,14.8
+Ventilation machinery,Vent_A_014,-40.755,145.376,14.8
+Ventilation machinery,Vent_A_015,-195.002,-174.506,14.3
+Ventilation machinery,Vent_A_016,42.44,-179.73,15.1
+Ventilation machinery,Vent_A_017,-163.185,205.026,15.4
+Ventilation machinery,Vent_A_018,-203.358,-206.656,14.6
+Ventilation machinery,Vent_A_019,72.716,224.103,15.4
+Ventilation machinery,Vent_A_020,-212.313,-212.732,14.6
+Ventilation machinery,Vent_A_021,-152.912,-224.021,15.4
+Ventilation machinery,Vent_A_022,189.361,-189.663,13.3
+Ventilation machinery,Vent_A_023,143.838,-198.597,13.6
+Ventilation machinery,Vent_B_001,-79.355,30.68,14.7
+Ventilation machinery,Vent_B_002,56.472,47.681,13.1
+Ventilation machinery,Vent_B_003,-169.404,46.479,13.1
+Ventilation machinery,Vent_B_004,25.007,51.641,13.9
+Ventilation machinery,Vent_B_005,169.074,-47.112,13.1
+Ventilation machinery,Vent_B_006,-88.255,66.754,14.2
+Ventilation machinery,Vent_B_007,-216.476,86.074,13.4
+Ventilation machinery,Vent_B_008,-26.675,78.182,13.4
+Ventilation machinery,Vent_B_009,23.37,85.839,14.2
+Ventilation machinery,Vent_B_010,43.758,-101.903,14.5
+Ventilation machinery,Vent_B_011,149.208,-110.781,13.7
+Ventilation machinery,Vent_B_012,55.156,148.203,14.0
+Ventilation machinery,Vent_B_013,134.685,148.238,14.0
+Ventilation machinery,Vent_B_014,125.253,-134.807,14.0
+Ventilation machinery,Vent_B_015,-167.78,147.296,15.6
+Ventilation machinery,Vent_B_016,-156.46,-157.314,14.8
+Ventilation machinery,Vent_B_017,-28.99,-154.255,14.8
+Ventilation machinery,Vent_B_018,83.169,181.035,15.1
+Ventilation machinery,Vent_B_019,-77.013,175.007,14.3
+Ventilation machinery,Vent_B_020,65.337,190.007,14.3
+Ventilation machinery,Vent_B_021,-58.471,202.441,14.6
+Ventilation machinery,Vent_B_022,-107.445,209.436,15.4
+Ventilation machinery,Vent_B_023,175.15,216.855,14.6
+Ventilation machinery,Vent_C_001,-216.896,-12.191,12.8
+Ventilation machinery,Vent_C_002,-35.3,-20.539,13.6
+Ventilation machinery,Vent_C_003,-102.029,33.268,13.9
+Ventilation machinery,Vent_C_004,59.024,47.476,13.1
+Ventilation machinery,Vent_C_005,-101.046,-49.192,13.1
+Ventilation machinery,Vent_C_006,27.718,77.782,14.2
+Ventilation machinery,Vent_C_007,-157.12,-77.735,14.2
+Ventilation machinery,Vent_C_008,164.359,86.02,13.4
+Ventilation machinery,Vent_C_009,-162.766,-86.381,13.4
+Ventilation machinery,Vent_C_010,49.741,-76.062,13.4
+Ventilation machinery,Vent_C_011,-195.516,109.235,13.7
+Ventilation machinery,Vent_C_012,-119.567,100.865,13.7
+Ventilation machinery,Vent_C_013,120.41,115.698,13.7
+Ventilation machinery,Vent_C_014,199.868,107.944,13.7
+Ventilation machinery,Vent_C_015,144.967,121.632,13.7
+Ventilation machinery,Vent_C_016,-169.078,-123.481,14.5
+Ventilation machinery,Vent_C_017,-219.038,153.118,14.0
+Ventilation machinery,Vent_C_018,-175.946,148.707,15.6
+Ventilation machinery,Vent_C_019,-168.406,-153.055,15.6
+Ventilation machinery,Vent_C_020,-160.844,-157.555,15.6
+Ventilation machinery,Vent_C_021,-142.275,169.215,14.3
+Ventilation machinery,Vent_C_022,70.021,182.461,15.1
+Ventilation machinery,Vent_C_023,-177.799,-176.46,15.1
+Ventilation machinery,Vent_C_024,31.544,-171.257,14.3
+Ventilation machinery,Vent_C_025,-211.679,185.25,14.3
+Ventilation machinery,Vent_C_026,-24.768,184.426,15.1
+Ventilation machinery,Vent_C_027,-176.617,-184.532,15.1
+Ventilation machinery,Vent_C_028,-1.357,-183.337,15.1
+Ventilation machinery,Vent_C_029,-171.349,201.654,15.4
+Ventilation machinery,Vent_C_030,-145.354,-213.581,15.4
+Ventilation machinery,Vent_C_031,74.699,-200.162,15.4
+Ventilation machinery,Vent_C_032,80.96,-198.026,15.4
+Ventilation machinery,Vent_C_033,-113.854,210.454,15.4
+Ventilation machinery,Vent_C_034,-54.633,18.129,13.6
+Ventilation machinery,Vent_C_035,118.893,-175.744,13.3
+Ventilation machinery,Vent_C_036,139.714,-182.118,13.3
+Ventilation machinery,Vent_C_037,189.701,-184.144,13.3
+Ventilation machinery,Vent_C_038,193.704,-204.62,13.6
+Ventilation machinery,Vent_C_039,214.735,-201.113,13.6
+Water tanks,WaterTank_A_001,-172.153,15.65,12.0
+Water tanks,WaterTank_A_002,-111.758,15.723,13.6
+Water tanks,WaterTank_A_003,70.662,25.009,13.6
+Water tanks,WaterTank_A_004,-99.491,-25.581,12.8
+Water tanks,WaterTank_A_005,-81.958,-25.575,12.8
+Water tanks,WaterTank_A_006,79.911,-13.158,12.8
+Water tanks,WaterTank_A_007,68.435,-16.217,12.8
+Water tanks,WaterTank_A_008,100.397,-9.006,13.6
+Water tanks,WaterTank_A_009,-139.598,29.502,13.1
+Water tanks,WaterTank_A_010,-116.902,32.268,13.9
+Water tanks,WaterTank_A_011,63.594,38.9,13.1
+Water tanks,WaterTank_A_012,149.872,41.255,12.3
+Water tanks,WaterTank_A_013,-233.047,-27.062,13.1
+Water tanks,WaterTank_A_014,-157.558,-36.301,13.1
+Water tanks,WaterTank_A_015,-23.787,-42.066,13.1
+Water tanks,WaterTank_A_016,58.485,-25.633,12.3
+Water tanks,WaterTank_A_017,120.653,-25.83,13.1
+Water tanks,WaterTank_A_018,-222.381,61.337,13.1
+Water tanks,WaterTank_A_019,43.204,62.141,13.1
+Water tanks,WaterTank_A_020,-184.386,-52.038,13.1
+Water tanks,WaterTank_A_021,-141.129,-64.338,13.1
+Water tanks,WaterTank_A_022,-104.916,-66.211,13.9
+Water tanks,WaterTank_A_023,-56.772,-63.196,13.1
+Water tanks,WaterTank_A_024,-3.184,-58.225,13.1
+Water tanks,WaterTank_A_025,39.682,-51.91,13.1
+Water tanks,WaterTank_A_026,117.037,-47.78,13.1
+Water tanks,WaterTank_A_027,20.479,68.24,14.2
+Water tanks,WaterTank_A_028,30.221,69.091,14.2
+Water tanks,WaterTank_A_029,81.913,74.008,12.6
+Water tanks,WaterTank_A_030,-199.492,-65.818,13.4
+Water tanks,WaterTank_A_031,-104.282,-78.627,13.4
+Water tanks,WaterTank_A_032,-226.215,96.453,13.4
+Water tanks,WaterTank_A_033,-102.699,77.135,13.4
+Water tanks,WaterTank_A_034,-87.535,83.689,13.4
+Water tanks,WaterTank_A_035,-42.37,85.505,13.4
+Water tanks,WaterTank_A_036,79.059,93.863,11.8
+Water tanks,WaterTank_A_037,151.432,97.113,13.4
+Water tanks,WaterTank_A_038,189.871,91.938,13.4
+Water tanks,WaterTank_A_039,-97.574,-99.721,13.4
+Water tanks,WaterTank_A_040,-78.856,-98.377,12.6
+Water tanks,WaterTank_A_041,-51.189,-91.464,14.2
+Water tanks,WaterTank_A_042,57.542,-84.107,13.4
+Water tanks,WaterTank_A_043,-202.024,106.605,12.9
+Water tanks,WaterTank_A_044,-160.771,96.457,13.7
+Water tanks,WaterTank_A_045,5.362,99.409,13.7
+Water tanks,WaterTank_A_046,26.577,101.447,14.5
+Water tanks,WaterTank_A_047,174.241,100.681,13.7
+Water tanks,WaterTank_A_048,-149.684,-104.18,13.7
+Water tanks,WaterTank_A_049,70.062,-91.138,13.7
+Water tanks,WaterTank_A_050,-40.181,119.222,14.5
+Water tanks,WaterTank_A_051,66.743,124.787,13.7
+Water tanks,WaterTank_A_052,135.068,131.586,13.7
+Water tanks,WaterTank_A_053,209.229,124.339,13.7
+Water tanks,WaterTank_A_054,-156.163,-129.561,13.7
+Water tanks,WaterTank_A_055,-65.416,-132.461,13.7
+Water tanks,WaterTank_A_056,-61.977,-131.97,13.7
+Water tanks,WaterTank_A_057,-21.673,-126.668,13.7
+Water tanks,WaterTank_A_058,116.309,-116.754,13.7
+Water tanks,WaterTank_A_059,116.867,-109.299,13.7
+Water tanks,WaterTank_A_060,148.307,-120.303,13.7
+Water tanks,WaterTank_A_061,-226.809,136.705,14.0
+Water tanks,WaterTank_A_062,-230.289,138.639,14.0
+Water tanks,WaterTank_A_063,90.828,141.071,13.2
+Water tanks,WaterTank_A_064,-210.469,-130.861,14.0
+Water tanks,WaterTank_A_065,-85.79,-140.211,13.2
+Water tanks,WaterTank_A_066,-37.724,-139.921,14.8
+Water tanks,WaterTank_A_067,-34.076,-136.822,14.8
+Water tanks,WaterTank_A_068,125.746,-131.623,14.0
+Water tanks,WaterTank_A_069,-117.072,143.672,14.0
+Water tanks,WaterTank_A_070,139.326,164.85,13.2
+Water tanks,WaterTank_A_071,204.234,158.668,14.0
+Water tanks,WaterTank_A_072,-180.853,-151.127,14.8
+Water tanks,WaterTank_A_073,-121.333,-165.095,14.0
+Water tanks,WaterTank_A_074,-2.106,-157.836,14.0
+Water tanks,WaterTank_A_075,56.881,-145.651,14.0
+Water tanks,WaterTank_A_076,-105.836,158.383,15.1
+Water tanks,WaterTank_A_077,-93.817,160.484,15.1
+Water tanks,WaterTank_A_078,-41.6,167.505,15.1
+Water tanks,WaterTank_A_079,157.821,170.833,14.3
+Water tanks,WaterTank_A_080,-153.854,-171.31,15.1
+Water tanks,WaterTank_A_081,63.533,-160.368,15.1
+Water tanks,WaterTank_A_082,-198.512,185.2,14.3
+Water tanks,WaterTank_A_083,-122.595,181.619,14.3
+Water tanks,WaterTank_A_084,-68.041,184.827,14.3
+Water tanks,WaterTank_A_085,146.998,196.316,13.5
+Water tanks,WaterTank_A_086,202.892,185.068,14.3
+Water tanks,WaterTank_A_087,-194.44,-190.703,14.3
+Water tanks,WaterTank_A_088,47.76,-178.199,15.1
+Water tanks,WaterTank_A_089,-142.625,193.726,15.4
+Water tanks,WaterTank_A_090,55.665,205.873,14.6
+Water tanks,WaterTank_A_091,194.014,207.126,15.4
+Water tanks,WaterTank_A_092,-207.227,-197.345,14.6
+Water tanks,WaterTank_A_093,-90.553,-207.176,14.6
+Water tanks,WaterTank_A_094,-52.899,-206.19,13.8
+Water tanks,WaterTank_A_095,-69.172,218.229,14.6
+Water tanks,WaterTank_A_096,-34.452,218.215,14.6
+Water tanks,WaterTank_A_097,174.068,226.127,14.6
+Water tanks,WaterTank_A_098,192.529,223.717,15.4
+Water tanks,WaterTank_A_099,-222.633,-220.747,14.6
+Water tanks,WaterTank_A_100,-208.742,-221.926,14.6
+Water tanks,WaterTank_A_101,2.709,-225.633,14.6
+Water tanks,WaterTank_A_102,86.631,-217.9,14.6
+Water tanks,WaterTank_A_103,-221.232,28.194,11.2
+Water tanks,WaterTank_A_104,-62.144,24.94,14.7
+Water tanks,WaterTank_A_105,125.867,-157.225,13.6
+Water tanks,WaterTank_A_106,135.651,-177.066,13.3
+Water tanks,WaterTank_B_001,34.395,28.048,12.0
+Water tanks,WaterTank_B_002,143.783,29.428,12.0
+Water tanks,WaterTank_B_003,162.382,24.054,12.8
+Water tanks,WaterTank_B_004,-78.599,-31.843,12.8
+Water tanks,WaterTank_B_005,-42.835,-29.36,12.8
+Water tanks,WaterTank_B_006,19.242,-18.759,14.4
+Water tanks,WaterTank_B_007,-114.939,27.181,13.9
+Water tanks,WaterTank_B_008,-205.275,-38.392,12.3
+Water tanks,WaterTank_B_009,-169.636,-36.229,13.1
+Water tanks,WaterTank_B_010,-102.13,-45.64,13.1
+Water tanks,WaterTank_B_011,-46.325,-45.755,13.1
+Water tanks,WaterTank_B_012,-35.929,-37.505,13.1
+Water tanks,WaterTank_B_013,134.823,-25.881,13.1
+Water tanks,WaterTank_B_014,-204.62,57.716,13.1
+Water tanks,WaterTank_B_015,-212.082,61.07,13.1
+Water tanks,WaterTank_B_016,-99.932,49.441,13.1
+Water tanks,WaterTank_B_017,-43.002,52.516,13.1
+Water tanks,WaterTank_B_018,61.003,63.453,13.1
+Water tanks,WaterTank_B_019,-122.973,-61.759,13.1
+Water tanks,WaterTank_B_020,-89.85,-64.722,13.1
+Water tanks,WaterTank_B_021,-77.454,-64.862,13.1
+Water tanks,WaterTank_B_022,-20.403,-59.617,13.1
+Water tanks,WaterTank_B_023,-23.696,-55.439,13.1
+Water tanks,WaterTank_B_024,54.728,-50.989,12.3
+Water tanks,WaterTank_B_025,-165.363,67.475,14.2
+Water tanks,WaterTank_B_026,-35.199,67.059,13.4
+Water tanks,WaterTank_B_027,181.738,67.272,13.4
+Water tanks,WaterTank_B_028,-161.606,-76.967,14.2
+Water tanks,WaterTank_B_029,-49.159,-71.204,13.4
+Water tanks,WaterTank_B_030,34.677,-61.729,13.4
+Water tanks,WaterTank_B_031,61.867,-64.737,13.4
+Water tanks,WaterTank_B_032,94.337,-60.781,12.6
+Water tanks,WaterTank_B_033,175.59,-70.913,12.6
+Water tanks,WaterTank_B_034,-206.243,93.242,13.4
+Water tanks,WaterTank_B_035,-190.628,85.602,13.4
+Water tanks,WaterTank_B_036,-103.111,83.51,13.4
+Water tanks,WaterTank_B_037,122.184,98.616,13.4
+Water tanks,WaterTank_B_038,203.804,85.661,12.6
+Water tanks,WaterTank_B_039,212.404,84.513,12.6
+Water tanks,WaterTank_B_040,-174.277,-93.091,14.2
+Water tanks,WaterTank_B_041,-100.985,-97.633,13.4
+Water tanks,WaterTank_B_042,140.249,-85.428,12.6
+Water tanks,WaterTank_B_043,-228.874,105.33,13.7
+Water tanks,WaterTank_B_044,-136.816,92.81,12.9
+Water tanks,WaterTank_B_045,-56.184,93.078,13.7
+Water tanks,WaterTank_B_046,43.202,104.105,13.7
+Water tanks,WaterTank_B_047,60.208,109.706,13.7
+Water tanks,WaterTank_B_048,148.725,106.292,14.5
+Water tanks,WaterTank_B_049,-23.299,-109.586,13.7
+Water tanks,WaterTank_B_050,-37.195,-102.401,13.7
+Water tanks,WaterTank_B_051,19.108,-100.992,13.7
+Water tanks,WaterTank_B_052,-193.072,124.948,13.7
+Water tanks,WaterTank_B_053,-118.341,117.14,13.7
+Water tanks,WaterTank_B_054,160.989,128.669,13.7
+Water tanks,WaterTank_B_055,197.873,124.524,14.5
+Water tanks,WaterTank_B_056,-230.878,-121.132,13.7
+Water tanks,WaterTank_B_057,-140.594,-130.426,13.7
+Water tanks,WaterTank_B_058,34.64,-119.825,13.7
+Water tanks,WaterTank_B_059,-142.114,135.698,14.0
+Water tanks,WaterTank_B_060,-62.202,130.862,14.0
+Water tanks,WaterTank_B_061,12.725,140.599,14.0
+Water tanks,WaterTank_B_062,41.786,137.794,14.0
+Water tanks,WaterTank_B_063,204.703,139.264,14.0
+Water tanks,WaterTank_B_064,-108.342,-141.474,13.2
+Water tanks,WaterTank_B_065,-60.408,-147.33,14.0
+Water tanks,WaterTank_B_066,38.126,-128.007,14.0
+Water tanks,WaterTank_B_067,-143.821,146.499,14.0
+Water tanks,WaterTank_B_068,-102.518,144.365,14.0
+Water tanks,WaterTank_B_069,-78.84,150.496,14.0
+Water tanks,WaterTank_B_070,-198.187,-150.293,14.0
+Water tanks,WaterTank_B_071,-179.378,-158.728,14.8
+Water tanks,WaterTank_B_072,-142.169,-163.512,14.0
+Water tanks,WaterTank_B_073,-23.062,-157.385,14.0
+Water tanks,WaterTank_B_074,-18.05,-161.653,14.0
+Water tanks,WaterTank_B_075,-60.269,-165.042,14.0
+Water tanks,WaterTank_B_076,-216.731,168.781,13.5
+Water tanks,WaterTank_B_077,-217.662,173.535,13.5
+Water tanks,WaterTank_B_078,-94.108,164.643,15.1
+Water tanks,WaterTank_B_079,-24.708,164.003,15.1
+Water tanks,WaterTank_B_080,-18.77,164.639,15.1
+Water tanks,WaterTank_B_081,44.735,171.992,12.7
+Water tanks,WaterTank_B_082,57.104,177.872,14.3
+Water tanks,WaterTank_B_083,138.042,178.083,14.3
+Water tanks,WaterTank_B_084,168.67,168.553,14.3
+Water tanks,WaterTank_B_085,-63.896,-178.599,14.3
+Water tanks,WaterTank_B_086,-33.028,-170.904,15.1
+Water tanks,WaterTank_B_087,82.42,199.3,15.1
+Water tanks,WaterTank_B_088,183.595,192.168,14.3
+Water tanks,WaterTank_B_089,-168.347,-193.97,14.3
+Water tanks,WaterTank_B_090,-100.225,-198.554,14.3
+Water tanks,WaterTank_B_091,-174.89,204.28,15.4
+Water tanks,WaterTank_B_092,-93.616,192.281,15.4
+Water tanks,WaterTank_B_093,-68.045,193.529,14.6
+Water tanks,WaterTank_B_094,-53.774,194.518,14.6
+Water tanks,WaterTank_B_095,-37.008,196.034,14.6
+Water tanks,WaterTank_B_096,-4.772,201.827,14.6
+Water tanks,WaterTank_B_097,40.571,205.911,13.8
+Water tanks,WaterTank_B_098,80.819,208.394,14.6
+Water tanks,WaterTank_B_099,121.293,209.487,13.8
+Water tanks,WaterTank_B_100,-212.504,-196.872,14.6
+Water tanks,WaterTank_B_101,-165.689,-203.325,15.4
+Water tanks,WaterTank_B_102,-134.445,-208.806,15.4
+Water tanks,WaterTank_B_103,-137.583,-210.875,15.4
+Water tanks,WaterTank_B_104,-83.667,-212.07,14.6
+Water tanks,WaterTank_B_105,-55.17,-212.452,13.8
+Water tanks,WaterTank_B_106,-183.421,215.486,14.6
+Water tanks,WaterTank_B_107,-2.491,222.676,14.6
+Water tanks,WaterTank_B_108,83.421,226.919,14.6
+Water tanks,WaterTank_B_109,-171.416,-226.609,14.6
+Water tanks,WaterTank_B_110,-101.261,-233.371,13.8
+Water tanks,WaterTank_B_111,-90.496,-233.584,14.6
+Water tanks,WaterTank_B_112,-71.458,-231.692,14.6
+Water tanks,WaterTank_B_113,-29.115,-225.707,14.6
+Water tanks,WaterTank_B_114,26.871,-217.052,15.4
+Water tanks,WaterTank_B_115,86.719,-212.192,14.6
+Water tanks,WaterTank_B_116,-217.8,29.522,11.2
+Water tanks,WaterTank_B_117,25.596,24.536,14.4
+Water tanks,WaterTank_B_118,135.229,-157.278,13.6

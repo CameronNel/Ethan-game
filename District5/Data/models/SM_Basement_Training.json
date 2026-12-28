@@ -1,0 +1,1 @@
+{"name": "SM_Basement_Training", "cat": "Architecture/Story", "bounds": [[-5.0, -6.0, -4.0], [5.0, 6.0, 1.237]], "tris": 2078, "materials": ["WoodPlank", "Ashlar", "Trim", "WoodDark", "Iron", "SignRed"], "sockets": {}, "interior": true}
