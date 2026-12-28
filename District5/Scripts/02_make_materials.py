@@ -100,7 +100,7 @@ tex('PlasterRose', 'PlasterRose', (1.05, .98, .9), layer=(BR, .38), moss=.12, so
 tex('Trim', 'Trim', 'c9c6bd', grime=1.1, moss=.12, soft=True); tex('TrimDark', 'TrimDark', (1.6, 1.52, 1.42), moss=.3, soft=True); tex('CanalStone', 'CanalStone', (1.2, 1.15, 1.05), grime=.4)
 # ---- ground and roofs
 tex('Cobble', 'Cobble', (1.15, 1.12, 1.05), grime=.25, puddle=1.0, var=.7, nstr=1.2); tex('CobbleWarm', 'CobbleWarm', (1.2, 1.12, 1.0), grime=.25, puddle=1.0, var=.7, nstr=1.2); tex('Flagstone', 'Flagstone', (1.45, 1.38, 1.28), grime=.25, puddle=.9, var=.8); tex('Paver', 'Paver', (1.0, .97, .92), grime=.3, puddle=.9, moss=.3)
-tex('Dirt', 'Dirt', (.95, .92, .85), grime=0, puddle=1.0, soft=True)
+tex('Dirt', 'Dirt', (1.35, 1.3, 1.2), grime=0, puddle=1.0, soft=True)
 tex('Slate', 'Slate', (.85, .88, .94), grime=.4, moss=.35); tex('StoneTile', 'StoneTile', (.95, .95, .95), grime=.4, moss=.35); tex('StoneTileRust', 'TileClay', (.8, .82, .8), grime=.5, moss=.35)
 tex('SlateTile', 'StoneRough', (.85, .98, 1.18), grime=.3, moss=.5, var=1.5, soft=True, rough=-.12); tex('ClayTile', 'Clay', (.95, .82, .72), grime=.4, moss=.4, var=1.5, soft=True); tex('RoofSlab', 'StoneRough', (1.5, 1.48, 1.45), grime=.4, moss=.55, puddle=.9, soft=True) if False else tex('RoofSlab', 'TrimDark', (1.75, 1.7, 1.6), grime=.4, moss=.6, puddle=0, soft=True); tex('Moss', 'Moss', (.7, .8, .5), grime=0)
 # ---- wood
@@ -186,12 +186,17 @@ def pipewater(g, bs, out, oi, pt):
 
 plain('Water', '2c4239', .04, alpha=1, build=water, ior=1.33); INFO['Water']['translucent'] = True
 plain('PipeWater', 'b4c4c2', .04, var=.1, emit=('9fb4b4', .01), alpha=1, build=pipewater)
-plain('Flame', 'ff9a3c', .5, emit=('ff8a2a', 14)); plain('LampGlow', 'e8d3a8', .3, emit=('ffb050', 14), night=True); plain('CrystalAura', '8a1a12', .4, emit=('ff1408', 1.4)); plain('Ember', '4a1606', .9, emit=('ff3c02', .9))
+def coals(g, bs, out, oi, pt):
+    o = g.node('ShaderNodeTexCoord').outputs['Object']; v = g.node('ShaderNodeTexVoronoi', {'feature': 'DISTANCE_TO_EDGE'}, Vector=o, Scale=16.0).outputs['Distance']; n = g.node('ShaderNodeTexNoise', Vector=o, Scale=7.0, Detail=4.0).outputs[0]
+    hot = g.math('MULTIPLY', g.rng(v, .22, .0), g.rng(n, .35, .62)); g.set(bs, 'Base Color', lin('1a1210')); g.set(bs, 'Emission Color', g.mix(hot, lin('c81e02'), lin('ff8a24'))); g.set(bs, 'Emission Strength', g.math('ADD', .04, g.math('MULTIPLY', hot, 3.2))); g.set(bs, 'Normal', g.node('ShaderNodeBump', Strength=.8, Distance=.03, Height=v).outputs[0])
+
+
+plain('Flame', 'ff9a3c', .5, emit=('ff8a2a', 14)); plain('LampGlow', 'e8d3a8', .3, emit=('ffb050', 14), night=True); plain('CrystalAura', '8a1a12', .4, emit=('ff1408', 1.4)); plain('Ember', '4a1606', .9, emit=('ff3c02', .9), build=coals)
 plain('SignGold', 'b98a3c', .38, .85, bump=.25); plain('SignCream', 'cfc3a2', .75, bump=.25); plain('SignRed', '6f261c', .65, bump=.25); plain('Black', '1b1a19', .6); plain('Soot', '14110f', .95)
 plain('Paper', 'd6c8a2', .9); plain('Wax', 'efe0bd', .5); plain('Terracotta', '95563a', .88, bump=.3); plain('Ceramic', 'bfb5a1', .35); plain('CeramicBlue', '4b687c', .3); plain('Bread', 'a5692f', .9, bump=.5, scale=30)
 plain('Soil', '33251a', 1, bump=.8, scale=30); plain('Leaf_Green', '4a5e2c', .55, var=1.1); plain('Leaf_Rust', '87501f', .6, var=1.1); plain('Leaf_Plum', '4f3440', .6, var=1.1); plain('Petal_Red', '9c2a20', .6); plain('Petal_Cream', 'e2d3a6', .6)
 plain('Fish_Orange', 'e8702a', .35); plain('Fish_White', 'efeae0', .35); plain('Fish_Blue', '2f5f9a', .35); plain('Bottle_Green', '3f6b46', .1, var=1.2, bump=0); plain('Bottle_Amber', '8a4a18', .1, var=1.2, bump=0); plain('Bottle_Blue', '35566f', .1, var=1.2, bump=0)
-tex('Linen', 'Fabric', (1.35, 1.3, 1.16), grime=.35); translucent('Linen', .3); plain('PaintFaded', 'cdbf9c', .9, var=.2, alpha=.5, build=lambda g, bs, out, oi, pt: g.set(bs, 'Alpha', g.rng(g.node('ShaderNodeTexNoise', Vector=g.node('ShaderNodeTexCoord').outputs['Object'], Scale=3.2, Detail=9.0, Roughness=.72).outputs[0], .42, .62, .06, .8))); plain('Paper_Lantern', 'e6d3a4', .85, var=.3, emit=('ffb45c', 1.0), night=True); plain('Paper_LanternRed', 'a8402c', .85, var=.3, emit=('ff7a3a', .8), night=True); plain('Rope', '8a6e48', .95, bump=.6, scale=60); plain('Straw', 'b3924f', .95, bump=.6, scale=50); plain('Fruit_Red', '9a2c1c', .4, var=1.2); plain('Fruit_Green', '6f8033', .5, var=1.0); plain('Fruit_Orange', 'c06f20', .5, var=.8); plain('Smoke', '8f8778', 1)
+tex('Linen', 'Fabric', (1.35, 1.3, 1.16), grime=.35); translucent('Linen', .3); plain('PaintFaded', 'cdbf9c', .9, var=.2, alpha=.5, build=lambda g, bs, out, oi, pt: g.set(bs, 'Alpha', g.rng(g.node('ShaderNodeTexNoise', Vector=g.node('ShaderNodeTexCoord').outputs['Object'], Scale=3.2, Detail=9.0, Roughness=.72).outputs[0], .42, .62, .06, .8))); plain('Paper_Lantern', 'e6d3a4', .85, var=.3, emit=('ffa548', .75), night=True); plain('Paper_LanternRed', 'a8402c', .85, var=.3, emit=('ff3210', .5), night=True); plain('Rope', '8a6e48', .95, bump=.6, scale=60); plain('Straw', 'b3924f', .95, bump=.6, scale=50); plain('Fruit_Red', '9a2c1c', .4, var=1.2); plain('Fruit_Green', '6f8033', .5, var=1.0); plain('Fruit_Orange', 'c06f20', .5, var=.8); plain('Smoke', '8f8778', 1)
 
 
 # ---- real leaves: scanned leaf pictures on leaf-shaped polygons, light shines through them
@@ -241,14 +246,19 @@ def smoke(m):
 smoke(bpy.data.materials['Smoke']); INFO['Smoke']['translucent'] = True
 
 
-def decal(col, a, rough=.9, soft=.5, sc=4.0):
+def decal(col, a, rough=.9, soft=.5, sc=4.0, scan=None):
     def f(g, bs, out, oi, pt):
+        if scan:                                                             # living growth: a scanned surface that breaks up into islands toward the rim
+            o = g.node('ShaderNodeTexCoord').outputs['Object']; uv = g.node('ShaderNodeUVMap', {'uv_map': 'UVMap'}).outputs[0]; c = g.vmath('LENGTH', g.vmath('SUBTRACT', uv, (.5, .5, 0))); no = lambda s, dt: g.node('ShaderNodeTexNoise', Vector=o, Scale=s, Detail=dt, Roughness=.68).outputs[0]
+            q = g.node('ShaderNodeTexImage', {'image': img(f'T_{scan}_BC.jpg')}, Vector=o); q.projection = 'BOX'; q.projection_blend = .2; h = g.node('ShaderNodeTexImage', {'image': img(f'T_{scan}_H.jpg', True)}, Vector=o); h.projection = 'BOX'; h.projection_blend = .2
+            e = g.math('ADD', g.math('SUBTRACT', 1.0, g.math('MULTIPLY', c, 2.1)), g.math('ADD', g.math('MULTIPLY', g.math('SUBTRACT', no(2.6, 3.0), .5), 3.2), g.math('ADD', g.math('MULTIPLY', g.math('SUBTRACT', no(17.0, 6.0), .5), 1.6), g.math('MULTIPLY', g.math('SUBTRACT', h.outputs[0], .5), .8))))
+            rim = g.rng(c, .5, .4); g.set(bs, 'Alpha', g.math('MULTIPLY', g.math('MULTIPLY', g.rng(e, .32, .5), rim), a)); g.set(bs, 'Base Color', g.mix(1.0, q.outputs[0], hx(col), 'MULTIPLY')); g.set(bs, 'Roughness', rough); g.set(bs, 'Normal', g.node('ShaderNodeBump', Strength=.6, Distance=.02, Height=h.outputs[0]).outputs[0]); return
         uv = g.node('ShaderNodeUVMap', {'uv_map': 'UVMap'}).outputs[0]; c = g.vmath('LENGTH', g.vmath('SUBTRACT', uv, (.5, .5, 0))); n = g.node('ShaderNodeTexNoise', Vector=g.node('ShaderNodeTexCoord').outputs['Object'], Scale=sc, Detail=8.0, Roughness=.7).outputs[0]
         e = g.math('ADD', g.math('MULTIPLY', c, 2.0), g.math('MULTIPLY', g.math('SUBTRACT', n, .5), 1.7)); g.set(bs, 'Alpha', g.math('MULTIPLY', g.rng(e, .95, .95 - soft), a)); g.set(bs, 'Base Color', g.mix(n, lin(col), g.mix(.5, lin(col), (0, 0, 0, 1)))); g.set(bs, 'Roughness', rough)
     return f
 
 
-for n_, c_, a_, r_, s_, k_ in (('Decal_Damp', '3a3228', .55, .5, .7, 3.0), ('Decal_Rust', '5e3018', .7, .9, .7, 5.0), ('Decal_Soot', '14110f', .75, .95, .8, 2.5), ('Decal_Moss', '4c5428', .9, 1, .35, 9.0), ('Decal_Mud', '4a3a2a', .7, .8, .55, 5.0), ('Decal_Residue', '7c1a14', .8, .3, .35, 8.0), ('Decal_Ink', '101820', .95, .25, .1, 5.0), ('Puddle', '23261f', .92, .02, .12, 1.6)): plain(n_, c_, r_, alpha=a_, build=decal(c_, a_, r_, s_, k_), bump=0)
+for n_, c_, a_, r_, s_, k_ in (('Decal_Damp', '3a3228', .55, .5, .7, 3.0), ('Decal_Rust', '5e3018', .7, .9, .7, 5.0), ('Decal_Soot', '14110f', .75, .95, .8, 2.5), ('Decal_Moss', '4c5428', .9, 1, .35, 9.0), ('Decal_Mud', '4a3a2a', .7, .8, .55, 5.0), ('Decal_Residue', '7c1a14', .8, .3, .35, 8.0), ('Decal_Ink', '101820', .95, .25, .1, 5.0), ('Puddle', '23261f', .92, .02, .12, 1.6)): plain(n_, c_, r_, alpha=a_, build=decal((.8, .85, .55) if n_ == 'Decal_Moss' else c_, a_, r_, s_, k_, 'Moss' if n_ == 'Decal_Moss' else None), bump=0)
 plain('Chalk', 'dcd6c6', 1, var=.2); plain('Chalk_Pink', 'c98f82', 1, var=.2); plain('Chalk_Blue', '94a9b8', 1, var=.2)
 bpy.ops.wm.save_as_mainfile(filepath=MATLIB, compress=True, relative_remap=False)
 for i in bpy.data.images: print(i.filepath) if not i.filepath.startswith('//') else None

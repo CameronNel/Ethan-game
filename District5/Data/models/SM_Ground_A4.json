@@ -1,1 +1,1 @@
-{"name": "SM_Ground_A4", "cat": "Ground", "bounds": [[-240.3, 5.0, 0.0], [-186.001, 84.386, 0.6]], "tris": 1556, "materials": ["Trim", "CobbleWarm", "Flagstone", "Cobble", "Dirt"], "sockets": {}, "kind": "ground"}
+{"name": "SM_Ground_A4", "cat": "Ground", "bounds": [[-250.304, 5.0, -0.05], [-185.975, 85.197, 0.63]], "tris": 16850, "materials": ["Trim", "CobbleWarm", "Flagstone", "Cobble", "Dirt"], "sockets": {}, "kind": "ground"}

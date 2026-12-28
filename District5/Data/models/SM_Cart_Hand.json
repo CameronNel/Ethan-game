@@ -1,1 +1,1 @@
-{"name": "SM_Cart_Hand", "cat": "Props/Vehicles", "bounds": [[-2.005, -0.667, -0.0], [0.86, 0.667, 1.156]], "tris": 3738, "materials": ["WoodPlank", "Iron", "Brass", "WoodDark"], "sockets": {}}
+{"name": "SM_Cart_Hand", "cat": "Props/Vehicles", "bounds": [[-2.005, -0.667, -0.0], [0.86, 0.667, 1.161]], "tris": 8148, "materials": ["WoodPlank", "Iron", "Brass", "WoodDark"], "sockets": {}}

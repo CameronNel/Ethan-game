@@ -1,1 +1,1 @@
-{"name": "SM_Window_Lancets", "cat": "Architecture/Kit", "bounds": [[-0.82, -0.14, -0.11], [0.82, 0.213, 2.16]], "tris": 429, "materials": ["Glass_Dark", "WoodPale", "Trim"], "sockets": {}}
+{"name": "SM_Window_Lancets", "cat": "Architecture/Kit", "bounds": [[-0.9, -0.124, -1.193], [0.9, 1.39, 2.22]], "tris": 1303, "materials": ["Glass_Window", "Room", "WoodDark", "Paper", "Brass", "Curtain", "Bottle_Green", "Bottle_Amber", "Ceramic", "WoodPale", "Trim", "Stain_Drip"], "sockets": {}}

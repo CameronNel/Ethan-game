@@ -1,1 +1,1 @@
-{"name": "SM_Sign_Draper", "cat": "Props/Signs", "bounds": [[-1.64, -0.015, -0.22], [1.64, 0.015, 0.22]], "tris": 704, "materials": ["SignGold"], "sockets": {}, "sign": "DRAPER"}
+{"name": "SM_Sign_Draper", "cat": "Props/Signs", "bounds": [[-1.64, -0.015, -0.22], [1.64, 0.015, 0.22]], "tris": 712, "materials": ["SignGold"], "sockets": {}, "sign": "DRAPER"}

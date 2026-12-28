@@ -1,1 +1,1 @@
-{"name": "SM_Planter_B", "cat": "Props/Street", "bounds": [[-0.732, -0.357, 0.0], [0.715, 0.487, 0.818]], "tris": 930, "materials": ["Terracotta", "Soil", "Leaf_Green", "Leaf_Rust", "Leaf_Plum"], "sockets": {}}
+{"name": "SM_Planter_B", "cat": "Props/Street", "bounds": [[-0.73, -0.35, 0.0], [0.763, 0.498, 0.879]], "tris": 8062, "materials": ["Terracotta", "Soil", "LeafBeech", "Petal_Cream", "Straw", "LeafAutumn", "LeafIvy"], "sockets": {}}

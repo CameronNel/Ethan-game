@@ -1,1 +1,1 @@
-{"name": "SM_Ground_H2", "cat": "Ground", "bounds": [[160.386, -162.43, 0.6], [225.3, -75.622, 1.35]], "tris": 2342, "materials": ["Flagstone", "Cobble", "Dirt"], "sockets": {}, "kind": "ground"}
+{"name": "SM_Ground_H2", "cat": "Ground", "bounds": [[161.001, -163.331, 0.55], [250.3, -75.286, 1.35]], "tris": 10928, "materials": ["Flagstone", "Cobble", "Dirt", "Trim"], "sockets": {}, "kind": "ground"}

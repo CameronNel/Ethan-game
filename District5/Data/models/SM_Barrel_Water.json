@@ -1,1 +1,1 @@
-{"name": "SM_Barrel_Water", "cat": "Props/Street", "bounds": [[-0.42, -0.414, 0.0], [0.42, 0.414, 0.9]], "tris": 682, "materials": ["WoodPlank", "Iron", "PipeWater"], "sockets": {}}
+{"name": "SM_Barrel_Water", "cat": "Props/Street", "bounds": [[-0.418, -0.423, -0.006], [0.418, 0.422, 0.906]], "tris": 1948, "materials": ["WoodPlank", "Iron", "PipeWater"], "sockets": {}}

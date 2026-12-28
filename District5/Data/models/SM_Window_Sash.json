@@ -1,1 +1,1 @@
-{"name": "SM_Window_Sash", "cat": "Architecture/Kit", "bounds": [[-0.75, -0.14, -0.11], [0.75, 0.213, 2.03]], "tris": 128, "materials": ["Glass_Lit", "WoodPale", "Trim"], "sockets": {}}
+{"name": "SM_Window_Sash", "cat": "Architecture/Kit", "bounds": [[-0.9, -0.124, -0.919], [0.9, 1.39, 2.145]], "tris": 768, "materials": ["Glass_Window", "Room", "WoodDark", "Brass", "Curtain", "Terracotta", "Bottle_Green", "WoodPale", "Trim", "Stain_Dark"], "sockets": {}}

@@ -47,7 +47,7 @@ def ground():
             if u > 237 or a > 228 or u < -244: m = 'Cobble' if a < 40 or u > 237 or a > 242.5 or (v < 0 and u > 113) or da < 4.5 or any(abs(u - q) < 2.25 for q in LANES) else 'Dirt'
             elif inz('clinic', u, v): m = 'Dirt' if a > 32 and (int(u * .7) + int(v * .6)) % 5 else 'Flagstone'
             elif inz('court', u, v): m = 'Flagstone'
-            elif inz('yard', u, v): m = 'Dirt' if ((u - 221) / 17) ** 2 + ((v + 112) / 22) ** 2 < 1 else 'Cobble'
+            elif inz('yard', u, v): m = 'Cobble'                         # the trodden earth lies on top, see SM_Ground_YardEarth
             elif inz('scanner', u, v): m = 'CobbleWarm' if 222 < u < 240 else 'Flagstone'
             elif PLAZA[0] < u < PLAZA[2] and PLAZA[1] < v < PLAZA[3]: m = 'CobbleWarm' if da < 4.5 else 'Flagstone'
             elif da < 4.5 and not (a > 146 and u > 100 and v < 0):
@@ -88,6 +88,13 @@ def ground():
                     for (a, c), (p, r) in zip(((i, j - 1), (i + 1, j), (i, j + 1), (i - 1, j)), ((0, 1), (1, 2), (2, 3), (3, 0))):
                         if 0 <= a < nu - 1 and 0 <= c < nv - 1 and mat[a, c] in ('Cobble', 'CobbleWarm', 'Dirt') and dz[a, c] <= h: kerb(q[p], q[r])
             save(n, b); names.append(n)
+    # wagon yard: trodden earth spilled over the cobbles, highest in the middle, thinning out in an uneven edge with muddy tongues
+    reset(); b = MB(77); r_ = np.random.default_rng(77); T_ = np.linspace(0, 2 * PI, 97)[:-1]; ph = r_.uniform(0, 6.3, 6); lobe = 1 + sum(a_ * np.sin(k_ * T_ + ph[i_]) for i_, (k_, a_) in enumerate(((2, .07), (3, .06), (5, .05), (9, .035), (17, .025), (29, .018))))
+    ring = []
+    for f_, h_ in ((1.0, -.02), (.97, .012), (.93, .022), (.86, .03), (.78, .032), (.7, .034), (.6, .036), (.5, .04), (.4, .042), (.3, .044), (.2, .046)):
+        q_ = [(221 + 17 * f_ * (1 + (l_ - 1) * f_) * math.cos(t_), -112 + 21 * f_ * (1 + (l_ - 1) * f_) * math.sin(t_)) for t_, l_ in zip(T_, lobe)]; ring.append([(*warp(*p_), height(p_[1]) + h_ + (0 if f_ > .95 else r_.uniform(-.005, .005))) for p_ in q_])
+    for a_, c_ in zip(ring, ring[1:]): [b.poly([a_[k_], a_[(k_ + 1) % 96], c_[(k_ + 1) % 96], c_[k_]], 'Dirt', smooth=True) for k_ in range(96)]
+    b.poly(ring[-1], 'Dirt', smooth=True); save('SM_Ground_YardEarth', b); names.append('SM_Ground_YardEarth')
     # canal: walls, floor, coping, then the water sheet
     for ci, (i0, i1) in enumerate(zip(cu, cu[1:])):
         reset(); b = MB(ci); us = U_[i0:i1 + 1] + ([275, 300, 325, 355] if ci == 7 else [])
@@ -96,7 +103,7 @@ def ground():
                 pa, pc = [warp(q, s * CANAL) if q > WEST else (WEST - .3, warp(q, s * CANAL)[1]) for q in (ua, uc)]; w = [(pa[0], pa[1], -5), (pc[0], pc[1], -5), (pc[0], pc[1], .0), (pa[0], pa[1], .0)]; b.poly(w if s < 0 else w[::-1], 'CanalStone') if False else b.poly(w[::-1] if s < 0 else w, 'CanalStone')
                 c0, c1 = [(q[0], q[1] - s * .12) for q in (pa, pc)]; e = [(c0[0], c0[1], .05), (c1[0], c1[1], .05), (pc[0], pc[1] + s * .5, .05), (pa[0], pa[1] + s * .5, .05)]; b.poly(e if s > 0 else e[::-1], 'Trim'); e = [(c0[0], c0[1], -.2), (c1[0], c1[1], -.2), (c1[0], c1[1], .05), (c0[0], c0[1], .05)]; b.poly(e if s > 0 else e[::-1], 'Trim')
             a0, a1, c0, c1 = warp(ua, -5), warp(ua, 5), warp(uc, -5), warp(uc, 5); b.poly([(*a0, -5), (*c0, -5), (*c1, -5), (*a1, -5)], 'CanalStone')
-        if ci == 0: a0, a1 = warp(WEST, -5), warp(WEST, 5); b.poly([(WEST - .28, a0[1], -5), (WEST - .28, a1[1], -5), (WEST - .28, a1[1], .1), (WEST - .28, a0[1], .1)][::-1], 'CanalStone')
+        if ci == 0: a0, a1 = warp(WEST, -5), warp(WEST, 5); b.poly([(WEST - .28, a0[1], -5), (WEST - .28, a1[1], -5), (WEST - .28, a1[1], .1), (WEST - .28, a0[1], .1)], 'CanalStone')
         save(f'SM_CanalBed_{"ABCDEFGH"[ci]}', b, 'Infrastructure/Canal'); names.append(f'SM_CanalBed_{"ABCDEFGH"[ci]}')
     reset(); b = MB(1); us = U_ + [275, 300, 325, 355]
     for ua, uc in zip(us, us[1:]):

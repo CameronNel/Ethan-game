@@ -87,7 +87,7 @@ DONE means built in Blender and checked there. Nothing below is confirmed in Unr
 - Cloth, leaves, glass, rope, paper, straw and water are single sheets. Their Unreal materials must be two-sided; the importer sets this.
 - Canal water, smoke and flames are still. Replace them with Unreal water and Niagara.
 - Windows, stains and the skyline use textures baked from Blender, so each lit window looks alike in Unreal, unlike in the pictures.
-- Street lamps get real lights only with `level(street_lamps=True)`. That adds 286 lights, so measure it.
+- Street lamps get real lights only with `level(street_lamps=True)`. That adds 332 lights, so measure it.
 
 ## Next tasks
 

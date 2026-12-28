@@ -108,9 +108,12 @@ def ironwall(b, i):
     for k, (z0, z1) in enumerate(zip(tiers, tiers[1:])):
         split = [-5, 5] if (k + i) % 2 else [-5, r.uniform(-1.5, 1.5), 5]
         for x0, x1 in zip(split, split[1:]):
-            of = r.uniform(-.03, .03); b.box(((x0 + x1) / 2, 5 + of, (z0 + z1) / 2 - (.6 if k == 0 else 0)), (x1 - x0 - .03, 10, z1 - z0 - .03 + (1.2 if k == 0 else 0)), ['IronPlate', 'Rust', 'IronPlate'][(k + i) % 3], .02)
+            of = r.uniform(-.03, .03); b.box(((x0 + x1) / 2, 5 + of, (z0 + z1) / 2 - (.6 if k == 0 else 0)), (x1 - x0 - .03, 10, z1 - z0 - .03 + (1.2 if k == 0 else 0)), 'IronPlate', .02)
             for z in (z0 + .5, z1 - .5): b.rivets((x0 + .3, of, z), (x1 - .3, of, z), int((x1 - x0) / .62), .075, IR, (0, -1, 0))
             for x in (x0 + .32, x1 - .32): b.rivets((x, of, z0 + .9), (x, of, z1 - .9), 10, .075, IR, (0, -1, 0))
+    for _ in range(3 - bt):                                                    # rusted repair plates, riveted on over the centuries; too thin to stand on
+        w, h, x, z = r.uniform(1.2, 2.4), r.uniform(1.0, 2.2), r.uniform(-3.4, 3.4), r.uniform(4, 40); b.box((x, -.03, z), (w, .05, h), 'Rust', .01); [b.rivets((x - w / 2 + .12, -.055, z + q * (h / 2 - .12)), (x + w / 2 - .12, -.055, z + q * (h / 2 - .12)), 7, .04, IR, (0, -1, 0)) for q in (-1, 1)]
+    for z in tiers[1:-1]: b.box((0, -.02, z), (9.98, .06, .34), IR, .01)
     # flush crystal seams, far too thin to stand on
     if i != 1: b.box((0, .0, 22), (.18, .08, 30), 'Crystal'); [b.box((q * .16, -.005, 22), (.12, .1, 30.4), IR) for q in (-1, 1)]
     if bt:

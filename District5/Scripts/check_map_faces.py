@@ -10,14 +10,14 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 from d5.plan import *
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); TMP = os.environ.get('D5_TMP', '/tmp')
-two_sided = ('Leaf', 'Petal', 'Fabric', 'Smoke', 'Straw', 'Paper', 'Glass_', 'PipeWater', 'Black', 'Rope', 'CanalWater', 'Water')
+two_sided = ('Leaf', 'Grass', 'Curtain', 'Stain_', 'Linen', 'Petal', 'Fabric', 'Smoke', 'Straw', 'Paper', 'Glass_', 'PipeWater', 'Black', 'Rope', 'CanalWater', 'Water')
 i, n = map(int, sys.argv[1].split('/')); K = int(sys.argv[2]) if len(sys.argv) > 2 else 60; rng = np.random.default_rng(i); t0 = time.time()
 bpy.ops.wm.open_mainfile(filepath=f'{ROOT}/Blender/D5_Map.blend'); sc = bpy.data.scenes['D5_Sunny_24h']; [bpy.data.scenes.remove(s) for s in list(bpy.data.scenes) if s != sc]; bpy.data.collections['VOL_CanalSwim'].hide_render = True; [o.modifiers.clear() for o in sc.objects if o.modifiers]; vl = sc.view_layers[0]
 OB = [o for o in sc.objects if o.type == 'MESH']
 for k, o in enumerate(OB): o.pass_index = k + 1
 for c in ('FX', 'Decals'): bpy.data.collections[c].hide_render = True
 for o in sc.objects: o.hide_render = o.hide_render or o.type == 'LIGHT'
-m = bpy.data.materials.new('Back'); m.use_nodes = True; t = m.node_tree; t.nodes.clear(); g = t.nodes.new('ShaderNodeNewGeometry'); e = t.nodes.new('ShaderNodeEmission'); u = t.nodes.new('ShaderNodeOutputMaterial'); t.links.new(g.outputs['Backfacing'], e.inputs['Color']); t.links.new(e.outputs[0], u.inputs[0])
+m = bpy.data.materials.new('Back'); m.use_nodes = True; t = m.node_tree; t.nodes.clear(); g = t.nodes.new('ShaderNodeNewGeometry'); e = t.nodes.new('ShaderNodeEmission'); u = t.nodes.new('ShaderNodeOutputMaterial'); t.links.new(g.outputs['Backfacing'], e.inputs['Color']); t.links.new(e.outputs[0], u.inputs[0]); m.cycles.emission_sampling = 'NONE'      # not a light source, or every look would rebuild a light tree of the whole map
 vl.material_override = m; vl.use_pass_position = vl.use_pass_object_index = True; vl.use_pass_mist = False; sc.compositing_node_group = None; sc.world = None
 cam = sc.camera; cam.data.type = 'PANO'; (cam.data if hasattr(cam.data, 'panorama_type') else cam.data.cycles).panorama_type = 'EQUIRECTANGULAR'; cam.data.clip_start = .05; cam.data.clip_end = 1500
 c = sc.cycles; c.samples = 1; c.use_denoising = False; c.max_bounces = 0; c.pixel_filter_type = 'BOX'; c.filter_width = .01; c.use_adaptive_sampling = False; sc.render.use_persistent_data = True; sc.render.threads_mode = 'FIXED'; sc.render.threads = 2

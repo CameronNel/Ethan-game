@@ -1,1 +1,1 @@
-{"name": "SM_Sign_HearthAndCrust", "cat": "Props/Signs", "bounds": [[-3.16, -0.015, -0.22], [3.16, 0.015, 0.22]], "tris": 1572, "materials": ["SignGold"], "sockets": {}, "sign": "HEARTH & CRUST"}
+{"name": "SM_Sign_HearthAndCrust", "cat": "Props/Signs", "bounds": [[-3.16, -0.015, -0.22], [3.16, 0.015, 0.22]], "tris": 1580, "materials": ["SignGold"], "sockets": {}, "sign": "HEARTH & CRUST"}

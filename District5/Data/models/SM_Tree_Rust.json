@@ -1,1 +1,1 @@
-{"name": "SM_Tree_Rust", "cat": "Props/Street", "bounds": [[-4.556, -1.824, -0.123], [1.387, 3.285, 7.766]], "tris": 4682, "materials": ["Bark", "Leaf_Rust", "Trim", "Soil"], "sockets": {}}
+{"name": "SM_Tree_Rust", "cat": "Props/Street", "bounds": [[-2.701, -3.174, -0.133], [2.562, 3.022, 8.03]], "tris": 32442, "materials": ["Bark", "LeafAutumn", "Trim", "Soil"], "sockets": {}}

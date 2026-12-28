@@ -1,18 +1,18 @@
 {
  "player_radius_m": 0.35,
- "walkable_from_market_m2": 91121,
+ "walkable_from_market_m2": 94127,
  "enterable_buildings": 36,
  "enterable_reached": 36,
  "not_reached": [],
  "ground_story_points": 57,
  "ground_story_points_reached": 57,
  "story_points_not_reached": [],
- "roof_stairs": 43,
- "roof_stairs_reached": 43,
+ "roof_stairs": 40,
+ "roof_stairs_reached": 40,
  "stairs_not_reached": [],
  "wagon_radius_m": 1.3,
  "wagon_route_yard_to_gate": true,
  "overlapping_buildings": [],
  "canal_exits_north": 14,
- "canal_exits_south": 12
+ "canal_exits_south": 11
 }

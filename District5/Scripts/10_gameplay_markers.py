@@ -76,7 +76,11 @@ for p in P:
     m = p['model']
     if m in ('SM_Stair_A', 'SM_Stair_B', 'SM_Stair_C'): add('StairToRoof', p['id'], 1, p['loc'], p['rot'][2], 'Outside stair, street to roof')
     elif m in ('SM_CanalSteps', 'SM_CanalLadder'): add('CanalExit', p['id'], 1, p['loc'], p['rot'][2], 'Steps' if 'Steps' in m else 'Ladder')
-    elif m == 'SM_LooseTile': add('LooseTile', p['id'], 1, p['loc'], p['rot'][2], 'Start position. End position is not set: depends on the fall you animate')
+    elif m == 'SM_LooseTile': 
+        t = min(B.values() if isinstance(B, dict) else B, key=lambda b: math.hypot(b['x'] - p['loc'][0], b['y'] - p['loc'][1])); a = math.radians(t['rz']); dx, dy = p['loc'][0] - t['x'], p['loc'][1] - t['y']; lx, ly = math.cos(a) * dx + math.sin(a) * dy, -math.sin(a) * dx + math.cos(a) * dy
+        # it slides off the nearer of the front and back eaves (never into a side gap) and lands .7 m out from the wall
+        s_ = -1 if ly < 0 else 1; ey = s_ * (t['D'] / 2 + .7); end = (t['x'] + math.cos(a) * lx - math.sin(a) * ey, t['y'] + math.sin(a) * lx + math.cos(a) * ey, t['z'] + .03)
+        add('LooseTile', p['id'], 1, p['loc'], p['rot'][2], 'Start on the roof; the link is where it lands', end); add('LooseTileEnd', p['id'], 2, end, (p['rot'][2] + 37) % 360, 'Resting place on the ground')
     elif m == 'SM_Bunker_Finished': add('RoofGuard', p['id'], 1, p['loc'], p['rot'][2], 'Only after capture, with the finished bunker')
 with open(f'{ROOT}/Data/gameplay_markers.csv', 'w', newline='') as h: w = csv.writer(h); w.writerow('id kind group order x_m y_m z_m unreal_x_cm unreal_y_cm unreal_z_cm unreal_yaw link_x_cm link_y_cm link_z_cm note'.split()); w.writerows(ROWS_)
 print(collections.Counter(r[1] for r in ROWS_)); print('streets', len(STREETS), 'with too few points:', short, '| unique ids', len({r[0] for r in ROWS_}) == len(ROWS_))

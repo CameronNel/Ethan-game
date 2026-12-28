@@ -1,1 +1,1 @@
-{"name": "SM_Door_GlazedShop", "cat": "Architecture/Kit", "bounds": [[-0.016, -0.097, 0.0], [1.13, 0.097, 2.12]], "tris": 704, "materials": ["WoodPainted_Red", "Brass", "Glass_Lit", "Iron"], "sockets": {}}
+{"name": "SM_Door_GlazedShop", "cat": "Architecture/Kit", "bounds": [[-0.016, -0.097, 0.0], [1.13, 0.097, 2.12]], "tris": 720, "materials": ["WoodPainted_Red", "Brass", "Glass_Lit", "Iron"], "sockets": {}}

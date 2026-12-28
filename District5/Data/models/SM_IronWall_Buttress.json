@@ -1,1 +1,1 @@
-{"name": "SM_IronWall_Buttress", "cat": "Infrastructure/Walls", "bounds": [[-4.99, -2.55, -1.5], [4.99, 10.6, 47.6]], "tris": 8908, "materials": ["IronPlate", "Iron", "Rust", "Crystal"], "sockets": {}}
+{"name": "SM_IronWall_Buttress", "cat": "Infrastructure/Walls", "bounds": [[-4.99, -2.55, -1.5], [4.99, 10.6, 47.6]], "tris": 9676, "materials": ["IronPlate", "Iron", "Rust", "Crystal"], "sockets": {}}

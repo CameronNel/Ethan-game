@@ -198,6 +198,8 @@ def tiles(b, a, c, e, d, mat='SlateTile', w=.26, exp=.21, t=.016, curve=0.0, mis
                 K = 5; pr = [(q / K, curve * math.sin(PI * min(1, q / K / .62)) if q / K < .62 else -curve * .25 * math.sin(PI * (q / K - .62) / .38)) for q in range(K + 1)]
                 A = [P(f0 + (f1 - f0) * p, y0_, z + q + curve * .3) for p, q in pr]; B = [P(g0 + (g1 - g0) * p, y1_, .002 + q + curve * .3) for p, q in pr]; C = [q - nr * .016 for q in A]
                 b.add(A + B + C, [(q, q + 1, K + 2 + q, K + 1 + q) for q in range(K)] + [(2 * K + 2 + q, 2 * K + 3 + q, q + 1, q) for q in range(K)], mat, smooth=True)
+                if f0 <= l0 + .03 or f1 >= h0 - .03 or m < .02:             # verge or gap: close the open side of the roll
+                    for p0, p1, q in ((A[0], B[0], 1), (A[-1], B[-1], -1)): g_ = [p0, p1, p1 - nr * (p1 - a).dot(nr), p0 - nr * (p0 - a).dot(nr)]; b.poly(g_ if q > 0 else g_[::-1], mat)
             else: b.add([P(f0, y0_, z), P(f1, y0_, z), P(g1, y1_, .003), P(g0, y1_, .003), P(f0, y0_, 0), P(f1, y0_, 0), P(g1, y1_, 0), P(g0, y1_, 0)], [(0, 1, 2, 3), (4, 5, 1, 0), (5, 6, 2, 1), (7, 4, 0, 3)], mat)
 
 
@@ -210,13 +212,15 @@ def ridge(b, p, q, mat='ClayTile', r=.13, L=.42):
     for i in range(n):
         o = p + d * (i / n) - u * .02; e = p + d * ((i + 1) / n) + u * .03; j = b.rnd.uniform(-.006, .006); rr = r * 1.06
         v = [o + s * (rr * math.cos(a)) + up * (rr * math.sin(a) * .85 + j) for a in A] + [e + s * (r * .96 * math.cos(a)) + up * (r * .96 * math.sin(a) * .85 + j) for a in A] + [o + s * (rr * .86 * math.cos(a)) + up * (rr * .7 * math.sin(a) + j) for a in A]; k = len(A)
-        b.add(v, [(m + 1, m, k + m, k + m + 1) for m in range(k - 1)] + [(m, m + 1, 2 * k + m + 1, 2 * k + m) for m in range(k - 1)], mat, smooth=True)
+        b.add(v, [(k + m + 1, k + m, m, m + 1) for m in range(k - 1)] + [(2 * k + m, 2 * k + m + 1, m + 1, m) for m in range(k - 1)], mat, smooth=True)
+        if i == 0: b.poly(v[2 * k:][::-1], mat)                              # mortar closes both ends
+        if i == n - 1: b.poly(v[k:2 * k], mat)
 
 
 def gutter(b, p, q, mat='Iron', r=.075):
     """half-round gutter on brackets"""
     p, q = Vector(p), Vector(q); u = (q - p).normalized(); s = Vector((0, 0, 1)).cross(u); A = np.linspace(PI, 2 * PI, 8); k = len(A); v = [w + s * (rr * math.cos(a)) + Vector((0, 0, rr * math.sin(a))) for w in (p, q) for rr in (r, r - .009) for a in A]
-    b.add(v, [(m, 2 * k + m, 2 * k + m + 1, m + 1) for m in range(k - 1)] + [(k + m + 1, 3 * k + m + 1, 3 * k + m, k + m) for m in range(k - 1)] + [(m, m + 1, k + m + 1, k + m) for m in range(k - 1)] + [(3 * k + m, 3 * k + m + 1, 2 * k + m + 1, 2 * k + m) for m in range(k - 1)] + [(k, 3 * k, 2 * k, 0), (k - 1, 3 * k - 1, 4 * k - 1, 2 * k - 1)], mat)
+    b.add(v, [f[::-1] for f in [(m, 2 * k + m, 2 * k + m + 1, m + 1) for m in range(k - 1)] + [(k + m + 1, 3 * k + m + 1, 3 * k + m, k + m) for m in range(k - 1)] + [(m, m + 1, k + m + 1, k + m) for m in range(k - 1)] + [(3 * k + m, 3 * k + m + 1, 2 * k + m + 1, 2 * k + m) for m in range(k - 1)] + [(k, 3 * k, 2 * k, 0), (k - 1, 3 * k - 1, 4 * k - 1, 2 * k - 1)]], mat)
     L = (q - p).length
     for i in range(max(2, round(L / .9))): c = p + u * (L * (i + .5) / max(2, round(L / .9))); b.tube([c + s * ((r + .006) * math.cos(a)) + Vector((0, 0, (r + .006) * math.sin(a))) for a in np.linspace(PI, 2 * PI, 6)], .008, mat, 4)
 

@@ -1,1 +1,1 @@
-{"name": "SM_Bunker_Construction", "cat": "Props/Roof", "bounds": [[-2.2, -2.25, 0.0], [2.2, 2.2, 3.2]], "tris": 5872, "materials": ["Brick", "Trim", "AshlarDark", "TrimDark", "WoodDark", "WoodPlank"], "sockets": {}}
+{"name": "SM_Bunker_Construction", "cat": "Props/Roof", "bounds": [[-2.2, -2.25, 0.0], [2.2, 2.2, 3.2]], "tris": 6444, "materials": ["Brick", "Trim", "StoneBlockDark", "TrimDark", "WoodDark", "WoodPlank"], "sockets": {}}

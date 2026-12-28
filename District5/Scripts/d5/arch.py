@@ -497,18 +497,28 @@ def chimney(b, x, y, z, style=0, h=1.9):
             b.lathe([(0, h * .97), (.34, h * .97), (.36, h), (.2, h + .14), (.05, h + .22), (.03, h + .34), (0, h + .36)], 16, 'Verdigris')
 
 
+CUTS = []                                                                    # broken parapet corners made so far, for checking
+
+
 def parapet(b, poly, z, h=.42, mat='Ashlar', cap='Trim', t=.26, open_sides=()):
     n = len(poly); blk = BLOCK.get(mat)
     for i in range(n):
         if i in open_sides: continue
         a, c = Vector(poly[i]), Vector(poly[(i + 1) % n]); d = (c - a); L = d.length; an = math.degrees(math.atan2(d.y, d.x))
         with b.at(T(a.x, a.y, z), R(an)):
-            e = i % 2; k = 2 * t if e else 0; g = .012 if blk else 0.0
+            e = i % 2; k = 2 * t if e else 0; g = .012 if blk else 0.0; q_ = random.Random(int(L * 977 + abs(a.x) * 131 + i * 7 + b.nv % 1009)); cut = q_.uniform(.5, .85) if blk and not e and L > 6 and q_.random() < .4 else 0; full, L = L, L - cut
             b.box((L / 2, t / 2, h / 2 - .1), (L - k - (0 if e else 2 * g), t - 2 * g, h + .2), 'TrimDark' if blk else mat)
+            if cut:                                                          # a corner that has come down: stump, loose stones still up there, the rest on the roof
+                CUTS.append((round(L, 1), i)); b.box((L + cut / 2, t / 2, h * .13 - .1), (cut - .01, t - .02, h * .26 + .2), blk, .02)
+                for q in range(3):
+                    w_ = q_.uniform(.14, .24)
+                    with b.at(T(L + cut * (q + .5) / 3, t / 2 + q_.uniform(-.02, .02), h * .26 + (.2 - .06 * q) * .5), R(q_.uniform(-14, 14)), R(q_.uniform(-7, 7), 'Y')): b.box((0, 0, 0), (w_, t * q_.uniform(.7, .95), .2 - .06 * q), blk, .025)
+                for q in range(5):
+                    with b.at(T(L + cut - t - q_.uniform(.1, 1.0), t + q_.uniform(.15, .8), .06), R(q_.uniform(0, 180)), R(q_.uniform(-12, 12), 'X')): b.box((0, 0, 0), (q_.uniform(.1, .3), q_.uniform(.1, .2), q_.uniform(.08, .15)), blk if q % 2 else cap, .02)
             if blk:
                 blockwork(b, L, -.2, h, [], blk, course=.3, lo=.4, hi=.8)
-                with b.at(T(L, t), R(180)): blockwork(b, L - t, -.02, h, [], blk, x0=t, course=.22, lo=.4, hi=.8)
-            run_x(b, [(-.07, h - .0), (-.075, h + .055), (-.06, h + .07), (t * .5, h + .095), (t + .06, h + .07), (t + .075, h + .055), (t + .07, h - .0)], -.06 if not e else t + .06, L + .06 if not e else L - t - .06, cap, .9, .05)
+                with b.at(T(L, t), R(180)): blockwork(b, L - t, -.02, h, [], blk, x0=0 if cut else t, course=.22, lo=.4, hi=.8)
+            run_x(b, [(-.07, h - .0), (-.075, h + .055), (-.06, h + .07), (t * .5, h + .095), (t + .06, h + .07), (t + .075, h + .055), (t + .07, h - .0)], -.06 if not e else t + .06, L + (0 if cut else .06) if not e else L - t - .06, cap, .9, .05)
             for x in np.arange(2.2, L - 1.5, 2.6): b.box((x, t / 2, h / 2 + .03), (.32, t + .07, h + .14), cap, .02); b.box((x, t / 2, h + .13), (.4, t + .15, .07), cap, .018)
 
 

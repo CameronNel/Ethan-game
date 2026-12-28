@@ -7,8 +7,8 @@ Before you start: Edit > Plugins > enable "Python Editor Script Plugin" and "Edi
 In Unreal's Output Log choose "Python" and run, with your own path:
     import sys; sys.path.append(r"C:/path/to/Ethan-game/District5/Unreal"); import import_district5 as d5
     d5.trial()          # two models only: check that SM_Lamp_A is 470 cm tall and SM_Barrel_A looks right
-    d5.assets()         # textures, materials, all 405 models (long)
-    d5.level()          # builds the map (about 13,000 actors); level(street_lamps=True) also lights the street lamps for night
+    d5.assets()         # textures, materials, all models, solid and see-through parts (long)
+    d5.level()          # builds the map (about 31,000 actors, so expect it to take a while); level(street_lamps=True) also lights the street lamps for night
     d5.markers()        # optional: patrol, idle, jump and canal markers
 Nothing outside /Game/Elementborn/District5 is touched. Assets that already exist there are kept unless you pass replace=True."""
 import json, math, os
@@ -17,7 +17,7 @@ import unreal
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); BASE = '/Game/Elementborn/District5'
 J = lambda p: json.load(open(os.path.join(ROOT, 'Data', p), encoding='utf-8'))
 EAL, MEL = unreal.EditorAssetLibrary, unreal.MaterialEditingLibrary
-TWO_SIDED = ('Leaf', 'Petal', 'Fabric', 'Smoke', 'Straw', 'Paper', 'Glass_', 'PipeWater', 'Rope', 'Linen', 'Water', 'Black')
+TWO_SIDED = ('Leaf', 'Grass', 'Curtain', 'Stain_', 'Petal', 'Fabric', 'Smoke', 'Straw', 'Paper', 'Glass_', 'PipeWater', 'Rope', 'Linen', 'Water', 'Black')
 TINY = {'Glass_Lit': (1, 1), 'Glass_Dark': (1, 1), 'BackdropHaze': (1 / 21.6, 1 / 32.8)}
 
 
@@ -32,6 +32,7 @@ def to_unreal(loc, rot_deg):
 
 
 def linear(hexcol):
+    if not isinstance(hexcol, str): return unreal.LinearColor(*hexcol[:3], 1.0)                                  # scanned textures use plain numbers, which may be above 1
     f = lambda v: v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4
     return unreal.LinearColor(*[f(int(hexcol[i:i + 2], 16) / 255) for i in (0, 2, 4)], 1.0)
 
@@ -51,7 +52,7 @@ def run(tasks):
 
 # ------------------------------------------------------------------ textures and materials
 def textures(replace=False):
-    F = f'{BASE}/Materials/Textures'; T = os.path.join(ROOT, 'Textures'); L = [(os.path.join(T, f), os.path.splitext(f)[0]) for f in os.listdir(T) if f.endswith('.jpg')] + [(os.path.join(T, 'Baked', f), os.path.splitext(f)[0]) for f in os.listdir(os.path.join(T, 'Baked')) if f.endswith('.png')]
+    F = f'{BASE}/Materials/Textures'; T = os.path.join(ROOT, 'Textures'); L = [(os.path.join(T, f), os.path.splitext(f)[0]) for f in os.listdir(T) if f.endswith(('_BC.jpg', '_N.jpg', '_ORM.jpg', '_BCA.png'))] + [(os.path.join(T, 'Baked', f), os.path.splitext(f)[0]) for f in os.listdir(os.path.join(T, 'Baked')) if f.endswith('.png')]
     run([task(p, F, n, replace=replace) for p, n in L])
     for _p, n in L:
         t = unreal.load_asset(f'{F}/{n}')
@@ -64,7 +65,8 @@ def _master(name, textured, blend):
     path = f'{BASE}/Materials/{name}'
     if EAL.does_asset_exist(path): return unreal.load_asset(path)
     m = unreal.AssetToolsHelpers.get_asset_tools().create_asset(name, f'{BASE}/Materials', unreal.Material, unreal.MaterialFactoryNew()); P = unreal.MaterialProperty
-    if blend != 'opaque': m.set_editor_property('blend_mode', unreal.BlendMode.BLEND_TRANSLUCENT)
+    if blend == 'leaf': m.set_editor_property('blend_mode', unreal.BlendMode.BLEND_MASKED); m.set_editor_property('two_sided', True)
+    elif blend != 'opaque': m.set_editor_property('blend_mode', unreal.BlendMode.BLEND_TRANSLUCENT)
     E = lambda cls, x, y, **k: (lambda e: ([e.set_editor_property(a, v) for a, v in k.items()], e)[1])(MEL.create_material_expression(m, cls, x, y))
     def mul(a, ao, b, bo, x, y): e = E(unreal.MaterialExpressionMultiply, x, y); MEL.connect_material_expressions(a, ao, e, 'A'); MEL.connect_material_expressions(b, bo, e, 'B'); return e
     tint = E(unreal.MaterialExpressionVectorParameter, -900, -200, parameter_name='Tint', default_value=unreal.LinearColor(1, 1, 1, 1)); glow = E(unreal.MaterialExpressionVectorParameter, -900, 500, parameter_name='Glow', default_value=unreal.LinearColor(0, 0, 0, 1)); gs = E(unreal.MaterialExpressionScalarParameter, -900, 650, parameter_name='GlowStrength', default_value=0.0)
@@ -86,20 +88,22 @@ def _master(name, textured, blend):
         sub = E(unreal.MaterialExpressionSubtract, -800, 700); MEL.connect_material_expressions(S['BC'], 'R', sub, 'A'); MEL.connect_material_expressions(S['BC'], 'G', sub, 'B'); less = E(unreal.MaterialExpressionSubtract, -720, 700, const_b=.03); MEL.connect_material_expressions(sub, '', less, 'A'); twelve = E(unreal.MaterialExpressionConstant, -800, 800, r=12.0); sat = E(unreal.MaterialExpressionSaturate, -500, 700); MEL.connect_material_expressions(mul(less, '', twelve, '', -650, 700), '', sat, ''); em = mul(em, '', sat, '', -400, 600)
     if textured == 'baked': em = mul(em, '', S['BC'], 'RGB', -400, 500)
     MEL.connect_material_property(em, '', P.MP_EMISSIVE_COLOR)
-    if blend != 'opaque':
+    if blend == 'leaf': MEL.connect_material_property(S['BC'], 'A', P.MP_OPACITY_MASK)
+    elif blend != 'opaque':
         o = E(unreal.MaterialExpressionScalarParameter, -600, 300, parameter_name='Opacity', default_value=1.0)
         MEL.connect_material_property(mul(o, '', S['BC'], 'A', -400, 300) if textured else o, '', P.MP_OPACITY)
     MEL.recompile_material(m); EAL.save_loaded_asset(m); return m
 
 
 def materials():
-    full, plain, baked = _master('M_D5_Textured', 'full', 'opaque'), _master('M_D5_Plain', None, 'opaque'), _master('M_D5_Baked', 'baked', 'opaque'); glass, stain = _master('M_D5_Clear', None, 'clear'), _master('M_D5_Stain', 'baked', 'clear'); tools = unreal.AssetToolsHelpers.get_asset_tools(); F = f'{BASE}/Materials'; TX = f'{F}/Textures'
+    full, plain, baked = _master('M_D5_Textured', 'full', 'opaque'), _master('M_D5_Plain', None, 'opaque'), _master('M_D5_Baked', 'baked', 'opaque'); glass, stain = _master('M_D5_Clear', None, 'clear'), _master('M_D5_Stain', 'baked', 'clear'); leaf = _master('M_D5_Leaf', 'baked', 'leaf'); tools = unreal.AssetToolsHelpers.get_asset_tools(); F = f'{BASE}/Materials'; TX = f'{F}/Textures'
     for n, i in J('materials.json').items():
         name = f'MI_{n}'
         if EAL.does_asset_exist(f'{F}/{name}'): continue
-        bakedtex = os.path.exists(os.path.join(ROOT, 'Textures', 'Baked', f'T_{n}.png')); see = i.get('translucent') or n == 'PipeWater'; parent = full if 'texture' in i else (stain if see else baked) if bakedtex else glass if see else plain
+        bakedtex = os.path.exists(os.path.join(ROOT, 'Textures', 'Baked', f'T_{n}.png')); see = i.get('translucent') or n == 'PipeWater'; cut = i.get('leaf') or i.get('decal'); parent = leaf if i.get('leaf') else stain if i.get('decal') else full if 'texture' in i else (stain if see else baked) if bakedtex else glass if see else plain
         mi = tools.create_asset(name, F, unreal.MaterialInstanceConstant, unreal.MaterialInstanceConstantFactoryNew()); MEL.set_material_instance_parent(mi, parent); sc = lambda k, v: MEL.set_material_instance_scalar_parameter_value(mi, k, v); vec = lambda k, v: MEL.set_material_instance_vector_parameter_value(mi, k, v)
-        if 'texture' in i: vec('Tint', linear(i['tint'])); [MEL.set_material_instance_texture_parameter_value(mi, k, unreal.load_asset(f"{TX}/T_{i['texture']}_{k}")) for k in ('BC', 'N', 'ORM')]
+        if cut: vec('Tint', linear(i['tint'])); MEL.set_material_instance_texture_parameter_value(mi, 'BC', unreal.load_asset(f"{TX}/T_{i['texture']}_BCA")); sc('Roughness', i['roughness']); i.get('decal') and sc('Opacity', .7)
+        elif 'texture' in i: vec('Tint', linear(i['tint'])); [MEL.set_material_instance_texture_parameter_value(mi, k, unreal.load_asset(f"{TX}/T_{i['base'] if k == 'BC' else i['texture']}_{k}")) for k in ('BC', 'N', 'ORM')]
         elif bakedtex: MEL.set_material_instance_texture_parameter_value(mi, 'BC', unreal.load_asset(f'{TX}/T_{n}')); sc('Roughness', i['roughness']); u, v = TINY.get(n, (1, 1)); vec('UVScale', unreal.LinearColor(u, v, 0, 0))
         else: vec('Tint', linear(i['color'])); sc('Roughness', i['roughness']); sc('Metallic', float(i['metallic'])); see and sc('Opacity', dict(Smoke=.12, Water=.75, PipeWater=.55).get(n, .18))
         if i.get('emissive'): vec('Glow', unreal.LinearColor(1, 1, 1, 1) if bakedtex else linear(i['emissive'][0])); sc('GlowStrength', float(i['emissive'][1]))
@@ -108,21 +112,27 @@ def materials():
 
 
 # ------------------------------------------------------------------ models
+def files(r): return [(r['fbx'], r['unreal_path'], True)] + ([(r['fbx_clear'], r['unreal_path'] + '_Clear', False)] if r.get('fbx_clear') else [])      # solid part, then the see-through part
+
+
 def models(only=None, replace=False):
     unreal.SystemLibrary.execute_console_command(None, 'Interchange.FeatureFlags.Import.FBX 0')      # use the classic FBX importer, which honours the options below
     R = [r for r in J('manifest.json') if not only or r['asset'] in only]; T = []
-    for r in R:
+    for r, (fbx, path, solid) in [(r, f) for r in R for f in files(r)]:
         o = unreal.FbxImportUI()
         for k, v in dict(import_mesh=True, import_as_skeletal=False, import_animations=False, import_materials=False, import_textures=False, automated_import_should_detect_type=False, mesh_type_to_import=unreal.FBXImportType.FBXIT_STATIC_MESH).items(): o.set_editor_property(k, v)
         d = o.get_editor_property('static_mesh_import_data')
-        for k, v in dict(combine_meshes=True, auto_generate_collision=False, generate_lightmap_u_vs=False, build_nanite=r['nanite'], vertex_color_import_option=unreal.VertexColorImportOption.REPLACE, normal_import_method=unreal.FBXNormalImportMethod.FBXNIM_IMPORT_NORMALS).items(): d.set_editor_property(k, v)
-        folder, name = r['unreal_path'].rsplit('/', 1); T.append(task(os.path.join(ROOT, r['fbx']), folder, name, o, replace))
+        for k, v in dict(combine_meshes=True, auto_generate_collision=False, generate_lightmap_u_vs=False, build_nanite=r['nanite'] and solid, vertex_color_import_option=unreal.VertexColorImportOption.REPLACE, normal_import_method=unreal.FBXNormalImportMethod.FBXNIM_IMPORT_NORMALS).items(): d.set_editor_property(k, v)
+        folder, name = path.rsplit('/', 1); T.append(task(os.path.join(ROOT, fbx), folder, name, o, replace))
     run(T); lib = unreal.get_editor_subsystem(unreal.StaticMeshEditorSubsystem)
-    for r in R:
-        m = unreal.load_asset(r['unreal_path'])
-        if not m: unreal.log_error(f"District 5: {r['asset']} did not import"); continue
+    for r, (_f, path, solid) in [(r, f) for r in R for f in files(r)]:
+        m = unreal.load_asset(path)
+        if not m: unreal.log_error(f'District 5: {path} did not import'); continue
         for k, s in enumerate(m.get_editor_property('static_materials')): mi = unreal.load_asset(f"{BASE}/Materials/MI_{s.get_editor_property('material_slot_name')}"); mi and m.set_material(k, mi)
-        if r['collision'] == 'box': lib.add_simple_collisions(m, unreal.ScriptingCollisionShapeType.BOX)
+        if not (r['nanite'] and solid):                                      # no Nanite here, so ordinary levels of detail: half the triangles at 30 % of screen height, a quarter at 10 %
+            q = unreal.StaticMeshReductionOptions(); q.set_editor_property('auto_compute_lod_screen_size', False); q.set_editor_property('reduction_settings', [unreal.StaticMeshReductionSettings(a, b) for a, b in ((1.0, 1.0), (.5, .3), (.25, .1))]); lib.set_lods(m, q)
+        if not solid: pass                                                   # the solid part carries the collision
+        elif r['collision'] == 'box': lib.add_simple_collisions(m, unreal.ScriptingCollisionShapeType.BOX)
         elif r['collision'] == 'complex': m.get_editor_property('body_setup').set_editor_property('collision_trace_flag', unreal.CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE)      # exact walls, stairs and roofs
         EAL.save_loaded_asset(m)
 
@@ -133,7 +143,7 @@ def size_check():
     for r in J('manifest.json'):
         m = unreal.load_asset(r['unreal_path'])
         if not m: bad.append((r['asset'], 'missing')); continue
-        b = m.get_bounding_box(); s = [b.max.x - b.min.x, b.max.y - b.min.y, b.max.z - b.min.z]; w = [(q - p) * 100 for p, q in zip(r['bounds_min_m'], r['bounds_max_m'])]
+        b = m.get_bounding_box(); s = [b.max.x - b.min.x, b.max.y - b.min.y, b.max.z - b.min.z]; w = [(q - p) * 100 for p, q in zip(r['solid_min_m'], r['solid_max_m'])]
         if max(abs(p - q) for p, q in zip(s, w)) > 1.5: bad.append((r['asset'], s, w))
     unreal.log(f'District 5 size check: {len(bad)} problems'); [unreal.log_error(str(b)) for b in bad[:20]]; return bad
 
@@ -152,7 +162,11 @@ def level(limit=None, street_lamps=False):
             bar.enter_progress_frame(1); l, q = to_unreal(p['loc'], p['rot']); s = p.get('scale', 1); s = s if isinstance(s, list) else [s] * 3
             a = A.spawn_actor_from_object(unreal.load_asset(M[p['model']]['unreal_path']), unreal.Vector(*l), unreal.Quat(*q).rotator()); a.set_actor_scale3d(unreal.Vector(*s)); a.set_actor_label(p['id']); a.set_folder_path('District5/' + p['col'])
             c = a.get_editor_property('static_mesh_component'); moving = M[p['model']]['moving_part']; c.set_mobility(unreal.ComponentMobility.MOVABLE if moving else unreal.ComponentMobility.STATIC); tags = [p['col']] + [f'{k}:{p[k]}' for k in ('story', 'hide', 'use') if p.get(k)]; a.set_editor_property('tags', tags)
-            if p['col'] in ('STATE_Clinic_Devastated', 'STATE_Bunkers_Finished'): a.set_actor_hidden_in_game(True); a.set_is_temporarily_hidden_in_editor(True); a.set_actor_enable_collision(False)      # second world states start hidden
+            both = [a]
+            if M[p['model']].get('fbx_clear'):                               # glass and stains sit on the same spot and follow the solid part
+                e = A.spawn_actor_from_object(unreal.load_asset(M[p['model']]['unreal_path'] + '_Clear'), unreal.Vector(*l), unreal.Quat(*q).rotator()); e.set_actor_scale3d(unreal.Vector(*s)); e.set_actor_label(p['id'] + '_Clear'); e.set_folder_path('District5/' + p['col']); e.set_actor_enable_collision(False); g = e.get_editor_property('static_mesh_component'); g.set_mobility(c.get_editor_property('mobility')); g.set_editor_property('cast_shadow', False); W = unreal.AttachmentRule.KEEP_WORLD; e.attach_to_actor(a, '', W, W, W, False); both.append(e)
+            if p['col'] == 'VOL_CanalSwim': a.set_actor_hidden_in_game(True); c.set_collision_profile_name('Trigger'); a.set_editor_property('tags', ['SwimVolume'])      # shape of the canal water: use it as an overlap trigger, or size a water physics volume from it
+            if p['col'] in ('STATE_Clinic_Devastated', 'STATE_Bunkers_Finished'): [(x.set_actor_hidden_in_game(True), x.set_is_temporarily_hidden_in_editor(True), x.set_actor_enable_collision(False)) for x in both]      # second world states start hidden
     for a_ in D['anchors']:
         l, q = to_unreal(a_['loc'], [0, 0, a_['yaw']]); a = A.spawn_actor_from_class(unreal.TargetPoint, unreal.Vector(*l), unreal.Quat(*q).rotator()); a.set_actor_label(a_['uid']); a.set_folder_path('District5/StoryAnchors'); a.set_editor_property('tags', [a_['uid'], a_['id']])
     lamps = [p for p in D['placements'] if p['model'] == 'SM_CeilingLamp'] + ([p for p in D['placements'] if p['model'] in LAMP_TOP] if street_lamps else [])

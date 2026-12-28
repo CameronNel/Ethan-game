@@ -1,1 +1,1 @@
-{"name": "SM_Outhouse", "cat": "Props/Street", "bounds": [[-1.141, -0.857, -0.029], [0.725, 0.857, 2.524]], "tris": 1628, "materials": ["WoodPlank", "WoodDark", "Iron", "Leaf_Green"], "sockets": {}}
+{"name": "SM_Outhouse", "cat": "Props/Street", "bounds": [[-1.148, -0.857, -0.167], [0.725, 0.857, 2.599]], "tris": 2928, "materials": ["WoodPlank", "WoodDark", "Iron", "LeafBeech"], "sockets": {}}

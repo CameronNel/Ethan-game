@@ -1,1 +1,1 @@
-{"name": "SM_Sign_Cooper", "cat": "Props/Signs", "bounds": [[-1.64, -0.015, -0.22], [1.64, 0.015, 0.22]], "tris": 748, "materials": ["SignGold"], "sockets": {}, "sign": "COOPER"}
+{"name": "SM_Sign_Cooper", "cat": "Props/Signs", "bounds": [[-1.64, -0.015, -0.22], [1.64, 0.015, 0.22]], "tris": 756, "materials": ["SignGold"], "sockets": {}, "sign": "COOPER"}

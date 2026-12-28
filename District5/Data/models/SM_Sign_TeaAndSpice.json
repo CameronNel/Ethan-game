@@ -1,1 +1,1 @@
-{"name": "SM_Sign_TeaAndSpice", "cat": "Props/Signs", "bounds": [[-2.59, -0.015, -0.22], [2.59, 0.015, 0.22]], "tris": 1164, "materials": ["SignGold"], "sockets": {}, "sign": "TEA & SPICE"}
+{"name": "SM_Sign_TeaAndSpice", "cat": "Props/Signs", "bounds": [[-2.59, -0.015, -0.22], [2.59, 0.015, 0.22]], "tris": 1172, "materials": ["SignGold"], "sockets": {}, "sign": "TEA & SPICE"}

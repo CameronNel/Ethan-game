@@ -1,1 +1,1 @@
-{"name": "SM_Window_Lattice", "cat": "Architecture/Kit", "bounds": [[-0.75, -0.14, -0.11], [0.75, 0.213, 2.0]], "tris": 224, "materials": ["Glass_Lit", "WoodDark", "Trim"], "sockets": {}}
+{"name": "SM_Window_Lattice", "cat": "Architecture/Kit", "bounds": [[-0.9, -0.124, -1.184], [0.9, 1.39, 2.12]], "tris": 1090, "materials": ["Glass_Window", "Room", "WoodDark", "Paper", "Brass", "Curtain", "Terracotta", "Trim", "Stain_Dark", "Stain_Drip"], "sockets": {}}

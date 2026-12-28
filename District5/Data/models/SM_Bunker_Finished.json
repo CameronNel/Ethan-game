@@ -1,1 +1,1 @@
-{"name": "SM_Bunker_Finished", "cat": "Props/Roof", "bounds": [[-2.033, -2.033, 0.0], [2.033, 2.033, 5.3]], "tris": 648, "materials": ["AshlarDark", "TrimDark", "IronPlate", "WoodDark", "Iron", "Fabric_Red"], "sockets": {}}
+{"name": "SM_Bunker_Finished", "cat": "Props/Roof", "bounds": [[-2.033, -2.033, 0.0], [2.033, 2.033, 5.3]], "tris": 2648, "materials": ["StoneBlockDark", "TrimDark", "IronPlate", "WoodDark", "Iron", "Fabric_Red"], "sockets": {}}

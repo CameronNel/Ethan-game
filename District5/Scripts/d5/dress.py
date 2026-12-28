@@ -101,7 +101,11 @@ for n, b in enumerate(ALL):
         if q < 4: [b.add(c[0], x + c[1], y - c[2], c[4] if len(c) > 4 else 0, 180 + c[3], hide=hidet.get(w) or 'Narrow passages') for w in [pick(['barrels', 'crates', 'stack', 'wheel', 'bricks'])] for c in CL[w]]
         elif q == 4: b.add(pick(['Machine_Pump', 'Machine_ValveStation']), x, y, 0, 180, 'Machinery')
         elif q == 5: b.add('RubblePile', x, y + .3, 0, U(0, 90), s=.7)
-    if b.row > 0 and b.row % 2 == 0 and n % 3 != 1:                          # exposed pipe run along the back wall
+    if b.row >= 0 and b.row % 2 == 1 or b.row < 0 and not ware and not quay:   # the other side of the alley: overhead run without a riser, so the way through stays open
+        z = U(3.0, 3.5); xs = -b.W / 2 + .6; L = int((b.W - 1.4) // 2); y = b.D / 2 + .3
+        for j in range(L): b.add(['Pipe_Straight', 'Pipe_Straight', 'Pipe_Repair', 'Pipe_Straight', 'Pipe_Straight', 'Pipe_Cracked', 'Pipe_Straight'][(n + j) % 7], xs + 2 * j, y, z, 0, 'Pipes'); b.add('Pipe_Support', xs + 2 * j + 1, y, z, 180, 'Pipes')
+        b.add('Pipe_Elbow', xs + 2 * L, y, z, 0, 'Pipes'); b.add('Pipe_EndCap', xs, y, z, 180, 'Pipes')
+    if b.row >= 0 and b.row % 2 == 0:                                        # exposed pipe run along the back wall
         z = U(2.7, 3.4); xs = -b.W / 2 + .6; L = int((b.W - 1.2) // 2)
         for j in range(L): b.add(['Pipe_Straight', 'Pipe_Repair', 'Pipe_Straight', 'Pipe_Cracked', 'Pipe_Straight'][(n + j) % 5], xs + 2 * j, b.D / 2 + .3, z, 0, 'Pipes'); b.add('Pipe_Support', xs + 2 * j + 1, b.D / 2 + .3, z, 180, 'Pipes')
         b.add(['Pipe_Valve', 'Pipe_Regulator', 'Pipe_Tee', 'Pipe_Cross'][n % 4], xs + 2 * L + .45, b.D / 2 + .3, z, 180 if n % 4 < 2 else 0, 'Pipes'); b.add('Pipe_Riser', xs - .1, b.D / 2 + .3, z - 2.95, 0, 'Pipes'); b.add('Pipe_Outlet', xs + 2 * L + .45, b.D / 2 + .32, 1.0, 180, 'Pipes')

@@ -5,9 +5,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bpy, numpy as np
 from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); OUT = f'{ROOT}/Textures/Baked'; os.makedirs(OUT, exist_ok=True); TMP = os.environ.get('D5_TMP', '/tmp'); bpy.ops.wm.read_factory_settings(use_empty=True)
-JOBS = [('Glass_Lit', 'Emission', 1, 1), ('Glass_Dark', 'Base', 1, 1), ('BackdropHaze', 'Base', 21.6, 32.8)] + [(n, 'Base', 1, 1) for n in ('Decal_Damp', 'Decal_Rust', 'Decal_Soot', 'Decal_Moss', 'Decal_Mud', 'Decal_Residue', 'Decal_Ink', 'Puddle')]
+JOBS = [('Glass_Lit', 'Emission', 1, 1), ('Glass_Dark', 'Base', 1, 1), ('Ember', 'Emission', 1, 1), ('PaintFaded', 'Base', 1, 1), ('BackdropHaze', 'Base', 21.6, 32.8)] + [(n, 'Base', 1, 1) for n in ('Decal_Damp', 'Decal_Rust', 'Decal_Soot', 'Decal_Moss', 'Decal_Mud', 'Decal_Residue', 'Decal_Ink', 'Puddle')]
 with bpy.data.libraries.load(f'{ROOT}/Blender/D5_Materials.blend') as (s, t): t.materials = [j[0] for j in JOBS]
-sc = bpy.context.scene; sc.render.engine = 'CYCLES'; c = sc.cycles; c.samples = 16; c.use_denoising = False; sc.render.resolution_x = sc.render.resolution_y = 512; sc.render.threads_mode = 'FIXED'; sc.render.threads = 1; f = sc.render.image_settings; f.file_format = 'PNG'; f.color_mode = 'RGB'; f.color_depth = '8'
+sc = bpy.context.scene; sc['d5_lamps'] = sc['d5_windows'] = 1.0; sc['d5_wet'] = sc['d5_wind'] = sc['d5_time'] = 0.0      # evening: lamps and windows on
+sc.render.engine = 'CYCLES'; c = sc.cycles; c.samples = 16; c.use_denoising = False; sc.render.resolution_x = sc.render.resolution_y = 512; sc.render.threads_mode = 'FIXED'; sc.render.threads = 1; f = sc.render.image_settings; f.file_format = 'PNG'; f.color_mode = 'RGB'; f.color_depth = '8'
 cam = bpy.data.objects.new('c', bpy.data.cameras.new('c')); sc.collection.objects.link(cam); sc.camera = cam; cam.data.type = 'ORTHO'; cam.data.ortho_scale = 1.6; cam.rotation_euler = (np.pi / 2, 0, 0); cam.location = (0, -5, 0)
 
 

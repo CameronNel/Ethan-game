@@ -1,1 +1,1 @@
-{"name": "SM_Stall_Herbs", "cat": "Props/Street", "bounds": [[-1.5, -1.2, 0.0], [1.5, 0.9, 2.74]], "tris": 2898, "materials": ["WoodDark", "Fabric_Green", "Fabric", "WoodPlank", "Leaf_Rust", "Leaf_Green", "Leaf_Plum"], "sockets": {}}
+{"name": "SM_Stall_Herbs", "cat": "Props/Street", "bounds": [[-1.5, -1.2, 0.0], [1.5, 0.9, 2.74]], "tris": 13378, "materials": ["WoodDark", "Fabric_Green", "Fabric", "WoodPlank", "LeafAutumn", "LeafBeech"], "sockets": {}}

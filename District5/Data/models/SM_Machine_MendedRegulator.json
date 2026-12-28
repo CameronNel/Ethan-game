@@ -1,0 +1,1 @@
+{"name": "SM_Machine_MendedRegulator", "cat": "Infrastructure/Machinery", "bounds": [[-0.475, -0.48, -0.045], [0.475, -0.01, 1.375]], "tris": 2890, "materials": ["IronPlate", "Iron", "Brass", "Crystal", "Copper", "IronRusty", "Rope"], "sockets": {}}

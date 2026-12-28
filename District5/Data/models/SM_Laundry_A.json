@@ -1,1 +1,1 @@
-{"name": "SM_Laundry_A", "cat": "Props/Roof", "bounds": [[-2.045, -0.4, -0.017], [2.045, 0.427, 2.1]], "tris": 1416, "materials": ["WoodDark", "Rope", "Fabric_Red", "Fabric_Ochre", "Fabric_Blue", "Fabric", "Fabric_Green", "Linen"], "sockets": {}}
+{"name": "SM_Laundry_A", "cat": "Props/Roof", "bounds": [[-2.045, -0.4, -0.014], [2.045, 0.4, 2.1]], "tris": 5128, "materials": ["WoodDark", "Rope", "Fabric_Blue", "WoodPale", "Fabric_Red", "Fabric_Green", "Fabric_Ochre", "Linen", "Fabric"], "sockets": {}}

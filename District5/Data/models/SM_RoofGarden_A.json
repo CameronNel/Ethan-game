@@ -1,1 +1,1 @@
-{"name": "SM_RoofGarden_A", "cat": "Props/Roof", "bounds": [[-1.4, -1.2, 0.0], [1.424, 1.2, 1.5]], "tris": 1952, "materials": ["WoodPlank", "Soil", "Leaf_Green", "Leaf_Rust", "Fruit_Red", "WoodDark"], "sockets": {}}
+{"name": "SM_RoofGarden_A", "cat": "Props/Roof", "bounds": [[-1.423, -1.2, 0.0], [1.437, 1.2, 1.566]], "tris": 8312, "materials": ["WoodPlank", "Soil", "LeafBeech", "LeafAutumn", "Fruit_Red", "WoodDark"], "sockets": {}}

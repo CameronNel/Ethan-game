@@ -1,1 +1,1 @@
-{"name": "SM_Awning_Green", "cat": "Architecture/Kit", "bounds": [[-1.5, -1.252, -0.882], [1.5, -0.018, 0.0]], "tris": 170, "materials": ["Fabric_Green", "Fabric", "Iron"], "sockets": {}}
+{"name": "SM_Awning_Green", "cat": "Architecture/Kit", "bounds": [[-1.5, -1.263, -0.882], [1.5, -0.018, 0.0]], "tris": 484, "materials": ["Fabric_Green", "Fabric", "Iron", "Brass"], "sockets": {}}

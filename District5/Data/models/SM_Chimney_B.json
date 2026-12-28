@@ -1,1 +1,1 @@
-{"name": "SM_Chimney_B", "cat": "Props/Roof", "bounds": [[-0.52, -0.52, -0.6], [0.52, 0.52, 2.42]], "tris": 416, "materials": ["Rubble", "Trim", "Terracotta", "Soot"], "sockets": {}}
+{"name": "SM_Chimney_B", "cat": "Props/Roof", "bounds": [[-0.524, -0.52, -0.595], [0.522, 0.523, 2.464]], "tris": 2896, "materials": ["TrimDark", "StoneBlockDark", "Trim", "Steel", "Terracotta", "Soot"], "sockets": {}}

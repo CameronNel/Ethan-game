@@ -1,1 +1,1 @@
-{"name": "SM_Tree_Green", "cat": "Props/Street", "bounds": [[-0.601, -3.646, -0.114], [3.76, 2.679, 6.648]], "tris": 4682, "materials": ["Bark", "Leaf_Green", "Trim", "Soil"], "sockets": {}}
+{"name": "SM_Tree_Green", "cat": "Props/Street", "bounds": [[-1.923, -3.938, -0.122], [3.801, 1.553, 7.26]], "tris": 38682, "materials": ["Bark", "LeafBeech", "Trim", "Soil"], "sockets": {}}

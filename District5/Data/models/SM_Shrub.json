@@ -1,1 +1,1 @@
-{"name": "SM_Shrub", "cat": "Props/Street", "bounds": [[-0.845, -0.784, -0.108], [0.833, 0.846, 1.094]], "tris": 840, "materials": ["Leaf_Green"], "sockets": {}}
+{"name": "SM_Shrub", "cat": "Props/Street", "bounds": [[-0.861, -0.788, -0.076], [0.805, 0.777, 1.111]], "tris": 10982, "materials": ["Bark", "LeafBeech"], "sockets": {}}

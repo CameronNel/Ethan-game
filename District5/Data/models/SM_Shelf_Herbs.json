@@ -1,1 +1,1 @@
-{"name": "SM_Shelf_Herbs", "cat": "Interiors/Furniture", "bounds": [[-0.95, -0.2, 0.0], [0.95, 0.2, 2.26]], "tris": 5874, "materials": ["WoodDark", "WoodPlank", "Ceramic", "Leaf_Green", "Bottle_Amber", "Bottle_Blue", "Bottle_Green", "Leaf_Rust"], "sockets": {}}
+{"name": "SM_Shelf_Herbs", "cat": "Interiors/Furniture", "bounds": [[-0.95, -0.2, 0.0], [0.95, 0.2, 2.26]], "tris": 8038, "materials": ["WoodDark", "WoodPlank", "Ceramic", "LeafBeech", "Bottle_Amber", "Bottle_Green", "LeafAutumn", "Bottle_Blue"], "sockets": {}}
