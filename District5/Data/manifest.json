@@ -6945,6 +6945,102 @@
   "known_issues": ""
  },
  {
+  "asset": "SM_ClockHand_Hour",
+  "unreal_path": "/Game/Elementborn/District5/Architecture/Hero/Clock/SM_ClockHand_Hour",
+  "fbx": "Export/FBX/Hero/Clock/SM_ClockHand_Hour.fbx",
+  "fbx_clear": "",
+  "source_blend": "Blender/Assets/Hero/Clock/SM_ClockHand_Hour.blend",
+  "category": "Hero/Clock",
+  "licence": "Model: original work made for this project. Surfaces: CC0 scans, see Textures/SOURCES.csv",
+  "size_m": "0.15 x 0.06 x 0.68",
+  "bounds_min_m": [
+   -0.075,
+   -0.075,
+   -0.16
+  ],
+  "bounds_max_m": [
+   0.075,
+   -0.015,
+   0.52
+  ],
+  "solid_min_m": [
+   -0.075,
+   -0.075,
+   -0.16
+  ],
+  "solid_max_m": [
+   0.075,
+   -0.015,
+   0.52
+  ],
+  "triangles": 64,
+  "triangles_clear": 0,
+  "collision": "none",
+  "nanite": true,
+  "materials": [
+   "Black",
+   "Brass"
+  ],
+  "sockets": {},
+  "placed": 6,
+  "hiding_type": [],
+  "story_ids": [],
+  "breakable": false,
+  "moving_part": true,
+  "element": "",
+  "fbx_read_back": "ok",
+  "status": "DONE in Blender; not tested in Unreal",
+  "known_issues": ""
+ },
+ {
+  "asset": "SM_ClockHand_Minute",
+  "unreal_path": "/Game/Elementborn/District5/Architecture/Hero/Clock/SM_ClockHand_Minute",
+  "fbx": "Export/FBX/Hero/Clock/SM_ClockHand_Minute.fbx",
+  "fbx_clear": "",
+  "source_blend": "Blender/Assets/Hero/Clock/SM_ClockHand_Minute.blend",
+  "category": "Hero/Clock",
+  "licence": "Model: original work made for this project. Surfaces: CC0 scans, see Textures/SOURCES.csv",
+  "size_m": "0.15 x 0.04 x 0.96",
+  "bounds_min_m": [
+   -0.075,
+   -0.083,
+   -0.16
+  ],
+  "bounds_max_m": [
+   0.075,
+   -0.041,
+   0.8
+  ],
+  "solid_min_m": [
+   -0.075,
+   -0.083,
+   -0.16
+  ],
+  "solid_max_m": [
+   0.075,
+   -0.041,
+   0.8
+  ],
+  "triangles": 64,
+  "triangles_clear": 0,
+  "collision": "none",
+  "nanite": true,
+  "materials": [
+   "Black",
+   "Brass"
+  ],
+  "sockets": {},
+  "placed": 6,
+  "hiding_type": [],
+  "story_ids": [],
+  "breakable": false,
+  "moving_part": true,
+  "element": "",
+  "fbx_read_back": "ok",
+  "status": "DONE in Blender; not tested in Unreal",
+  "known_issues": ""
+ },
+ {
   "asset": "SM_ClothRack",
   "unreal_path": "/Game/Elementborn/District5/Interiors/Furniture/SM_ClothRack",
   "fbx": "Export/FBX/Interiors/Furniture/SM_ClothRack.fbx",
@@ -15135,7 +15231,7 @@
    4.9,
    34.3
   ],
-  "triangles": 15406,
+  "triangles": 15310,
   "triangles_clear": 36,
   "collision": "complex",
   "nanite": true,
@@ -19042,8 +19138,8 @@
    21.5,
    55.0615
   ],
-  "triangles": 159120,
-  "triangles_clear": 864,
+  "triangles": 159100,
+  "triangles_clear": 862,
   "collision": "complex",
   "nanite": true,
   "materials": [

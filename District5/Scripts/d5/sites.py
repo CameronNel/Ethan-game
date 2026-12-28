@@ -223,3 +223,8 @@ for e in OUT:
     if e.get('hide'): HIDE.append(dict(type=e['hide'], id=e['id'], loc=e['loc']))
 for f, b_ in (('Sloping roofs', 'gable'), ('Recessed doorways', '')):
     for b in BLD[::9]: x, y, z = b.loc(*(b.k.get('door') or [0, 0, 0])) if b_ == '' else b.loc(0, 0, b.H); HIDE.append(dict(type=f, id=b.id, loc=[round(x, 2), round(y, 2), round(z, 2)]))
+# hands of the two public clocks: separate models, so they can turn. Placed at 10:09; the 24-hour scenes in Blender drive them from the timeline
+ct = next(b for b in BLD if b.m == 'Landmark_ClockTower')
+for m, a in (('ClockHand_Hour', 304.5), ('ClockHand_Minute', 54.0)):
+    for k in range(4): c, s_ = cosd(k * 90), sind(k * 90); ct.add(m, 3.42 * s_, -3.42 * c, 22.6, k * 90, 'ClockHands', ry=a, s=1.55)
+    for x, r in ((-.75, -90), (20.75, 90)): put(m, EAST + x, 0, 29.6, r, 'ClockHands', ry=a, s=2.7)

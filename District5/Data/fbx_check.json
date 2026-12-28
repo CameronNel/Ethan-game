@@ -4687,6 +4687,58 @@
 "kb": 30
 },
 {
+"name": "SM_ClockHand_Hour",
+"model": "SM_ClockHand_Hour",
+"part": "whole",
+"ok": true,
+"size_error_m": 0.0,
+"min": [
+-0.075,
+-0.075,
+-0.16
+],
+"max": [
+0.075,
+-0.015,
+0.52
+],
+"tris": 64,
+"tris_back": 64,
+"materials": [
+"Black",
+"Brass"
+],
+"uv": 1,
+"colour": 1,
+"kb": 21
+},
+{
+"name": "SM_ClockHand_Minute",
+"model": "SM_ClockHand_Minute",
+"part": "whole",
+"ok": true,
+"size_error_m": 0.0,
+"min": [
+-0.075,
+-0.083,
+-0.16
+],
+"max": [
+0.075,
+-0.041,
+0.8
+],
+"tris": 64,
+"tris_back": 64,
+"materials": [
+"Black",
+"Brass"
+],
+"uv": 1,
+"colour": 1,
+"kb": 21
+},
+{
 "name": "SM_ClothRack",
 "model": "SM_ClothRack",
 "part": "whole",
@@ -9588,8 +9640,8 @@
 4.9,
 34.3
 ],
-"tris": 15370,
-"tris_back": 15370,
+"tris": 15274,
+"tris_back": 15274,
 "materials": [
 "Rubble",
 "Trim",
@@ -9607,7 +9659,7 @@
 ],
 "uv": 1,
 "colour": 1,
-"kb": 493
+"kb": 490
 },
 {
 "name": "SM_Landmark_ClockTower_Clear",
@@ -9618,7 +9670,7 @@
 "min": [
 -4.2104,
 -2.723,
-4.3574
+4.2221
 ],
 "max": [
 4.2104,
@@ -12206,8 +12258,8 @@
 21.5,
 55.0615
 ],
-"tris": 158256,
-"tris_back": 158256,
+"tris": 158238,
+"tris_back": 158238,
 "materials": [
 "StoneBlockDark",
 "TrimDark",
@@ -12235,7 +12287,7 @@
 ],
 "uv": 1,
 "colour": 1,
-"kb": 5826
+"kb": 5827
 },
 {
 "name": "SM_ScannerTower_Clear",
@@ -12244,17 +12296,17 @@
 "ok": true,
 "size_error_m": 0.0,
 "min": [
--14.4096,
+-14.4286,
 -0.026,
 14.1563
 ],
 "max": [
-14.4529,
+14.3857,
 20.026,
 36.5
 ],
-"tris": 864,
-"tris_back": 864,
+"tris": 862,
+"tris_back": 862,
 "materials": [
 "Glass_Window",
 "Stain_Drip",

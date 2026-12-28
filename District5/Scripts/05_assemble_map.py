@@ -133,6 +133,8 @@ def build_map():
             if e.get(k): o['d5_' + k] = e[k]
     ac = bpy.data.collections.new('StoryAnchors'); root.children.link(ac)
     for i, a in enumerate(P['anchors']): o = bpy.data.objects.new(f"ANC_{a['id']}_{i:03d}", None); o.empty_display_type = 'ARROWS'; o.empty_display_size = .6; o.location = a['loc']; o.rotation_euler[2] = math.radians(a['yaw']); o['d5_story'] = a['id']; o['d5_name'] = a['name']; o['d5_note'] = a['note']; ac.objects.link(o)
+    for o in cols['ClockHands'].objects:                                     # one frame is one minute of the day
+        d = o.driver_add('rotation_euler', 1).driver; d.type = 'SCRIPTED'; d.expression = 'frame * 0.0087266463' if 'Hour' in o.name else 'frame * 0.1047197551'
     for c in ('STATE_Clinic_Devastated', 'STATE_Bunkers_Finished', 'VOL_CanalSwim'): cols[c].hide_render = True; cols[c].hide_viewport = True
     setups(sc, root); bpy.ops.wm.save_as_mainfile(filepath=f'{BLEND}/D5_Map.blend', compress=True); bpy.ops.file.make_paths_relative(); bpy.ops.wm.save_mainfile(compress=True)
     print('map objects', len(items), 'models', len(mesh), 'size %.1f MB' % (os.path.getsize(f'{BLEND}/D5_Map.blend') / 1e6))

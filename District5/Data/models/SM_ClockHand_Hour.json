@@ -1,0 +1,1 @@
+{"name": "SM_ClockHand_Hour", "cat": "Hero/Clock", "bounds": [[-0.075, -0.075, -0.16], [0.075, -0.015, 0.52]], "tris": 64, "materials": ["Black", "Brass"], "sockets": {}, "grime": 0}

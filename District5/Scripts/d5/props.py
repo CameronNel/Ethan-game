@@ -379,8 +379,16 @@ def clockface(b, r, hands=(2.3, 11)):
     with b.at(R(90, 'X')): b.lathe([(0, .02), (r, .02)], 32, 'Paper', smooth=False); b.ringplate(circle(r * 1.12, 32), circle(r * .96, 32), 0, .05 + r * .05, BR)
     for k in range(12):
         a = k * PI / 6; b.bar((r * .72 * math.sin(a), -.028, r * .72 * math.cos(a)), (r * .9 * math.sin(a), -.028, r * .9 * math.cos(a)), .008, r * (.07 if k % 3 == 0 else .035), 'Black', up=(0, 1, 0))
-    for h, L, w in ((hands[0] / 12, .5, .06), (hands[1] / 12, .8, .04)): a = h * 2 * PI; b.bar((-r * .12 * math.sin(a), -.045, -r * .12 * math.cos(a)), (r * L * math.sin(a), -.045, r * L * math.cos(a)), .012, r * w, 'Black', up=(0, 1, 0))
+    for h, L, w in ((hands[0] / 12, .5, .06), (hands[1] / 12, .8, .04)) if hands else (): a = h * 2 * PI; b.bar((-r * .12 * math.sin(a), -.045, -r * .12 * math.cos(a)), (r * L * math.sin(a), -.045, r * L * math.cos(a)), .012, r * w, 'Black', up=(0, 1, 0))
     with b.at(R(90, 'X')): b.cyl((0, 0, .02), (0, 0, .07), r * .06, BR, 10)
+
+
+@variants('Hero/Clock', ['SM_ClockHand_Hour', 'SM_ClockHand_Minute'], grime=0)
+def clockhand(b, i):
+    """Separate hand for a dial of radius 1 m that faces -y; turn it about its own Y axis, 0 = twelve o'clock."""
+    L, w, y = ((.52, .06, -.045), (.8, .042, -.062))[i]; b.bar((0, y, -.16), (0, y, L * .78), .012, w, 'Black', up=(0, 1, 0)); b.poly([(-w * 1.15, y - .006, L * .74), (w * 1.15, y - .006, L * .74), (0, y - .006, L)], 'Black'); b.poly([(-w * 1.15, y + .006, L * .74), (0, y + .006, L), (w * 1.15, y + .006, L * .74)], 'Black')
+    for p, q in (((-w * 1.15, L * .74), (w * 1.15, L * .74)), ((w * 1.15, L * .74), (0, L)), ((0, L), (-w * 1.15, L * .74))): b.poly([(p[0], y + .006, p[1]), (q[0], y + .006, q[1]), (q[0], y - .006, q[1]), (p[0], y - .006, p[1])], 'Black')
+    with b.at(R(90, 'X')): b.cyl((0, 0, -y - .01), (0, 0, -y + .012), .075, BR, 12)
 
 
 # ---------------------------------------------------------------- vehicles

@@ -386197,6 +386197,198 @@
 ],
 "scale": 1.6,
 "col": "Backdrop"
+},
+{
+"id": "ClockHand_Hour_001",
+"model": "SM_ClockHand_Hour",
+"loc": [
+3.416,
+49.13,
+22.9
+],
+"rot": [
+0.0,
+304.5,
+7.53
+],
+"scale": 1.55,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Hour_002",
+"model": "SM_ClockHand_Hour",
+"loc": [
+6.358,
+52.969,
+22.9
+],
+"rot": [
+0.0,
+304.5,
+97.53
+],
+"scale": 1.55,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Hour_003",
+"model": "SM_ClockHand_Hour",
+"loc": [
+2.519,
+55.911,
+22.9
+],
+"rot": [
+0.0,
+304.5,
+187.53
+],
+"scale": 1.55,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Hour_004",
+"model": "SM_ClockHand_Hour",
+"loc": [
+-0.423,
+52.072,
+22.9
+],
+"rot": [
+0.0,
+304.5,
+277.53
+],
+"scale": 1.55,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Hour_005",
+"model": "SM_ClockHand_Hour",
+"loc": [
+249.25,
+0,
+29.6
+],
+"rot": [
+0.0,
+304.5,
+270
+],
+"scale": 2.7,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Hour_006",
+"model": "SM_ClockHand_Hour",
+"loc": [
+270.75,
+0,
+29.6
+],
+"rot": [
+0.0,
+304.5,
+90
+],
+"scale": 2.7,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Minute_001",
+"model": "SM_ClockHand_Minute",
+"loc": [
+3.416,
+49.13,
+22.9
+],
+"rot": [
+0.0,
+54.0,
+7.53
+],
+"scale": 1.55,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Minute_002",
+"model": "SM_ClockHand_Minute",
+"loc": [
+6.358,
+52.969,
+22.9
+],
+"rot": [
+0.0,
+54.0,
+97.53
+],
+"scale": 1.55,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Minute_003",
+"model": "SM_ClockHand_Minute",
+"loc": [
+2.519,
+55.911,
+22.9
+],
+"rot": [
+0.0,
+54.0,
+187.53
+],
+"scale": 1.55,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Minute_004",
+"model": "SM_ClockHand_Minute",
+"loc": [
+-0.423,
+52.072,
+22.9
+],
+"rot": [
+0.0,
+54.0,
+277.53
+],
+"scale": 1.55,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Minute_005",
+"model": "SM_ClockHand_Minute",
+"loc": [
+249.25,
+0,
+29.6
+],
+"rot": [
+0.0,
+54.0,
+270
+],
+"scale": 2.7,
+"col": "ClockHands"
+},
+{
+"id": "ClockHand_Minute_006",
+"model": "SM_ClockHand_Minute",
+"loc": [
+270.75,
+0,
+29.6
+],
+"rot": [
+0.0,
+54.0,
+90
+],
+"scale": 2.7,
+"col": "ClockHands"
 }
 ],
 "buildings": [

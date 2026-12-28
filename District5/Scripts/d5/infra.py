@@ -210,7 +210,7 @@ def tower(b):
         with b.at(T(*t), R(a)):
             wo = [Op(x, 27, 2.4, 5, 'round') for x in (4.5, 9.7, 25.3, 30.5)]; wall(b, W, 25, 34, wo, 'AshlarDark', .4); [window(b, o, 'Industrial', True, th=.4, clear=True) for o in wo]; b.box((W / 2, -.3, 25), (W + .8, .9, .6), 'Trim', .08); b.box((W / 2, -.3, 34), (W + .8, .9, .7), 'Trim', .08)
             for k in range(24): bracket(b, .9 + k * 1.44, 33.7, .8, 1.1, 'Trim', .35)
-            with b.at(T(W / 2, -.75, 29.6)): clockface(b, 2.7, (10.1, 2)); b.box((0, .5, 0), (6.6, .8, 7.0), 'Ashlar', .1)
+            with b.at(T(W / 2, -.75, 29.6)): clockface(b, 2.7, None); b.box((0, .5, 0), (6.6, .8, 7.0), 'Ashlar', .1)
     b.quad((-W / 2 + .4, .4, 25.02), (W / 2 - .4, .4, 25.02), (W / 2 - .4, D - .4, 25.02), (-W / 2 + .4, D - .4, 25.02), 'Flagstone'); b.quad((-W / 2 + .4, D - .4, 33.5), (W / 2 - .4, D - .4, 33.5), (W / 2 - .4, .4, 33.5), (-W / 2 + .4, .4, 33.5), WP)
     for t, a, L, oo in (((-W / 2, 0), 0, W, [Op(x, 27, 2.4, 5) for x in (4.5, 9.7, 25.3, 30.5)]), ((W / 2, D), 180, W, [Op(x, 27, 2.4, 5) for x in (4.5, 9.7, 25.3, 30.5)]), ((W / 2, 0), 90, D, [Op(7.5, 25, 1.6, 2.9)]), ((-W / 2, D), 270, D, [Op(12.5, 25, 1.6, 2.9)])):
         with b.at(T(*t), R(a)): wall_in(b, L, 25.02, 33.5, oo, 'Ashlar', .42)
