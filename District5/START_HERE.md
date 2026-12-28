@@ -17,7 +17,7 @@ District 5 is a 500 × 500 m map built entirely in Blender. It has **not been op
 | `D5_Cloudy_24h` | Overcast |
 | `D5_Rain_24h` | Rain, wet stone and puddles |
 | `D5_Windy_24h` | Washing, banners and trees moving |
-| `D5_GoldenHour` | One fixed evening, matched to your reference picture |
+| `D5_GoldenHour` | One fixed evening, in the mood of your reference picture |
 
 **The four 24h scenes are animated.** Drag the timeline: one frame is one minute of the day, so frame 0 is midnight and frame 720 is noon. Sun, moon, stars, lamps and windows all follow it. Press play and a whole day passes in 60 seconds.
 
