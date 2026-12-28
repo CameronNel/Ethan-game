@@ -22,14 +22,14 @@ def splat(z, K, R, t, W, H, out):
             d = z[y, x]; X, Y, Z = (x + .5 - cx) / f * d, -(y + .5 - cy) / f * d, -d
             a = R[0, 0] * X + R[0, 1] * Y + R[0, 2] * Z + t[0]; b = R[1, 0] * X + R[1, 1] * Y + R[1, 2] * Z + t[1]; c = -(R[2, 0] * X + R[2, 1] * Y + R[2, 2] * Z + t[2])
             if c < .05: continue
-            u, v = f * a / c + cx - .5, cy - f * b / c - .5; i0, j0 = int(math.floor(u)), int(math.floor(v))
-            for j in (j0, j0 + 1):
-                for i in (i0, i0 + 1):
+            u, v = f * a / c + cx - .5, cy - f * b / c - .5; m = min(max(d / c, 1.0), 6.0); e = (m - 1) / 2                      # a surface that comes closer covers more pixels
+            for j in range(int(math.floor(v - e)), int(math.floor(v + 1 + e)) + 1):
+                for i in range(int(math.floor(u - e)), int(math.floor(u + 1 + e)) + 1):
                     if 0 <= i < W and 0 <= j < H and c < out[j, i]: out[j, i] = c
 
 
 @njit(parallel=True, cache=True)
-def gather(zt, zs, col, ed, K, R, t, W, H, acc, wsum, wk):
+def gather(zt, zs, col, ed, K, R, t, W, H, acc, wsum, raw, wk):
     """colour of every new pixel from one key picture, where that picture really saw the same point"""
     f, cx, cy = K
     for y in prange(H):
@@ -45,7 +45,7 @@ def gather(zt, zs, col, ed, K, R, t, W, H, acc, wsum, wk):
                 for ii in (0, 1):
                     q = (fu if ii else 1 - fu) * (fv if jj else 1 - fv); e = abs(zs[j + jj, i + ii] - c)
                     if e < tol * 2.5: q *= 1.0 if e < tol else (2.5 - e / tol) / 1.5; ws += q; r0 += q * col[j + jj, i + ii, 0]; r1 += q * col[j + jj, i + ii, 1]; r2 += q * col[j + jj, i + ii, 2]
-            if ws > .02: m = min(1.0, ws * 1.5) * wk * rim * ed[j, i] / ws; acc[y, x, 0] += m * r0; acc[y, x, 1] += m * r1; acc[y, x, 2] += m * r2; wsum[y, x] += m * ws
+            if ws > .02: m = min(1.0, ws * 1.5) * wk * rim * ed[j, i] / ws; acc[y, x, 0] += m * r0; acc[y, x, 1] += m * r1; acc[y, x, 2] += m * r2; wsum[y, x] += m * ws; raw[y, x] += m * ws / ed[j, i]
 
 
 def border(z, n=3):
@@ -68,11 +68,16 @@ def between(keys, u, pos, rot):
         if not m.any(): break
         zt = np.where(m, cv2.dilate(zt, np.ones((3, 3), np.uint8)), zt)
     zt[zt <= 0] = FAR; med = cv2.medianBlur(zt, 5); zt = np.where(zt > med * 1.02, med, zt); med = cv2.medianBlur(zt, 3); zt = np.where(zt > med * 1.02, med, zt)                       # pinholes in near surfaces
-    acc = np.zeros((H, W, 3), np.float32); ws = np.zeros((H, W), np.float32)
-    for n, k in enumerate(near): w = max(0.0, 1 - abs(k['u'] - u) / step); w = w * w * (3 - 2 * w); gather(zt.astype(np.float32), k['z'], k['im'], k['ed'], K, k['rot'].T @ rot, k['rot'].T @ (pos - k['pos']), W, H, acc, ws, w + (.002 if n < 2 else .0005))
-    hole = ws < 1e-9; im = acc / np.maximum(ws, 1e-9)[..., None]
+    acc = np.zeros((H, W, 3), np.float32); ws = np.zeros((H, W), np.float32); raw = np.zeros((H, W), np.float32)
+    for n, k in enumerate(near): w = max(0.0, 1 - abs(k['u'] - u) / step); w = w * w * (3 - 2 * w); gather(zt.astype(np.float32), k['z'], k['im'], k['ed'], K, k['rot'].T @ rot, k['rot'].T @ (pos - k['pos']), W, H, acc, ws, raw, w + (.002 if n < 2 else .0005))
+    im = acc / np.maximum(ws, 1e-9)[..., None]; hole = ws < 1e-9
     if hole.any():
-        b = cv2.inpaint((im * 255).clip(0, 255).astype(np.uint8), hole.astype(np.uint8), 3, cv2.INPAINT_TELEA).astype(np.float32) / 255; im[hole] = b[hole]
+        z32 = zt.astype(np.float32); K5 = np.ones((5, 5), np.uint8); fill = lambda im, m: cv2.inpaint((im * 255).clip(0, 255).astype(np.uint8), m.astype(np.uint8), 3, cv2.INPAINT_TELEA).astype(np.float32) / 255
+        big = cv2.dilate(cv2.morphologyEx(hole.astype(np.uint8), cv2.MORPH_OPEN, K5), np.ones((19, 19), np.uint8)) > 0       # around large hidden patches: fill from what lies behind, never from the object in front
+        wide = big & (hole | ((ws < .15 * raw) & ~border(z32, 5))); front = big & (z32 < .85 * cv2.dilate(np.where(wide, z32, 0).astype(np.float32), np.ones((25, 25), np.uint8)))
+        if wide.any(): b = fill(im, wide | front | hole); im[wide] = b[wide]
+        rest = hole & ~wide
+        if rest.any(): b = fill(im, rest); im[rest] = b[rest]
     im = im.astype(np.float32); zt = zt.astype(np.float32); e = cv2.GaussianBlur(border(zt).astype(np.float32), (0, 0), .7)[..., None]; im = im * (1 - e) + cv2.GaussianBlur(im, (0, 0), .75) * e      # smooth the outlines again
     return im, float(hole.mean()), zt
 
@@ -159,7 +164,7 @@ def smoke(im, zt, sh, pos, rot, lens, t):
 
 
 SMOKE = dict(dawn=(.62, .60, .66), market=(.80, .78, .76), canal=(.80, .78, .75), rain=(.42, .42, .42), gate=(.62, .70, .82), run=(.52, .62, .76), dusk=(.30, .27, .27), finale=(.20, .17, .16))      # blue, green, red
-LIFT = dict(run=.86, rain=.90, dusk=.94, finale=.90)                      # brighter mid-tones where the foreground is in shade
+LIFT = dict(run=.86, canal=.90, rain=.90, dusk=.94, finale=.90)                      # brighter mid-tones where the foreground is in shade
 TITLE = title(); GLOW = cv2.GaussianBlur(TITLE, (0, 0), 14 * W / 1920); sm = lambda x: (lambda t: t * t * (3 - 2 * t))(min(1.0, max(0.0, x))); out = A[2]
 cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-'] + (['-i', arg('--audio')] if arg('--audio') else []) + ['-c:v', 'libx264', '-preset', 'slow', '-crf', arg('--crf', '19'), '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-movflags', '+faststart'] + (['-c:a', 'aac', '-b:a', '256k', '-shortest'] if arg('--audio') else []) + [out]
 pipe = subprocess.Popen(cmd, stdin=subprocess.PIPE); total = 0; worst = {}
