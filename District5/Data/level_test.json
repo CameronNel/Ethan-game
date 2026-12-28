@@ -1,0 +1,322 @@
+[
+ {
+  "route": "Clinic ground floor -> Clinic stairway",
+  "ok": true,
+  "reached_cells": 27111
+ },
+ {
+  "route": "Clinic ground floor -> Basement workshop",
+  "ok": true,
+  "reached_cells": 27111
+ },
+ {
+  "route": "Clinic ground floor -> Basement concealment",
+  "ok": true,
+  "reached_cells": 27111
+ },
+ {
+  "route": "Clinic ground floor -> boy hiding",
+  "ok": true,
+  "reached_cells": 27111
+ },
+ {
+  "route": "Old Master house -> Training basement",
+  "ok": true,
+  "reached_cells": 10777
+ },
+ {
+  "route": "Confiscated-goods warehouse -> point 1 of 4",
+  "ok": true,
+  "reached_cells": 26370
+ },
+ {
+  "route": "Confiscated-goods warehouse -> point 2 of 4",
+  "ok": true,
+  "reached_cells": 26370
+ },
+ {
+  "route": "Confiscated-goods warehouse -> point 3 of 4",
+  "ok": true,
+  "reached_cells": 26370
+ },
+ {
+  "route": "Confiscated-goods warehouse -> point 4 of 4",
+  "ok": true,
+  "reached_cells": 26370
+ },
+ {
+  "route": "Checkpoint wall north -> battlement N",
+  "ok": true,
+  "reached_cells": 54259
+ },
+ {
+  "route": "Checkpoint wall north -> Metal distraction",
+  "ok": true,
+  "reached_cells": 54259
+ },
+ {
+  "route": "Checkpoint wall north -> Research room",
+  "ok": true,
+  "reached_cells": 54259
+ },
+ {
+  "route": "Checkpoint wall north -> north stair",
+  "ok": true,
+  "reached_cells": 54259
+ },
+ {
+  "route": "Checkpoint wall south -> battlement S",
+  "ok": true,
+  "reached_cells": 62038
+ },
+ {
+  "route": "Checkpoint wall south -> Research room",
+  "ok": true,
+  "reached_cells": 62038
+ },
+ {
+  "route": "Checkpoint wall south -> south stair",
+  "ok": true,
+  "reached_cells": 62038
+ },
+ {
+  "route": "Stair_B_001 street to roof",
+  "ok": true,
+  "highest_m": 13.7,
+  "reached_cells": 9389
+ },
+ {
+  "route": "Stair_B_002 street to roof",
+  "ok": true,
+  "highest_m": 13.4,
+  "reached_cells": 6441
+ },
+ {
+  "route": "Stair_B_003 street to roof",
+  "ok": true,
+  "highest_m": 13.4,
+  "reached_cells": 7419
+ },
+ {
+  "route": "Stair_C_001 street to roof",
+  "ok": true,
+  "highest_m": 13.6,
+  "reached_cells": 5878
+ },
+ {
+  "route": "Stair_B_004 street to roof",
+  "ok": true,
+  "highest_m": 13.4,
+  "reached_cells": 6603
+ },
+ {
+  "route": "Stair_B_005 street to roof",
+  "ok": true,
+  "highest_m": 13.7,
+  "reached_cells": 6876
+ },
+ {
+  "route": "Stair_B_006 street to roof",
+  "ok": true,
+  "highest_m": 13.9,
+  "reached_cells": 7051
+ },
+ {
+  "route": "Stair_B_007 street to roof",
+  "ok": true,
+  "highest_m": 13.1,
+  "reached_cells": 3921
+ },
+ {
+  "route": "Stair_C_002 street to roof",
+  "ok": true,
+  "highest_m": 13.9,
+  "reached_cells": 5442
+ },
+ {
+  "route": "Stair_B_008 street to roof",
+  "ok": true,
+  "highest_m": 14.2,
+  "reached_cells": 8383
+ },
+ {
+  "route": "Stair_C_003 street to roof",
+  "ok": true,
+  "highest_m": 13.9,
+  "reached_cells": 3874
+ },
+ {
+  "route": "Stair_B_009 street to roof",
+  "ok": true,
+  "highest_m": 13.9,
+  "reached_cells": 7543
+ },
+ {
+  "route": "Stair_B_010 street to roof",
+  "ok": true,
+  "highest_m": 14.0,
+  "reached_cells": 7360
+ },
+ {
+  "route": "Stair_C_004 street to roof",
+  "ok": true,
+  "highest_m": 14.8,
+  "reached_cells": 6875
+ },
+ {
+  "route": "Stair_B_011 street to roof",
+  "ok": true,
+  "highest_m": 13.4,
+  "reached_cells": 5106
+ },
+ {
+  "route": "Stair_B_012 street to roof",
+  "ok": true,
+  "highest_m": 14.3,
+  "reached_cells": 6831
+ },
+ {
+  "route": "Stair_B_013 street to roof",
+  "ok": true,
+  "highest_m": 14.2,
+  "reached_cells": 7140
+ },
+ {
+  "route": "Stair_B_014 street to roof",
+  "ok": true,
+  "highest_m": 13.7,
+  "reached_cells": 3957
+ },
+ {
+  "route": "Stair_B_015 street to roof",
+  "ok": true,
+  "highest_m": 13.7,
+  "reached_cells": 3872
+ },
+ {
+  "route": "Stair_B_016 street to roof",
+  "ok": true,
+  "highest_m": 14.6,
+  "reached_cells": 7241
+ },
+ {
+  "route": "Stair_B_017 street to roof",
+  "ok": true,
+  "highest_m": 13.7,
+  "reached_cells": 4325
+ },
+ {
+  "route": "Stair_B_018 street to roof",
+  "ok": true,
+  "highest_m": 14.3,
+  "reached_cells": 5953
+ },
+ {
+  "route": "Stair_B_019 street to roof",
+  "ok": true,
+  "highest_m": 13.7,
+  "reached_cells": 3981
+ },
+ {
+  "route": "Stair_C_005 street to roof",
+  "ok": true,
+  "highest_m": 15.1,
+  "reached_cells": 8429
+ },
+ {
+  "route": "Stair_B_020 street to roof",
+  "ok": true,
+  "highest_m": 14.0,
+  "reached_cells": 6600
+ },
+ {
+  "route": "Stair_B_021 street to roof",
+  "ok": true,
+  "highest_m": 14.0,
+  "reached_cells": 5441
+ },
+ {
+  "route": "Stair_B_022 street to roof",
+  "ok": true,
+  "highest_m": 14.8,
+  "reached_cells": 7228
+ },
+ {
+  "route": "Stair_B_023 street to roof",
+  "ok": true,
+  "highest_m": 14.3,
+  "reached_cells": 3771
+ },
+ {
+  "route": "Stair_B_024 street to roof",
+  "ok": true,
+  "highest_m": 14.9,
+  "reached_cells": 7899
+ },
+ {
+  "route": "Stair_B_025 street to roof",
+  "ok": true,
+  "highest_m": 15.2,
+  "reached_cells": 6279
+ },
+ {
+  "route": "Stair_B_026 street to roof",
+  "ok": true,
+  "highest_m": 15.2,
+  "reached_cells": 6485
+ },
+ {
+  "route": "Stair_B_027 street to roof",
+  "ok": true,
+  "highest_m": 14.3,
+  "reached_cells": 3894
+ },
+ {
+  "route": "Stair_C_006 street to roof",
+  "ok": true,
+  "highest_m": 16.2,
+  "reached_cells": 6686
+ },
+ {
+  "route": "Stair_C_007 street to roof",
+  "ok": true,
+  "highest_m": 15.4,
+  "reached_cells": 5310
+ },
+ {
+  "route": "Stair_C_008 street to roof",
+  "ok": true,
+  "highest_m": 16.5,
+  "reached_cells": 8227
+ },
+ {
+  "route": "Stair_B_028 street to roof",
+  "ok": true,
+  "highest_m": 14.7,
+  "reached_cells": 3958
+ },
+ {
+  "route": "Stair_B_029 street to roof",
+  "ok": true,
+  "highest_m": 15.2,
+  "reached_cells": 7243
+ },
+ {
+  "route": "Stair_B_030 street to roof",
+  "ok": true,
+  "highest_m": 14.6,
+  "reached_cells": 4008
+ },
+ {
+  "route": "Stair_C_009 street to roof",
+  "ok": true,
+  "highest_m": 15.4,
+  "reached_cells": 5725
+ },
+ {
+  "route": "Stair_B_031 street to roof",
+  "ok": true,
+  "highest_m": 15.2,
+  "reached_cells": 8528
+ }
+]

@@ -1,0 +1,1 @@
+{"name": "SM_Pipe_EndCap", "cat": "Infrastructure/Pipes", "bounds": [[-0.026, -0.16, -0.156], [0.5, 0.16, 0.156]], "tris": 298, "materials": ["Glass_Pipe", "Brass", "PipeWater", "Iron"], "sockets": {}}

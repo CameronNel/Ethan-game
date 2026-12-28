@@ -1,0 +1,1 @@
+{"name": "SM_Pipe_Straight", "cat": "Infrastructure/Pipes", "bounds": [[-0.026, -0.158, -0.154], [2.026, 0.158, 0.154]], "tris": 192, "materials": ["Glass_Pipe", "Brass", "PipeWater"], "sockets": {}}

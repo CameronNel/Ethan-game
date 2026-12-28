@@ -1,0 +1,1 @@
+{"name": "SM_IronWall_A", "cat": "Infrastructure/Walls", "bounds": [[-4.99, -0.8, -1.185], [4.99, 10.6, 47.6]], "tris": 7368, "materials": ["IronPlate", "Iron", "Rust", "Crystal"], "sockets": {}}

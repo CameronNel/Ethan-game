@@ -1,0 +1,1 @@
+{"name": "SM_Pipe_Cross", "cat": "Infrastructure/Pipes", "bounds": [[-0.526, -0.18, -0.526], [0.526, 0.18, 0.526]], "tris": 744, "materials": ["Glass_Pipe", "Brass", "PipeWater"], "sockets": {}}

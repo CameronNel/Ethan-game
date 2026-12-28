@@ -1,0 +1,1 @@
+{"name": "SM_CanalBed_B", "cat": "Infrastructure/Canal", "bounds": [[-190.418, -12.136, -5.0], [-130.415, 5.5, 0.05]], "tris": 378, "materials": ["CanalStone", "Trim"], "sockets": {}, "kind": "ground"}

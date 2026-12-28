@@ -1,0 +1,1 @@
+{"name": "SM_CanalWater", "cat": "Infrastructure/Canal", "bounds": [[-250.418, -13.0, -1.8], [355.418, 13.0, -1.8]], "tris": 1392, "materials": ["Water"], "sockets": {}, "kind": "ground"}

@@ -1,0 +1,1 @@
+{"name": "SM_Bridge_Stone", "cat": "Infrastructure/Bridges", "bounds": [[-4.65, -8.6, -5.0], [4.65, 8.6, 4.042]], "tris": 4024, "materials": ["Cobble", "Flagstone", "Trim", "Ashlar", "Iron", "Glass_Clear", "LampGlow", "CanalStone"], "sockets": {}}

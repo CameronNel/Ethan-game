@@ -1,0 +1,82 @@
+[
+ {
+  "route": "Clinic ground floor -> Clinic stairway",
+  "ok": true,
+  "reached_cells": 26912
+ },
+ {
+  "route": "Clinic ground floor -> Basement workshop",
+  "ok": true,
+  "reached_cells": 26912
+ },
+ {
+  "route": "Clinic ground floor -> Basement concealment",
+  "ok": true,
+  "reached_cells": 26912
+ },
+ {
+  "route": "Clinic ground floor -> boy hiding",
+  "ok": true,
+  "reached_cells": 26912
+ },
+ {
+  "route": "Old Master house -> Training basement",
+  "ok": true,
+  "reached_cells": 10802
+ },
+ {
+  "route": "Confiscated-goods warehouse -> point 1 of 4",
+  "ok": true,
+  "reached_cells": 26333
+ },
+ {
+  "route": "Confiscated-goods warehouse -> point 2 of 4",
+  "ok": true,
+  "reached_cells": 26333
+ },
+ {
+  "route": "Confiscated-goods warehouse -> point 3 of 4",
+  "ok": true,
+  "reached_cells": 26333
+ },
+ {
+  "route": "Confiscated-goods warehouse -> point 4 of 4",
+  "ok": true,
+  "reached_cells": 26333
+ },
+ {
+  "route": "Checkpoint wall north -> battlement N",
+  "ok": true,
+  "reached_cells": 54243
+ },
+ {
+  "route": "Checkpoint wall north -> Metal distraction",
+  "ok": true,
+  "reached_cells": 54243
+ },
+ {
+  "route": "Checkpoint wall north -> Research room",
+  "ok": true,
+  "reached_cells": 54243
+ },
+ {
+  "route": "Checkpoint wall north -> north stair",
+  "ok": true,
+  "reached_cells": 54243
+ },
+ {
+  "route": "Checkpoint wall south -> battlement S",
+  "ok": true,
+  "reached_cells": 62038
+ },
+ {
+  "route": "Checkpoint wall south -> Research room",
+  "ok": true,
+  "reached_cells": 62038
+ },
+ {
+  "route": "Checkpoint wall south -> south stair",
+  "ok": true,
+  "reached_cells": 62038
+ }
+]

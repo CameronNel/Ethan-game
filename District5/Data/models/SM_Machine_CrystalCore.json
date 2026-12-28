@@ -1,0 +1,1 @@
+{"name": "SM_Machine_CrystalCore", "cat": "Infrastructure/Machinery", "bounds": [[-1.075, -1.075, 0.0], [1.075, 1.075, 3.1]], "tris": 1002, "materials": ["IronPlate", "Crystal", "Steel", "Brass"], "sockets": {}}

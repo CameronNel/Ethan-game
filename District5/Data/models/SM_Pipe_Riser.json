@@ -1,0 +1,1 @@
+{"name": "SM_Pipe_Riser", "cat": "Infrastructure/Pipes", "bounds": [[-0.158, -0.154, -0.026], [0.158, 0.31, 3.026]], "tris": 228, "materials": ["Glass_Pipe", "Brass", "PipeWater", "Iron"], "sockets": {}}
