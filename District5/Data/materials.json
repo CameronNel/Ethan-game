@@ -291,12 +291,12 @@
   "translucent": false
  },
  "Ember": {
-  "color": "7a2a10",
+  "color": "4a1606",
   "roughness": 0.9,
   "metallic": 0,
   "emissive": [
-   "ff4a10",
-   3
+   "ff3c02",
+   0.9
   ],
   "translucent": false
  },

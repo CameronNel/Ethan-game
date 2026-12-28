@@ -145,7 +145,7 @@ def pipewater(g, bs, out, oi, pt):
 
 plain('Water', '33524e', .06, alpha=1, build=water, ior=1.33); INFO['Water']['translucent'] = True
 plain('PipeWater', 'a3c4c6', .04, var=.1, emit=('7fb0b8', .1), alpha=1, build=pipewater)
-plain('Flame', 'ff9a3c', .5, emit=('ff8a2a', 14)); plain('LampGlow', 'ffd08a', .3, emit=('ffb050', 9)); plain('CrystalAura', '8a1a12', .4, emit=('ff1408', 1.4)); plain('Ember', '7a2a10', .9, emit=('ff4a10', 3))
+plain('Flame', 'ff9a3c', .5, emit=('ff8a2a', 14)); plain('LampGlow', 'ffd08a', .3, emit=('ffb050', 9)); plain('CrystalAura', '8a1a12', .4, emit=('ff1408', 1.4)); plain('Ember', '4a1606', .9, emit=('ff3c02', .9))
 plain('SignGold', 'd2a24c', .35, .8); plain('SignCream', 'eadfbf', .7); plain('SignRed', '8c2c20', .6); plain('Black', '1b1a19', .6); plain('Soot', '14110f', .95)
 plain('Paper', 'e2d3ac', .9); plain('Wax', 'efe0bd', .5); plain('Terracotta', 'a75f3e', .85); plain('Ceramic', 'cfc5b0', .35); plain('CeramicBlue', '54758c', .3); plain('Bread', 'b87a3c', .85)
 plain('Soil', '3d2c1d', 1); plain('Leaf_Green', '5d7238', .7, var=1.1); plain('Leaf_Rust', 'a35f2c', .7, var=1.1); plain('Leaf_Plum', '5f3a4a', .7, var=1.1); plain('Petal_Red', 'b8392b', .7); plain('Petal_Cream', 'efe0b0', .7)
