@@ -57,7 +57,19 @@ def load(p):
     q = np.load(p + '.npz'); im = cv2.imread(p + '.png', cv2.IMREAD_UNCHANGED).astype(np.float32) / 65535; z = np.minimum(q['z'], FAR).astype(np.float32); return dict(im=im, z=z, ed=np.where(border(z), .06, 1).astype(np.float32), pos=q['pos'], rot=q['rot'], lens=float(q['lens']), u=float(q['u']))
 
 
-def between(keys, u, pos, rot):
+def even(parts, sky):
+    """time passes between two key pictures: bring each to the brightness of the blend, so that places only one of them saw do not stand out"""
+    H, W = sky.shape; q = (W // 4, H // 4); lo = lambda x: cv2.GaussianBlur(cv2.resize(x.astype(np.float32), q, interpolation=cv2.INTER_AREA), (0, 0), 12); v = [p[1] > 1e-9 for p in parts]; both = v[0] & v[1]
+    B = (parts[0][0] + parts[1][0]) / np.maximum(parts[0][1] + parts[1][1], 1e-9)[..., None]
+    for (a, b, c), ok in zip(parts, v):
+        I = a / np.maximum(b, 1e-9)[..., None]; gain = np.ones((H, W, 3), np.float32)
+        for zone in (sky, ~sky):
+            m = both & ok & zone
+            if m.any(): m3 = m[..., None].astype(np.float32); n = lo(m3); g = np.where(n[..., None] > .004, (lo(B * m3) + 1e-5) / (lo(I * m3) + 1e-5), 1).astype(np.float32); gain[zone] = cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR)[zone]
+        a *= gain.clip(.25, 4)
+
+
+def between(keys, u, pos, rot, match=False):
     """one new view at share u, seen from pos/rot, out of the surrounding key pictures"""
     H, W = keys[0]['z'].shape; K = np.array((keys[0]['lens'] / 36 * W, W / 2, H / 2), np.float64); step = keys[1]['u'] - keys[0]['u']; near = sorted(keys, key=lambda k: abs(k['u'] - u))[:4]; zt = np.full((H, W), 1e9, np.float32)
     if abs(near[0]['u'] - u) < 1e-6: return near[0]['im'].copy(), 0.0, near[0]['z']
@@ -68,8 +80,12 @@ def between(keys, u, pos, rot):
         if not m.any(): break
         zt = np.where(m, cv2.dilate(zt, np.ones((3, 3), np.uint8)), zt)
     zt[zt <= 0] = FAR; med = cv2.medianBlur(zt, 5); zt = np.where(zt > med * 1.02, med, zt); med = cv2.medianBlur(zt, 3); zt = np.where(zt > med * 1.02, med, zt)                       # pinholes in near surfaces
-    acc = np.zeros((H, W, 3), np.float32); ws = np.zeros((H, W), np.float32); raw = np.zeros((H, W), np.float32)
-    for n, k in enumerate(near): w = max(0.0, 1 - abs(k['u'] - u) / step); w = w * w * (3 - 2 * w); gather(zt.astype(np.float32), k['z'], k['im'], k['ed'], K, k['rot'].T @ rot, k['rot'].T @ (pos - k['pos']), W, H, acc, ws, raw, w + (.002 if n < 2 else .0005))
+    zt = zt.astype(np.float32); parts = []
+    for n, k in enumerate(near):
+        w = max(0.0, 1 - abs(k['u'] - u) / step); w = w * w * (3 - 2 * w); a, b, c = np.zeros((H, W, 3), np.float32), np.zeros((H, W), np.float32), np.zeros((H, W), np.float32)
+        gather(zt, k['z'], k['im'], k['ed'], K, k['rot'].T @ rot, k['rot'].T @ (pos - k['pos']), W, H, a, b, c, w + (.002 if n < 2 else .0005)); parts.append((a, b, c))
+    if match: even(parts, zt > FAR * .9)
+    acc = sum(p[0] for p in parts); ws = sum(p[1] for p in parts); raw = sum(p[2] for p in parts)
     im = acc / np.maximum(ws, 1e-9)[..., None]; hole = ws < 1e-9
     if hole.any():
         z32 = zt.astype(np.float32); K5 = np.ones((5, 5), np.uint8); fill = lambda im, m: cv2.inpaint((im * 255).clip(0, 255).astype(np.uint8), m.astype(np.uint8), 3, cv2.INPAINT_TELEA).astype(np.float32) / 255
@@ -85,7 +101,40 @@ def between(keys, u, pos, rot):
 A = sys.argv; arg = lambda k, d=None: A[A.index(k) + 1] if k in A else d
 
 
-def shot_keys(d, name): return [load(p[:-4]) for p in sorted(glob.glob(f'{d}/{name}_[0-9][0-9].npz'))]
+# ------------------------------------------------------------------ clock hands: taken out of the key pictures and drawn again at the exact time of each frame
+import json
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); PLACED = json.load(open(f'{ROOT}/Data/placements.json'))['placements']; HAND = {}; CLOCKS = {}
+for n in ('Hour', 'Minute'):
+    with bpy.data.libraries.load(f'{ROOT}/Blender/Assets/Hero/Clock/SM_ClockHand_{n}.blend') as (a, b): b.meshes = a.meshes
+    me = b.meshes[0]; HAND[n] = [np.array([me.vertices[i].co for i in p.vertices]) for p in me.polygons]
+for p in PLACED:
+    if p['model'] == 'SM_ClockHand_Hour': CLOCKS[tuple(p['loc'])] = (math.radians(p['rot'][2]), p['scale'])
+hours = lambda sh, u: sh['time'][0] + (sh['time'][1] - sh['time'][0]) * u
+
+
+def hands(h, pos, rot, lens, z):
+    """for every clock in view: its corner of the picture, and how much of each pixel the two hands cover at h o'clock"""
+    H, W = z.shape; f = lens / 36 * W; pr = lambda q: (lambda c: np.stack([f * c[..., 0] / -c[..., 2] + W / 2, H / 2 - f * c[..., 1] / -c[..., 2]], -1))((q - pos) @ rot)
+    for loc, (yaw, sc) in CLOCKS.items():
+        L = np.array(loc); to = pos - L; d = float(-((L - pos) @ rot)[2]); c, s = math.cos(yaw), math.sin(yaw)
+        if d < 2 or (to[0] * s - to[1] * c) < .15 * np.linalg.norm(to): continue
+        rad = .95 * sc * f / d; x, y = pr(L)
+        if rad < 6 or not (-rad < x < W + rad and -rad < y < H + rad): continue
+        x0, x1, y0, y1 = max(0, int(x - rad)), min(W, int(x + rad) + 2), max(0, int(y - rad)), min(H, int(y + rad) + 2)
+        if x1 - x0 < 4 or y1 - y0 < 4: continue
+        M = np.zeros(((y1 - y0) * 8, (x1 - x0) * 8), np.uint8)
+        for n, a in (('Hour', h * math.pi / 6), ('Minute', h * 2 * math.pi)):
+            R = np.array(((c, -s, 0), (s, c, 0), (0, 0, 1))) @ np.array(((math.cos(a), 0, math.sin(a)), (0, 1, 0), (-math.sin(a), 0, math.cos(a))))
+            for face in HAND[n]: cv2.fillPoly(M, [((pr(face * sc @ R.T + L) - (x0, y0)) * 8).round().astype(np.int32)], 255)
+        yield (slice(y0, y1), slice(x0, x1)), cv2.resize(M, (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA).astype(np.float32) / 255 * (np.abs(z[y0:y1, x0:x1] - d) < .6 * sc)
+
+
+def shot_keys(d, name):
+    keys = [load(p[:-4]) for p in sorted(glob.glob(f'{d}/{name}_[0-9][0-9].npz'))]; sh = [s for s in SHOTS if s['name'] == name][0]
+    for k in keys:
+        for box, m in hands(hours(sh, k['u']), k['pos'], k['rot'], k['lens'], k['z']):
+            im = k['im'][box]; w = cv2.dilate((m > .02).astype(np.uint8), np.ones((3, 3), np.uint8)); b = cv2.inpaint((im * 255).clip(0, 255).astype(np.uint8), w, 3, cv2.INPAINT_TELEA).astype(np.float32) / 255; im[w > 0] = b[w > 0]
+    return keys
 
 
 if '--check' in A:                                                          # how close is a computed frame to a real one? leave one key out and rebuild it (twice the real spacing)
@@ -129,8 +178,7 @@ def title():
     return out
 
 
-import json
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); PL = [(np.array(p['loc']), p['scale'], i) for i, p in enumerate(q for q in json.load(open(f'{ROOT}/Data/placements.json'))['placements'] if q['model'] == 'SM_SmokePlume')]
+PL = [(np.array(p['loc']), p['scale'], i) for i, p in enumerate(q for q in PLACED if q['model'] == 'SM_SmokePlume')]
 
 
 def tile(h, w, cells, seed):
@@ -173,7 +221,9 @@ for sh in [s for s in SHOTS if s['name'] in want]:
     for n in range(f0, f1):
         u = (n - f0 + .5) / (f1 - f0)
         if '--test' in A and u > K[-1]['u']: break
-        P_, R_ = basis(sh, u); im, ho, zt = between(K, u, P_, R_); im = smoke(im, zt, sh, P_, R_, sh['lens'], n / FPS); worst[sh['name']] = max(worst.get(sh['name'], 0), ho); t = n / FPS; cy, cx = im.shape[0] // 50, im.shape[1] // 50; im = cv2.resize(im[cy:-cy, cx:-cx], (W, H), interpolation=cv2.INTER_CUBIC); im = im + .35 * (im - cv2.GaussianBlur(im, (0, 0), 1.3))
+        P_, R_ = basis(sh, u); im, ho, zt = between(K, u, P_, R_, abs(sh['time'][1] - sh['time'][0]) > .3)
+        for box, m in hands(hours(sh, u), P_, R_, sh['lens'], zt): im[box] *= 1 - .88 * m[..., None]
+        im = smoke(im, zt, sh, P_, R_, sh['lens'], n / FPS); worst[sh['name']] = max(worst.get(sh['name'], 0), ho); t = n / FPS; cy, cx = im.shape[0] // 50, im.shape[1] // 50; im = cv2.resize(im[cy:-cy, cx:-cx], (W, H), interpolation=cv2.INTER_CUBIC); im = im + .35 * (im - cv2.GaussianBlur(im, (0, 0), 1.3))
         if sh['weather'] == 'Rain': im = rainfall(im, t)
         im = im.clip(0, 1) ** LIFT.get(sh['name'], 1.0); y = im.mean(2, keepdims=True); im = im + (np.array((.012, .002, -.004), np.float32) * (1 - y) + np.array((-.014, .004, .016), np.float32) * y); im = (im + .10 * (im - .5) * (1 - abs(2 * im - 1))) * VIG           # cool shadows, warm lights, a touch of contrast
         if sh['name'] == 'finale':
