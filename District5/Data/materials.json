@@ -1,225 +1,592 @@
 {
  "Ashlar": {
   "texture": "Ashlar",
-  "tint": "ffffff",
+  "base": "Ashlar",
+  "tint": [
+   1.25,
+   1.2,
+   1.12
+  ],
   "emissive": null
  },
  "AshlarWarm": {
-  "texture": "Ashlar",
-  "tint": "ffe6bf",
+  "texture": "AshlarWarm",
+  "base": "AshlarWarm",
+  "tint": "f2e6d2",
   "emissive": null
  },
  "AshlarDark": {
-  "texture": "Ashlar",
-  "tint": "b0aba6",
+  "texture": "AshlarDark",
+  "base": "AshlarDark",
+  "tint": [
+   1.5,
+   1.42,
+   1.32
+  ],
   "emissive": null
  },
  "Rubble": {
   "texture": "Rubble",
-  "tint": "ffffff",
+  "base": "Rubble",
+  "tint": "fff4e6",
   "emissive": null
  },
  "Brick": {
   "texture": "Brick",
+  "base": "Brick",
   "tint": "ffffff",
   "emissive": null
  },
  "BrickOchre": {
-  "texture": "Brick",
-  "tint": "fff0b8",
+  "texture": "BrickOchre",
+  "base": "BrickOchre",
+  "tint": "e0cdb4",
   "emissive": null
  },
  "BrickSoot": {
-  "texture": "Brick",
-  "tint": "a3978f",
+  "texture": "BrickSoot",
+  "base": "BrickSoot",
+  "tint": "d8cfc8",
+  "emissive": null
+ },
+ "BrickRed": {
+  "texture": "BrickRed",
+  "base": "BrickRed",
+  "tint": "f0dcd0",
+  "emissive": null
+ },
+ "StoneBlock": {
+  "texture": "StoneRough",
+  "base": "StoneRough",
+  "tint": [
+   1.5,
+   1.52,
+   1.5
+  ],
+  "emissive": null
+ },
+ "StoneBlockWarm": {
+  "texture": "StoneRough",
+  "base": "StoneRough",
+  "tint": [
+   2.2,
+   1.95,
+   1.6
+  ],
+  "emissive": null
+ },
+ "StoneBlockDark": {
+  "texture": "StoneRough",
+  "base": "StoneRough",
+  "tint": [
+   1.05,
+   1.03,
+   1.02
+  ],
   "emissive": null
  },
  "Plaster": {
   "texture": "Plaster",
-  "tint": "efe2c8",
+  "base": "Plaster",
+  "tint": [
+   1.35,
+   1.27,
+   1.1
+  ],
   "emissive": null
  },
  "PlasterOchre": {
-  "texture": "Plaster",
-  "tint": "dcbc90",
+  "texture": "PlasterOchre",
+  "base": "PlasterOchre",
+  "tint": [
+   1.25,
+   1.1,
+   0.95
+  ],
   "emissive": null
  },
  "PlasterGrey": {
-  "texture": "Plaster",
-  "tint": "b4bcbb",
+  "texture": "PlasterGrey",
+  "base": "PlasterGrey",
+  "tint": [
+   1.12,
+   1.1,
+   1.05
+  ],
   "emissive": null
  },
  "PlasterRose": {
-  "texture": "Plaster",
-  "tint": "c99a80",
+  "texture": "PlasterRose",
+  "base": "PlasterRose",
+  "tint": [
+   1.05,
+   0.98,
+   0.9
+  ],
   "emissive": null
  },
  "PlasterSage": {
+  "texture": "PlasterSage",
+  "base": "PlasterSage",
+  "tint": [
+   1.05,
+   1.06,
+   0.95
+  ],
+  "emissive": null
+ },
+ "PlasterIn": {
   "texture": "Plaster",
-  "tint": "b6bd9a",
+  "base": "Plaster",
+  "tint": [
+   1.35,
+   1.25,
+   1.08
+  ],
   "emissive": null
  },
  "Trim": {
   "texture": "Trim",
-  "tint": "ffffff",
+  "base": "Trim",
+  "tint": "c9c6bd",
   "emissive": null
  },
  "TrimDark": {
-  "texture": "Trim",
-  "tint": "a39c92",
+  "texture": "TrimDark",
+  "base": "TrimDark",
+  "tint": [
+   1.6,
+   1.52,
+   1.42
+  ],
   "emissive": null
  },
  "CanalStone": {
   "texture": "CanalStone",
-  "tint": "ffffff",
+  "base": "CanalStone",
+  "tint": [
+   1.2,
+   1.15,
+   1.05
+  ],
   "emissive": null
  },
  "Cobble": {
   "texture": "Cobble",
-  "tint": "ffffff",
+  "base": "Cobble",
+  "tint": [
+   1.15,
+   1.12,
+   1.05
+  ],
   "emissive": null
  },
  "CobbleWarm": {
-  "texture": "Cobble",
-  "tint": "f3dfc2",
+  "texture": "CobbleWarm",
+  "base": "CobbleWarm",
+  "tint": [
+   1.2,
+   1.12,
+   1.0
+  ],
   "emissive": null
  },
  "Flagstone": {
   "texture": "Flagstone",
-  "tint": "ffffff",
+  "base": "Flagstone",
+  "tint": [
+   1.45,
+   1.38,
+   1.28
+  ],
+  "emissive": null
+ },
+ "Paver": {
+  "texture": "Paver",
+  "base": "Paver",
+  "tint": [
+   1.0,
+   0.97,
+   0.92
+  ],
   "emissive": null
  },
  "Dirt": {
   "texture": "Dirt",
-  "tint": "ffffff",
+  "base": "Dirt",
+  "tint": [
+   0.95,
+   0.92,
+   0.85
+  ],
   "emissive": null
  },
  "Slate": {
   "texture": "Slate",
-  "tint": "ffffff",
+  "base": "Slate",
+  "tint": [
+   0.85,
+   0.88,
+   0.94
+  ],
   "emissive": null
  },
  "StoneTile": {
   "texture": "StoneTile",
-  "tint": "ffffff",
+  "base": "StoneTile",
+  "tint": [
+   0.95,
+   0.95,
+   0.95
+  ],
   "emissive": null
  },
  "StoneTileRust": {
-  "texture": "StoneTile",
-  "tint": "d8a184",
+  "texture": "TileClay",
+  "base": "TileClay",
+  "tint": [
+   0.8,
+   0.82,
+   0.8
+  ],
+  "emissive": null
+ },
+ "SlateTile": {
+  "texture": "StoneRough",
+  "base": "StoneRough",
+  "tint": [
+   0.85,
+   0.98,
+   1.18
+  ],
+  "emissive": null
+ },
+ "ClayTile": {
+  "texture": "Clay",
+  "base": "Clay",
+  "tint": [
+   0.95,
+   0.82,
+   0.72
+  ],
+  "emissive": null
+ },
+ "RoofSlab": {
+  "texture": "TrimDark",
+  "base": "TrimDark",
+  "tint": [
+   1.75,
+   1.7,
+   1.6
+  ],
+  "emissive": null
+ },
+ "Moss": {
+  "texture": "Moss",
+  "base": "Moss",
+  "tint": [
+   0.7,
+   0.8,
+   0.5
+  ],
   "emissive": null
  },
  "WoodPlank": {
   "texture": "Planks",
-  "tint": "ffffff",
+  "base": "Planks",
+  "tint": [
+   1.1,
+   1.05,
+   1.0
+  ],
+  "emissive": null
+ },
+ "Fascia": {
+  "texture": "Wood",
+  "base": "Wood",
+  "tint": [
+   0.42,
+   0.34,
+   0.27
+  ],
   "emissive": null
  },
  "WoodDark": {
-  "texture": "Wood",
-  "tint": "c9b6a6",
+  "texture": "Timber",
+  "base": "Timber",
+  "tint": [
+   0.62,
+   0.52,
+   0.43
+  ],
   "emissive": null
  },
  "WoodPale": {
-  "texture": "Planks",
-  "tint": "ffe9c9",
+  "texture": "Timber",
+  "base": "Timber",
+  "tint": [
+   1.35,
+   1.2,
+   1.0
+  ],
+  "emissive": null
+ },
+ "WoodFine": {
+  "texture": "Wood",
+  "base": "Wood",
+  "tint": [
+   1.2,
+   1.1,
+   1.0
+  ],
   "emissive": null
  },
  "WoodPainted_Green": {
-  "texture": "Planks",
-  "tint": "7f9a82",
+  "texture": "PaintPeel",
+  "base": "PaintGreen",
+  "tint": [
+   1.15,
+   1.15,
+   1.15
+  ],
   "emissive": null
  },
  "WoodPainted_Red": {
-  "texture": "Planks",
-  "tint": "b0604a",
+  "texture": "PaintPeel",
+  "base": "PaintRed",
+  "tint": [
+   1.15,
+   1.15,
+   1.15
+  ],
   "emissive": null
  },
  "WoodPainted_Blue": {
-  "texture": "Planks",
-  "tint": "7d93a8",
+  "texture": "PaintPeel",
+  "base": "PaintBlue",
+  "tint": [
+   1.15,
+   1.15,
+   1.15
+  ],
+  "emissive": null
+ },
+ "WoodPainted_Cream": {
+  "texture": "PaintPeel",
+  "base": "PaintCream",
+  "tint": [
+   1.15,
+   1.15,
+   1.15
+  ],
+  "emissive": null
+ },
+ "WoodPainted_Black": {
+  "texture": "PaintPeel",
+  "base": "PaintBlack",
+  "tint": [
+   1.15,
+   1.15,
+   1.15
+  ],
   "emissive": null
  },
  "IronPlate": {
   "texture": "IronPlate",
-  "tint": "c4b3a8",
+  "base": "IronPlate",
+  "tint": [
+   1.1,
+   1.05,
+   1.0
+  ],
   "emissive": null
  },
  "Iron": {
   "texture": "Iron",
-  "tint": "ffffff",
+  "base": "Iron",
+  "tint": [
+   0.5,
+   0.48,
+   0.46
+  ],
   "emissive": null
  },
  "Rust": {
   "texture": "Rust",
-  "tint": "b39d8e",
+  "base": "Rust",
+  "tint": [
+   0.9,
+   0.85,
+   0.8
+  ],
   "emissive": null
  },
  "Steel": {
   "texture": "Steel",
-  "tint": "ffffff",
+  "base": "Steel",
+  "tint": [
+   0.8,
+   0.78,
+   0.75
+  ],
   "emissive": null
  },
  "Brass": {
   "texture": "Brass",
-  "tint": "ffffff",
+  "base": "Brass",
+  "tint": [
+   0.8,
+   1.0,
+   0.66
+  ],
   "emissive": null
  },
  "Copper": {
   "texture": "Copper",
-  "tint": "ffffff",
+  "base": "Copper",
+  "tint": [
+   1.35,
+   1.1,
+   0.95
+  ],
+  "emissive": null
+ },
+ "Verdigris": {
+  "texture": "Verdigris",
+  "base": "Verdigris",
+  "tint": [
+   0.62,
+   1.05,
+   0.88
+  ],
+  "emissive": null
+ },
+ "IronRusty": {
+  "texture": "IronRusty",
+  "base": "IronRusty",
+  "tint": [
+   0.6,
+   0.57,
+   0.54
+  ],
   "emissive": null
  },
  "Fabric": {
   "texture": "Fabric",
-  "tint": "ffffff",
+  "base": "Fabric",
+  "tint": [
+   1.1,
+   1.0,
+   0.84
+  ],
   "emissive": null
  },
  "Fabric_Red": {
   "texture": "Fabric",
-  "tint": "a5503f",
+  "base": "Fabric",
+  "tint": [
+   0.42,
+   0.1,
+   0.07
+  ],
   "emissive": null
  },
  "Fabric_Green": {
   "texture": "Fabric",
-  "tint": "76805c",
+  "base": "Fabric",
+  "tint": [
+   0.2,
+   0.25,
+   0.14
+  ],
   "emissive": null
  },
  "Fabric_Ochre": {
   "texture": "Fabric",
-  "tint": "cf9a4f",
+  "base": "Fabric",
+  "tint": [
+   0.7,
+   0.4,
+   0.12
+  ],
   "emissive": null
  },
  "Fabric_Blue": {
   "texture": "Fabric",
-  "tint": "71879c",
+  "base": "Fabric",
+  "tint": [
+   0.16,
+   0.24,
+   0.32
+  ],
+  "emissive": null
+ },
+ "Curtain": {
+  "texture": "Fabric",
+  "base": "Fabric",
+  "tint": [
+   0.95,
+   0.88,
+   0.75
+  ],
   "emissive": null
  },
  "Hull_Canvas": {
-  "texture": "Fabric",
-  "tint": "b9ad98",
+  "texture": "Canvas",
+  "base": "Canvas",
+  "tint": [
+   1.15,
+   1.08,
+   1.0
+  ],
   "emissive": null
  },
  "Leather": {
-  "texture": "Fabric",
-  "tint": "6d4630",
+  "texture": "Leather",
+  "base": "Leather",
+  "tint": [
+   1.2,
+   1.1,
+   1.0
+  ],
+  "emissive": null
+ },
+ "Bark": {
+  "texture": "Bark",
+  "base": "Bark",
+  "tint": [
+   1.0,
+   0.95,
+   0.85
+  ],
   "emissive": null
  },
  "Crystal": {
   "texture": "Crystal",
-  "tint": "a4a8ac",
+  "base": "Crystal",
+  "tint": "b4b8bc",
   "emissive": [
    "ff1408",
-   1.1
+   0.75
   ]
+ },
+ "Glass_Window": {
+  "color": "dfe8e4",
+  "roughness": 0.05,
+  "metallic": 0,
+  "emissive": null,
+  "night": false,
+  "translucent": true
  },
  "Glass_Lit": {
   "color": "171a1b",
-  "roughness": 0.12,
+  "roughness": 0.1,
   "metallic": 0,
   "emissive": [
    "ffb45c",
    2.0
   ],
+  "night": false,
   "translucent": false
  },
  "Glass_Dark": {
@@ -227,6 +594,18 @@
   "roughness": 0.1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
+  "translucent": false
+ },
+ "Room": {
+  "color": "8d7a5e",
+  "roughness": 0.9,
+  "metallic": 0,
+  "emissive": [
+   "ffb45c",
+   1.0
+  ],
+  "night": true,
   "translucent": false
  },
  "Glass_Clear": {
@@ -234,6 +613,7 @@
   "roughness": 0.05,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "Glass_Pipe": {
@@ -241,23 +621,26 @@
   "roughness": 0.05,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "Water": {
-  "color": "33524e",
-  "roughness": 0.06,
+  "color": "2c4239",
+  "roughness": 0.04,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "PipeWater": {
-  "color": "a3c4c6",
+  "color": "b4c4c2",
   "roughness": 0.04,
   "metallic": 0,
   "emissive": [
-   "7fb0b8",
-   0.1
+   "9fb4b4",
+   0.01
   ],
+  "night": false,
   "translucent": false
  },
  "Flame": {
@@ -268,16 +651,18 @@
    "ff8a2a",
    14
   ],
+  "night": false,
   "translucent": false
  },
  "LampGlow": {
-  "color": "ffd08a",
+  "color": "e8d3a8",
   "roughness": 0.3,
   "metallic": 0,
   "emissive": [
    "ffb050",
-   9
+   14
   ],
+  "night": true,
   "translucent": false
  },
  "CrystalAura": {
@@ -288,6 +673,7 @@
    "ff1408",
    1.4
   ],
+  "night": false,
   "translucent": false
  },
  "Ember": {
@@ -298,27 +684,31 @@
    "ff3c02",
    0.9
   ],
+  "night": false,
   "translucent": false
  },
  "SignGold": {
-  "color": "d2a24c",
-  "roughness": 0.35,
-  "metallic": 0.8,
+  "color": "b98a3c",
+  "roughness": 0.38,
+  "metallic": 0.85,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "SignCream": {
-  "color": "eadfbf",
-  "roughness": 0.7,
+  "color": "cfc3a2",
+  "roughness": 0.75,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "SignRed": {
-  "color": "8c2c20",
-  "roughness": 0.6,
+  "color": "6f261c",
+  "roughness": 0.65,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Black": {
@@ -326,6 +716,7 @@
   "roughness": 0.6,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Soot": {
@@ -333,13 +724,15 @@
   "roughness": 0.95,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Paper": {
-  "color": "e2d3ac",
+  "color": "d6c8a2",
   "roughness": 0.9,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Wax": {
@@ -347,83 +740,87 @@
   "roughness": 0.5,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Terracotta": {
-  "color": "a75f3e",
-  "roughness": 0.85,
+  "color": "95563a",
+  "roughness": 0.88,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Ceramic": {
-  "color": "cfc5b0",
+  "color": "bfb5a1",
   "roughness": 0.35,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "CeramicBlue": {
-  "color": "54758c",
+  "color": "4b687c",
   "roughness": 0.3,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Bread": {
-  "color": "b87a3c",
-  "roughness": 0.85,
+  "color": "a5692f",
+  "roughness": 0.9,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Soil": {
-  "color": "3d2c1d",
+  "color": "33251a",
   "roughness": 1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Leaf_Green": {
-  "color": "5d7238",
-  "roughness": 0.7,
+  "color": "4a5e2c",
+  "roughness": 0.55,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Leaf_Rust": {
-  "color": "a35f2c",
-  "roughness": 0.7,
+  "color": "87501f",
+  "roughness": 0.6,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Leaf_Plum": {
-  "color": "5f3a4a",
-  "roughness": 0.7,
+  "color": "4f3440",
+  "roughness": 0.6,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Petal_Red": {
-  "color": "b8392b",
-  "roughness": 0.7,
+  "color": "9c2a20",
+  "roughness": 0.6,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Petal_Cream": {
-  "color": "efe0b0",
-  "roughness": 0.7,
+  "color": "e2d3a6",
+  "roughness": 0.6,
   "metallic": 0,
   "emissive": null,
-  "translucent": false
- },
- "Bark": {
-  "color": "4d3c2c",
-  "roughness": 0.95,
-  "metallic": 0,
-  "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Fish_Orange": {
@@ -431,6 +828,7 @@
   "roughness": 0.35,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Fish_White": {
@@ -438,6 +836,7 @@
   "roughness": 0.35,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Fish_Blue": {
@@ -445,6 +844,7 @@
   "roughness": 0.35,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Bottle_Green": {
@@ -452,6 +852,7 @@
   "roughness": 0.1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Bottle_Amber": {
@@ -459,6 +860,7 @@
   "roughness": 0.1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Bottle_Blue": {
@@ -466,48 +868,87 @@
   "roughness": 0.1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Linen": {
-  "color": "e6dcc6",
-  "roughness": 0.95,
+  "texture": "Fabric",
+  "base": "Fabric",
+  "tint": [
+   1.35,
+   1.3,
+   1.16
+  ],
+  "emissive": null
+ },
+ "PaintFaded": {
+  "color": "cdbf9c",
+  "roughness": 0.9,
   "metallic": 0,
   "emissive": null,
+  "night": false,
+  "translucent": true
+ },
+ "Paper_Lantern": {
+  "color": "e6d3a4",
+  "roughness": 0.85,
+  "metallic": 0,
+  "emissive": [
+   "ffb45c",
+   1.0
+  ],
+  "night": true,
+  "translucent": false
+ },
+ "Paper_LanternRed": {
+  "color": "a8402c",
+  "roughness": 0.85,
+  "metallic": 0,
+  "emissive": [
+   "ff7a3a",
+   0.8
+  ],
+  "night": true,
   "translucent": false
  },
  "Rope": {
-  "color": "a5855a",
+  "color": "8a6e48",
   "roughness": 0.95,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Straw": {
-  "color": "c9a55a",
+  "color": "b3924f",
   "roughness": 0.95,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Fruit_Red": {
-  "color": "a8321f",
+  "color": "9a2c1c",
   "roughness": 0.4,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Fruit_Green": {
-  "color": "7d8f3a",
+  "color": "6f8033",
   "roughness": 0.5,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Fruit_Orange": {
-  "color": "cf7a24",
+  "color": "c06f20",
   "roughness": 0.5,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Smoke": {
@@ -515,13 +956,150 @@
   "roughness": 1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
+ },
+ "LeafIvy": {
+  "color": "55702f",
+  "roughness": 0.5,
+  "metallic": 0,
+  "emissive": null,
+  "night": false,
+  "translucent": false,
+  "texture": "LeafIvy",
+  "tint": [
+   0.62,
+   0.7,
+   0.45
+  ],
+  "leaf": true
+ },
+ "LeafBeech": {
+  "color": "55702f",
+  "roughness": 0.5,
+  "metallic": 0,
+  "emissive": null,
+  "night": false,
+  "translucent": false,
+  "texture": "LeafBeech",
+  "tint": [
+   0.62,
+   0.66,
+   0.5
+  ],
+  "leaf": true
+ },
+ "LeafAutumn": {
+  "color": "55702f",
+  "roughness": 0.5,
+  "metallic": 0,
+  "emissive": null,
+  "night": false,
+  "translucent": false,
+  "texture": "LeafAutumn",
+  "tint": [
+   0.75,
+   0.7,
+   0.62
+  ],
+  "leaf": true
+ },
+ "Grass": {
+  "color": "55702f",
+  "roughness": 0.5,
+  "metallic": 0,
+  "emissive": null,
+  "night": false,
+  "translucent": false,
+  "texture": "Grass",
+  "tint": [
+   0.65,
+   0.7,
+   0.45
+  ],
+  "leaf": true
+ },
+ "Stain_Drip": {
+  "color": "3c362c",
+  "roughness": 0.85,
+  "metallic": 0,
+  "emissive": null,
+  "night": false,
+  "translucent": true,
+  "texture": "StainDrip",
+  "tint": [
+   0.45,
+   0.42,
+   0.36
+  ],
+  "decal": true
+ },
+ "Stain_Dark": {
+  "color": "3c362c",
+  "roughness": 0.85,
+  "metallic": 0,
+  "emissive": null,
+  "night": false,
+  "translucent": true,
+  "texture": "StainDark",
+  "tint": [
+   0.38,
+   0.34,
+   0.3
+  ],
+  "decal": true
+ },
+ "Stain_Rust": {
+  "color": "3c362c",
+  "roughness": 0.85,
+  "metallic": 0,
+  "emissive": null,
+  "night": false,
+  "translucent": true,
+  "texture": "StainRust",
+  "tint": [
+   0.6,
+   0.36,
+   0.22
+  ],
+  "decal": true
+ },
+ "Stain_Foot": {
+  "color": "3c362c",
+  "roughness": 0.85,
+  "metallic": 0,
+  "emissive": null,
+  "night": false,
+  "translucent": true,
+  "texture": "StainFoot",
+  "tint": [
+   0.6,
+   0.55,
+   0.48
+  ],
+  "decal": true
+ },
+ "Stain_Moss": {
+  "color": "3c362c",
+  "roughness": 0.85,
+  "metallic": 0,
+  "emissive": null,
+  "night": false,
+  "translucent": true,
+  "texture": "StainMoss",
+  "tint": [
+   0.8,
+   0.85,
+   0.5
+  ],
+  "decal": true
  },
  "BackdropHaze": {
   "color": "8f8573",
   "roughness": 1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "BackdropRoof": {
@@ -529,20 +1107,23 @@
   "roughness": 0.9,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Decal_Damp": {
   "color": "3a3228",
-  "roughness": 0.6,
+  "roughness": 0.5,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "Decal_Rust": {
-  "color": "6e3a1c",
+  "color": "5e3018",
   "roughness": 0.9,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "Decal_Soot": {
@@ -550,27 +1131,31 @@
   "roughness": 0.95,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "Decal_Moss": {
-  "color": "4f5d33",
+  "color": "4c5428",
   "roughness": 1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "Decal_Mud": {
-  "color": "5a4531",
-  "roughness": 0.85,
+  "color": "4a3a2a",
+  "roughness": 0.8,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "Decal_Residue": {
-  "color": "8c1f18",
+  "color": "7c1a14",
   "roughness": 0.3,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "Decal_Ink": {
@@ -578,34 +1163,39 @@
   "roughness": 0.25,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "Puddle": {
-  "color": "2b2f2e",
+  "color": "23261f",
   "roughness": 0.02,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": true
  },
  "Chalk": {
-  "color": "e9e4d6",
+  "color": "dcd6c6",
   "roughness": 1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Chalk_Pink": {
-  "color": "d99a8c",
+  "color": "c98f82",
   "roughness": 1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  },
  "Chalk_Blue": {
-  "color": "9db4c4",
+  "color": "94a9b8",
   "roughness": 1,
   "metallic": 0,
   "emissive": null,
+  "night": false,
   "translucent": false
  }
 }

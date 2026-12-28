@@ -101,10 +101,21 @@ def crates(b, i):
 
 
 def barrel(b, h=1.0, r=.36, lid=True, m=WP):
-    pr = [(r * .8, 0), (r * .92, h * .2), (r, h * .5), (r * .92, h * .8), (r * .8, h)]; b.lathe(pr, 18, m)
-    for q, k in ((.06, .835), (.27, .955), (.73, .955), (.94, .835)): b.lathe([(r * k, h * q - .028), (r * k + .012, h * q - .025), (r * k + .012, h * q + .025), (r * k, h * q + .028)], 18, IR)
-    with b.at(T(0, 0, h - .05)): b.poly([(*p, 0) for p in circle(r * .8, 18)], WP if lid else 'PipeWater')
-    b.lathe([(r * .8, h), (r * .72, h), (r * .72, h - .06)], 18, m); b.lathe([(0, .01), (r * .8, .01)], 18, m)
+    """Coopered barrel: separate staves, iron hoops with rivets, recessed head."""
+    pr = [(r * .8, 0), (r * .9, h * .16), (r * .97, h * .33), (r, h * .5), (r * .97, h * .67), (r * .9, h * .84), (r * .8, h)]; n = 16; rn = b.rnd
+    for i in range(n):
+        a0, a1 = 2 * PI * i / n + .012, 2 * PI * (i + 1) / n - .012; o = rn.uniform(-.004, .003); V = []; F = []
+        for q, z in pr:
+            for a in (a0, (a0 + a1) / 2, a1): V.append(((q + o) * math.cos(a), (q + o) * math.sin(a), z + (rn.uniform(-.006, .006) if z in (0, h) else 0)))
+            for a in (a1, a0): V.append(((q - .03) * math.cos(a), (q - .03) * math.sin(a), z))
+        for k in range(len(pr) - 1):
+            for j in range(5): p, q = k * 5 + j, k * 5 + (j + 1) % 5; F.append((p, q, q + 5, p + 5))
+        t = (len(pr) - 1) * 5; F += [tuple(t + j for j in range(5)), tuple(4 - j for j in range(5))]; b.add(V, F, m, grain=(0, 0, 1))
+    for q, k in ((.06, .845), (.25, .945), (.75, .945), (.94, .845)):
+        b.lathe([(r * k, h * q - .026), (r * k + .009, h * q - .024), (r * k + .009, h * q + .024), (r * k, h * q + .026)], 24, IR); b.sphere(((r * k + .012) * math.cos(.4), (r * k + .012) * math.sin(.4), h * q), .009, IR, 5, 3)
+    for z, up in ((h - .06, 1), (.03, 0)):
+        if up and not lid: b.poly([(*p, z) for p in circle(r * .8, 18)], 'PipeWater'); continue
+        for k in range(5): x0, x1 = -r * .78 + k * r * .312, -r * .78 + (k + 1) * r * .312 - .004; y = min(math.sqrt(max(.0001, (r * .8) ** 2 - x0 ** 2)), math.sqrt(max(.0001, (r * .8) ** 2 - x1 ** 2))) + .01; b.box(((x0 + x1) / 2, 0, z), (x1 - x0, 2 * y, .022), m, .003)
 
 
 @variants(ST, ['SM_Barrel_A', 'SM_Barrel_Water', 'SM_BarrelStack'])
@@ -225,29 +236,37 @@ def notice(b):
 
 @variants(ST, ['SM_Planter_A', 'SM_Planter_B', 'SM_Planter_C', 'SM_Shrub'])
 def planter(b, i):
+    r = b.rnd
+    def bloom(c, rad, n, m): [(lambda p: [b.add([p, p + Vector((math.cos(a + .5), math.sin(a + .5), .25)) * .022, p + Vector((math.cos(a), math.sin(a), .5)) * .042, p + Vector((math.cos(a - .5), math.sin(a - .5), .25)) * .022], [(0, 3, 2, 1), (1, 2, 3, 0)], m) for a in np.linspace(0, 2 * PI, 6)[:-1]] + [b.sphere(tuple(p + Vector((0, 0, .008))), .01, 'Straw', 5, 3)])(Vector(c) + Vector((r.uniform(-1, 1) * rad[0], r.uniform(-1, 1) * rad[1], r.uniform(.4, 1) * rad[2]))) for _ in range(n)]
     if i == 0:
-        b.box((0, 0, .28), (1.5, .55, .56), 'Trim', .03); b.box((0, 0, .55), (1.62, .67, .09), 'Trim', .025); b.box((0, 0, .59), (1.35, .4, .04), 'Soil'); leaves(b, (0, 0, .85), (.72, .3, .3), 260, .16, 'Leaf_Green'); leaves(b, (0, 0, 1.0), (.7, .3, .22), 40, .1, 'Petal_Red')
+        b.ring([(0, 0), (.03, .02), (.03, .1), (0, .13), (0, .47), (.05, .5), (.05, .57), (-.06, .57), (-.06, .5)], [(-.75, -.28), (.75, -.28), (.75, .28), (-.75, .28)], 'Trim'); b.box((0, 0, .53), (1.4, .46, .04), 'Soil'); bush(b, (0, 0, .72), (.7, .3, .26), 420, .1, 'LeafBeech'); bush(b, (0, -.3, .5), (.65, .12, .2), 130, .09, 'LeafIvy'); bloom((0, 0, .78), (.66, .27, .22), 34, 'Petal_Red')
     elif i == 1:
         for k in (-1, 0, 1):
-            with b.at(T(k * .45, (k % 2) * .2, 0), S(1 - .15 * abs(k))): b.lathe([(.15, 0), (.22, .32), (.25, .34), (.25, .4), (.2, .4), (.19, .36)], 12, 'Terracotta'); b.poly([(*p, .37) for p in circle(.2, 12)], 'Soil'); leaves(b, (0, 0, .6), (.26, .26, .28), 90, .14, ['Leaf_Green', 'Leaf_Rust', 'Leaf_Plum'][k + 1], .3)
+            with b.at(T(k * .45, (k % 2) * .2, 0), S(1 - .15 * abs(k))): b.lathe([(0, .0), (.15, 0), (.22, .32), (.25, .33), (.255, .4), (.215, .405), (.2, .36)], 20, 'Terracotta'); b.poly([(*p, .36) for p in circle(.205, 16)], 'Soil'); bush(b, (0, 0, .56), (.27, .27, .24), 170, .1, ['LeafBeech', 'LeafAutumn', 'LeafIvy'][k + 1]); bloom((0, 0, .6), (.2, .2, .2), 7 if k else 0, 'Petal_Cream')
     elif i == 2:
-        b.lathe([(.3, 0), (.3, .08), (.16, .16), (.14, .4), (.3, .55), (.48, .78), (.5, .84), (.4, .84), (.3, .7)], 16, 'Trim'); b.poly([(*p, .8) for p in circle(.42, 16)], 'Soil'); leaves(b, (0, 0, 1.15), (.5, .5, .42), 300, .17, 'Leaf_Green'); leaves(b, (0, 0, 1.3), (.5, .5, .35), 50, .1, 'Petal_Cream')
-    else: leaves(b, (0, 0, .5), (.75, .7, .55), 420, .2, 'Leaf_Green')
+        b.lathe([(0, 0), (.3, 0), (.3, .07), (.27, .09), (.16, .16), (.135, .26), (.14, .4), (.2, .46), (.3, .53), (.44, .7), (.49, .8), (.53, .83), (.53, .87), (.42, .87), (.4, .8)], 28, 'Trim'); b.poly([(*p, .81) for p in circle(.41, 20)], 'Soil'); bush(b, (0, 0, 1.08), (.52, .52, .38), 520, .11, 'LeafBeech'); bush(b, (0, 0, .84), (.56, .56, .16), 150, .09, 'LeafIvy'); bloom((0, 0, 1.1), (.42, .42, .38), 34, 'Petal_Cream')
+    else:
+        for _ in range(7): a = r.uniform(0, 6.3); b.tube([(0, 0, -.05), (.25 * math.cos(a), .25 * math.sin(a), .3), (.5 * math.cos(a), .5 * math.sin(a), r.uniform(.5, .8))], [.02, .014, .006], 'Bark', 5)
+        bush(b, (0, 0, .5), (.75, .7, .52), 900, .115, 'LeafBeech')
 
 
 @variants(ST, ['SM_Tree_Green', 'SM_Tree_Rust', 'SM_Tree_Plum'])
 def tree(b, i):
-    r = b.rnd; H = 3.0 + i * .3; tips = []
+    r = b.rnd; H = 3.0 + i * .3; tips = []; kind = ['LeafBeech', 'LeafAutumn', 'LeafAutumn'][i]
     def limb(p, d, L, rad, lv):
-        pts = [p]; q = Vector(p); d = Vector(d)
-        for _ in range(4): d = (d + Vector((r.uniform(-.25, .25), r.uniform(-.25, .25), r.uniform(-.05, .2)))).normalized(); q = q + d * L / 4; pts.append(tuple(q))
-        b.tube(pts, [rad * (1 - .12 * k) for k in range(5)], 'Bark', 7 if lv < 2 else 5, cap=False)
-        if lv >= 3: tips.append(q); return
-        for _ in range(3 if lv else 4):
-            a = r.uniform(0, 6.3); limb(tuple(q), (d + Vector((math.cos(a), math.sin(a), r.uniform(-.1, .4))) * .85).normalized(), L * .66, rad * .55, lv + 1)
-    limb((0, 0, -.1), (r.uniform(-.12, .12), r.uniform(-.12, .12), 1), H, .2, 0)
-    for t in tips: leaves(b, tuple(t), (.62, .62, .45), 34, .25, ['Leaf_Green', 'Leaf_Rust', 'Leaf_Plum'][i], .2)
-    b.ringplate(circle(.85, 4, a0=PI / 4), circle(.72, 4, a0=PI / 4), 0, .16, 'Trim'); b.poly([(*p, .08) for p in circle(.74, 4, a0=PI / 4)], 'Soil')
+        pts = [p]; q = Vector(p); d = Vector(d); m = 7 if lv < 2 else 4
+        for _ in range(m): d = (d + Vector((r.uniform(-.2, .2), r.uniform(-.2, .2), r.uniform(-.04, .15)))).normalized(); q = q + d * L / m; pts.append(tuple(q))
+        b.tube(pts, [rad * (1 - .5 * k / m) * (1 + (.5 * math.exp(-k * 1.6) if lv == 0 else 0)) * r.uniform(.94, 1.06) for k in range(m + 1)], 'Bark', (12, 8, 6, 4)[lv], cap=False)
+        if lv >= 3: tips.extend((Vector(pts[k]), d.copy()) for k in range(1, m + 1)); return
+        if lv == 2: tips.append((q, d.copy()))
+        for _ in range((5, 4, 3)[lv]):
+            a = r.uniform(0, 6.3); limb(tuple(q), (d + Vector((math.cos(a), math.sin(a), r.uniform(-.1, .4))) * .85).normalized(), L * r.uniform(.56, .72), rad * (.5 if lv else .42), lv + 1)
+    limb((0, 0, -.1), (r.uniform(-.12, .12), r.uniform(-.12, .12), 1), H, .2, 0); G_ = np.random.default_rng(i + 3); P, D, N = [], [], []
+    for t, d in tips:
+        for _ in range(9 if i else 11): v = G_.normal(size=3); v /= np.linalg.norm(v); P.append(np.array(t) + v * G_.uniform(.03, .46)); D.append(np.array(d) * .5 + v + (0, 0, -.25)); N.append(np.array((0, 0, 1.0)) + G_.normal(size=3) * .45)
+    foliage(b, P, D, N, G_.uniform(.13, .25, len(P)), kind, bend=.25)
+    with b.at(R(45)): b.ring([(0, 0), (0, .15), (-.02, .17), (-.13, .17), (-.13, .05)], [(-.62, -.62), (.62, -.62), (.62, .62), (-.62, .62)], 'Trim')
+    b.poly([(*p, .09) for p in circle(.74, 4, a0=0)], 'Soil'); q = G_.uniform(0, 2 * PI, 60), G_.uniform(.2, .6, 60); foliage(b, np.c_[q[1] * np.cos(q[0]) * .8, q[1] * np.sin(q[0]) * .8, np.full(60, .1)], G_.normal(size=(60, 3)) * (1, 1, .05), np.tile((0, 0, 1.0), (60, 1)), G_.uniform(.07, .13, 60), kind)
 
 
 @asset(ST, 'SM_Bollard')
@@ -499,16 +518,31 @@ def rmach(b, i):
         b.pipe([(-.45, 0, 1.35), (-.45, 0, 1.6), (.45, 0, 1.6), (.45, 0, 1.35)], .05, CU, n=8); b.box((0, -.62, .45), (.5, .08, .3), BR, .02)
 
 
+def cloth(b, x, w, h, sg, y=0.0, m='Linen'):
+    """One pegged piece of washing: folds from the pegs, a hem, wooden pegs and sometimes a stitched patch."""
+    r = b.rnd; n, k = max(8, int(w / .055)), max(7, int(h / .11)); ph, f = r.uniform(0, 6), r.choice([2, 3, 3, 4]); q = n + 1; am = r.uniform(.025, .055); cut = r.random(); V = []
+    for v in range(k + 1):
+        for u in range(n + 1):
+            s, t = u / n, v / k; g = .035 * abs(math.sin(PI * s * 2)) * (1 - t) ** 2; sl = (.06 * math.sin(ph + 7 * s)) * t if cut < .3 else 0
+            V.append((x + w * (s + (.5 - s) * .05 * math.sin(PI * t)), y + am * math.sin(ph + s * f * 2 * PI + t * .8) * (.25 + .9 * t) + .02 * math.sin(ph * 2 + s * 17 + t * 5) * t, sg(x + w * s) - g - h * t + sl))
+    F = [(v * q + u, (v + 1) * q + u, (v + 1) * q + u + 1, v * q + u + 1) for v in range(k) for u in range(n)]; b.add(V, F, m, smooth=True); B_ = [(a, c + .006, d) for a, c, d in V]; b.add(B_, [e[::-1] for e in F], m, smooth=True)
+    b.tube([V[k * q + u] for u in range(0, n + 1, 2)], .006, m, 4)
+    for u in ([0, n // 2, n] if w > .7 else [0, n]): p = V[u]; [b.box((p[0], y + e, sg(p[0]) - .012), (.012, .008, .075), 'WoodPale') for e in (-.012, .016)]
+    if r.random() < .4:                                    # mended with whatever was to hand
+        u0, v0, du, dv = r.randrange(1, max(2, n - 5)), r.randrange(2, max(3, k - 3)), 4, 2; m2 = r.choice([c for c in ('Fabric', 'Fabric_Red', 'Fabric_Blue', 'Fabric_Ochre', 'Fabric_Green') if c != m]); W_ = [V[v * q + u] for v in range(v0, v0 + dv + 1) for u in range(u0, u0 + du + 1)]
+        b.add([(a, c - .006, d) for a, c, d in W_], [(v * 5 + u, (v + 1) * 5 + u, (v + 1) * 5 + u + 1, v * 5 + u + 1) for v in range(dv) for u in range(du)], m2, smooth=True)
+
+
+WASH = ['Linen', 'Linen', 'Linen', 'Fabric', 'Fabric', 'Fabric_Red', 'Fabric_Blue', 'Fabric_Ochre', 'Fabric_Green']
+
+
 @variants(RF, ['SM_Laundry_A', 'SM_Laundry_B', 'SM_Laundry_C'])
 def laundry(b, i):
     r = b.rnd; L = (4.0, 5.5, 3.2)[i]
-    for q in (-1, 1): b.box((q * L / 2, 0, 1.05), (.09, .09, 2.1), WD, .01); b.box((q * L / 2, 0, 2.0), (.07, .8, .07), WD); [b.bar((q * L / 2, s * .35, 0), (q * L / 2, 0, .5), .06, .06, WD) for s in (-1, 1)]
+    for q in (-1, 1): b.box((q * L / 2, 0, 1.05), (.09, .09, 2.1), WD, .01); b.box((q * L / 2, 0, 2.0), (.07, .8, .07), WD, .008); [b.bar((q * L / 2, s * .35, 0), (q * L / 2, 0, .5), .06, .06, WD, .006) for s in (-1, 1)]
     for y in ((-.33, .33) if i < 2 else (0,)):
-        sg = lambda x: 2.0 - .18 * (1 - (2 * x / L) ** 2); b.tube([(x, y, sg(x)) for x in np.linspace(-L / 2, L / 2, 9)], .008, 'Rope', 4); x = -L / 2 + .35
-        while x < L / 2 - .7:
-            w, h = r.uniform(.45, 1.0), r.uniform(.6, 1.25); m = r.choice(['Linen', 'Linen', 'Fabric', 'Fabric_Red', 'Fabric_Blue', 'Fabric_Ochre', 'Fabric_Green']); n = 7; k = 5; ph = r.uniform(0, 6)
-            V = [(x + w * u / n, y + .06 * math.sin(ph + u * 1.3) * v / k + .03 * v / k, sg(x + w * u / n) - h * v / k) for v in range(k + 1) for u in range(n + 1)]; q = n + 1
-            F = [(v * q + u, (v + 1) * q + u, (v + 1) * q + u + 1, v * q + u + 1) for v in range(k) for u in range(n)]; b.add(V, F, m, smooth=True); b.add([(a, c + .008, d) for a, c, d in V], [f[::-1] for f in F], m, smooth=True); x += w + r.uniform(.08, .3)
+        sg = lambda x: 2.0 - .18 * (1 - (2 * x / L) ** 2); b.tube([(x, y, sg(x)) for x in np.linspace(-L / 2, L / 2, 13)], .007, 'Rope', 5); x = -L / 2 + .3
+        while x < L / 2 - .7: w = r.uniform(.45, 1.0); cloth(b, x, w, r.uniform(.6, 1.25), sg, y, r.choice(WASH)); x += w + r.uniform(.05, .25)
 
 
 @variants(RF, ['SM_RoofShed', 'SM_RoofGarden_A', 'SM_RoofGarden_B', 'SM_PigeonLoft', 'SM_Skylight', 'SM_BirdNest', 'SM_Weathervane'])

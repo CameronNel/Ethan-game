@@ -48,8 +48,8 @@ def warehouse(b, W, D, H, wallm, rf, doors=1, inside=True):
         with b.at(T(*t), R(a)):
             n = max(2, round(L / 4.2)); hi = [Op(L * (k + .5) / n, H - 4.4, 2.1, 2.5, 'seg') for k in range(n)]; lo = ops if i == 0 else [Op(L * (k + .5) / n, 1.6, 1.9, 2.5, 'seg') for k in range(n) if k % 2]
             wall(b, L, -1.2, 6.4, lo, wallm, th); wall(b, L, 6.4, H, hi, wallm, th)
-            for o in hi: window(b, o, 'Industrial', b.rnd.random() < .6, th=th, trim='Trim', clear=False)
-            for o in lo if i else []: window(b, o, 'Barred', b.rnd.random() < .4, th=th)
+            for o in hi: window(b, o, 'Industrial', b.rnd.random() < .6, th=th, trim='Trim', flat=inside)
+            for o in lo if i else []: window(b, o, 'Barred', b.rnd.random() < .4, th=th, flat=inside)
             if inside: wall_in(b, L, .1, H - .5, sorted(lo, key=lambda o: o.x), wallm, th + .02) if i == 0 else wall_in(b, L, .1, H - .5, [], wallm, th + .02)
             for k in range(n + 1): x = min(max(L * k / n, .3), L - .3); b.box((x, -.12, H / 2 - .8), (.7, .3, H - .2), wallm, .03); b.box((x, -.14, .4), (.85, .4, 1.2), 'AshlarDark', .03)
             b.box((L / 2, -.08, 6.4), (L, .22, .3), 'Trim', .02); repairs(b, L, .6, 6.2, lo, False, .15)
@@ -156,11 +156,9 @@ def localcheck(b):
 
 # ---------------------------------------------------------------- cloth over the streets, arena and yard set pieces
 def cloths(b, L, sag, z=0.0, dens=1.0):
-    r = b.rnd; sg = lambda x: z - sag * (1 - (2 * x / L) ** 2); b.tube([(x, 0, sg(x)) for x in np.linspace(-L / 2, L / 2, 15)], .01, 'Rope', 4); x = -L / 2 + .5
-    while x < L / 2 - 1.0:
-        w, h = r.uniform(.45, 1.05), r.uniform(.6, 1.35); m = r.choice(['Linen', 'Linen', 'Fabric', 'Fabric_Red', 'Fabric_Blue', 'Fabric_Ochre', 'Fabric_Green']); n, k, ph = 7, 5, r.uniform(0, 6); q = n + 1
-        V = [(x + w * u / n, .07 * math.sin(ph + u * 1.3) * v / k + .04 * v / k, sg(x + w * u / n) - h * v / k) for v in range(k + 1) for u in range(n + 1)]; F = [(v * q + u, (v + 1) * q + u, (v + 1) * q + u + 1, v * q + u + 1) for v in range(k) for u in range(n)]
-        b.add(V, F, m, smooth=True); b.add([(a, c + .008, d_) for a, c, d_ in V], [f[::-1] for f in F], m, smooth=True); x += w + r.uniform(.1, .5) / dens
+    from .props import cloth, WASH
+    r = b.rnd; sg = lambda x: z - sag * (1 - (2 * x / L) ** 2); b.tube([(x, 0, sg(x)) for x in np.linspace(-L / 2, L / 2, 21)], .008, 'Rope', 5); x = -L / 2 + .45
+    while x < L / 2 - .9: w = r.uniform(.45, 1.05); cloth(b, x, w, r.uniform(.6, 1.35), sg, 0, r.choice(WASH)); x += w + r.uniform(.08, .4) / dens
 
 
 @variants('Props/Street', ['SM_LaundryLine_5m', 'SM_LaundryLine_3m', 'SM_Bunting_12m'], grime=0)

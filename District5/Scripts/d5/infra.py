@@ -122,7 +122,7 @@ def ironwall(b, i):
 
 @variants(WAL, ['SM_Aqueduct_A', 'SM_Aqueduct_B'])
 def aqueduct(b, i):
-    """North/south boundary: bricked-up aqueduct, 18 m high, 10 m module, playable side -Y."""
+    """North/south boundary: two-tier bricked-up aqueduct, 27 m high, 10 m module, playable side -Y."""
     o = Op(5, .2, 6.6, 12.4, 'round'); o2 = Op(5, 13.6, 1.7, 1.7, 'circ')
     with b.at(T(-5, 0, 0)):
         wall(b, 10, -1.2, 18, [o, o2], 'Ashlar', 1.1); trim_path(b, [(o.x - 3.3, .2), (o.x - 3.3, o.zs)] + o.top[1:-1] + [(o.x + 3.3, o.zs), (o.x + 3.3, .2)], .5, .14, 'Trim'); trim_path(b, o2.loop()[::-1], .3, .1, 'Trim', closed=True); b.box((5, -.12, 12.9), (.8, .5, 1.1), 'Trim', .05)
@@ -133,9 +133,16 @@ def aqueduct(b, i):
         b.pipe([(-2.6, .8, 0), (-2.6, .8, 9.5), (-2.6, 1.2, 9.5)], .28, 'Rust', n=12)
     else:
         with b.at(T(-5, 1.08, 0)): d = Op(5, .2, 2.4, 3.4, 'seg'); doorway(b, d, 'Double', 'WoodPainted_Red', th=.0, hood=False); [b.bar((3.7, -.12, z), (6.3, -.12, z + .2), .05, .22, WP, up=(0, 1, 0)) for z in (.9, 1.8)]
-    b.ring([(o_, 18 + h) for o_, h in CORNICE['heavy']], [(-5, 0), (5, 0), (5, 6), (-5, 6)], 'Trim'); b.quad((-5, 0, 18.02), (5, 0, 18.02), (5, 6, 18.02), (-5, 6, 18.02), 'Flagstone'); b.quad((5, 6, -1.2), (-5, 6, -1.2), (-5, 6, 18), (5, 6, 18), 'Ashlar')
-    for y in (1.0, 4.4): b.box((0, y, 18.8), (10, .5, 1.6), 'Ashlar', .04)
-    gp(b, [(-5, 2.7, 18.9), (5, 2.7, 18.9)], .75); [b.box((x, 2.7, 18.3), (.4, 1.8, .7), 'Trim', .03) for x in (-2.5, 2.5)]
+    b.ring([(o_, 18 + h) for o_, h in CORNICE['heavy']], [(-5, 0), (5, 0), (5, 6), (-5, 6)], 'Trim'); T2 = 27.0                                                              # second tier: out of reach of any roof in the district
+    b.quad((5, 6, -1.2), (-5, 6, -1.2), (-5, 6, T2), (5, 6, T2), 'Ashlar'); up = [Op(2.55, 18.9, 3.1, 6.6, 'round'), Op(7.45, 18.9, 3.1, 6.6, 'round')]
+    with b.at(T(-5, .35, 0)):
+        wall(b, 10, 18, T2, up, 'Ashlar', .8)
+        for o in up: trim_path(b, [(o.x - 1.55, 18.9), (o.x - 1.55, o.zs)] + o.top[1:-1] + [(o.x + 1.55, o.zs), (o.x + 1.55, 18.9)], .3, .1, 'Trim'); b.poly([(p[0], .8, p[1]) for p in o.loop()], ['Rubble', 'BrickSoot'][i])
+    b.quad((-5, -.02, 18.02), (5, -.02, 18.02), (5, .36, 18.3), (-5, .36, 18.3), 'Trim')
+    for x in (-5, 0, 5): b.box((x + (.35 if x < 0 else -.35 if x > 0 else 0), .2, 22.4), (.7 if x else .9, .5, 8.6), 'AshlarDark', .04)
+    b.ring([(o_ - .35, T2 + h) for o_, h in CORNICE['heavy']], [(-5, 0), (5, 0), (5, 6), (-5, 6)], 'Trim'); b.quad((-5, 0, T2 + .02), (5, 0, T2 + .02), (5, 6, T2 + .02), (-5, 6, T2 + .02), 'Flagstone')
+    for y in (1.0, 4.4): b.box((0, y, T2 + .8), (10, .5, 1.6), 'Ashlar', .04)
+    gp(b, [(-5, 2.7, T2 + .9), (5, 2.7, T2 + .9)], .75); [b.box((x, 2.7, T2 + .3), (.4, 1.8, .7), 'Trim', .03) for x in (-2.5, 2.5)]
 
 
 # ---------------------------------------------------------------- internal checkpoint wall

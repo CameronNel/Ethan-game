@@ -5,7 +5,7 @@ from scipy import ndimage
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); TMP = os.environ.get('D5_TMP', '/tmp'); Z = np.load(f'{TMP}/roofs.npz'); S = np.load(f'{TMP}/streets.npz'); D = json.load(open(f'{ROOT}/Data/placements.json')); K = 4.0; N = int(500 * K); X0 = 60; Y0 = 150
 up = lambda a: np.asarray(Image.fromarray(a.astype(np.uint8) * 255).resize((N, N), Image.NEAREST)) > 127
 road, walk, on, roof = up(S['floor']), up(S['R']), up(Z['on']), up(Z['roof']); im = np.zeros((N, N, 3), np.uint8); im[:] = (58, 62, 70); im[walk] = (226, 214, 190); im[roof] = (150, 146, 140); im[on & roof] = (112, 152, 128)
-yy, xx = np.mgrid[0:N, 0:N]; wx, wy = xx / K - 250, yy / K - 250; cv = np.abs(wy - 8 * np.sin(2 * math.pi * (wx - 4 * np.sin(2 * math.pi * wy / 300)) / 380) * (1 - np.clip((wx - 150) / 65, 0, 1) ** 2 * (3 - 2 * np.clip((wx - 150) / 65, 0, 1)))) < 5; im[cv & ~walk & ~roof] = (72, 124, 146)
+yy, xx = np.mgrid[0:N, 0:N]; wx, wy = xx / K - 250, yy / K - 250; cv = np.abs(wy - 8 * np.sin(2 * math.pi * (wx - 4 * np.sin(2 * math.pi * wy / 300)) / 380) * (1 - np.clip((wx - 175) / 65, 0, 1) ** 2 * (3 - 2 * np.clip((wx - 175) / 65, 0, 1)))) < 5; im[cv & ~walk & ~roof] = (72, 124, 146)
 own = up(np.zeros_like(Z['own'], bool)); edge = np.asarray(Image.fromarray(Z['own'].astype(np.int32)).resize((N, N), Image.NEAREST)); e = (edge != np.roll(edge, 1, 0)) | (edge != np.roll(edge, 1, 1)); im[e & roof] = (74, 92, 82)
 W, H = N + 60 + 960, N + 210; P = Image.new('RGB', (W, H), (246, 242, 232)); P.paste(Image.fromarray(im[::-1]), (X0, Y0)); g = ImageDraw.Draw(P)
 def font(s, b=True):

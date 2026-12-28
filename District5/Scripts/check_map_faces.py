@@ -12,7 +12,7 @@ from d5.plan import *
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); TMP = os.environ.get('D5_TMP', '/tmp')
 two_sided = ('Leaf', 'Petal', 'Fabric', 'Smoke', 'Straw', 'Paper', 'Glass_', 'PipeWater', 'Black', 'Rope', 'CanalWater', 'Water')
 i, n = map(int, sys.argv[1].split('/')); K = int(sys.argv[2]) if len(sys.argv) > 2 else 60; rng = np.random.default_rng(i); t0 = time.time()
-bpy.ops.wm.open_mainfile(filepath=f'{ROOT}/Blender/D5_Map.blend'); sc = bpy.data.scenes['D5_Daylight']; bpy.data.scenes.remove(bpy.data.scenes['D5_GoldenHour']); vl = sc.view_layers[0]
+bpy.ops.wm.open_mainfile(filepath=f'{ROOT}/Blender/D5_Map.blend'); sc = bpy.data.scenes['D5_Sunny_24h']; [bpy.data.scenes.remove(s) for s in list(bpy.data.scenes) if s != sc]; bpy.data.collections['VOL_CanalSwim'].hide_render = True; [o.modifiers.clear() for o in sc.objects if o.modifiers]; vl = sc.view_layers[0]
 OB = [o for o in sc.objects if o.type == 'MESH']
 for k, o in enumerate(OB): o.pass_index = k + 1
 for c in ('FX', 'Decals'): bpy.data.collections[c].hide_render = True
@@ -27,7 +27,7 @@ for k in range(K):
     w = ('street', 'roof', 'street', 'canal', 'inside')[k % 5]
     if w == 'street': a, b = Q[rng.integers(len(Q))]; x, y = (b + .5) * .25 - 250, (a + .5) * .25 - 250; eyes.append((w, x, y, height(y) + 1.75))
     elif w == 'roof': a, b = R[rng.integers(len(R))]; eyes.append((w, (b + .5) * px - 250, (a + .5) * px - 250, float(Z['Z'][a, b]) + 1.7))
-    elif w == 'canal': eyes.append((w, *warp(rng.uniform(-225, 225), rng.uniform(-3.5, 3.5)), -1.2))
+    elif w == 'canal': eyes.append((w, *warp(rng.uniform(-245, 245), rng.uniform(-3.5, 3.5)), -1.2))
     else: b = B[(k // 5 * n + i) % len(B)]; eyes.append((w, b['x'] + rng.uniform(-2, 2), b['y'] + rng.uniform(-2, 2), b['z'] + 1.8))
 if len(sys.argv) > 3:                                                        # close-up views around one copy of each listed model
     eyes = []

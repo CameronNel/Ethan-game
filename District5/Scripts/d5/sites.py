@@ -73,13 +73,16 @@ for u, v, m, r in ((-222, 36, 'Laundry_B', 0), (-206.5, 40.5, 'WaterPump', 0), (
 for i_, n, x, y, z in (('S06', 'Treatment area', -4.2, 0, .2), ('S07', 'Family table', 6.4, -2.4, .2), ('S08', 'Large open stone roof', 3, -2, 11.25), ('S09', 'Concealed basement stair', 8.5, 1.4, .2), ('S09', 'Basement workshop', -3, 4.6, bz), ('S14', 'Clinic stairway', 8.5, 6.6, .2), ('S15', 'Basement concealment', -7.5, 2, bz), ('S16', 'Devastated treatment room', -3, -1.4, .2), ('S17', 'Transport wheel-track clue', -2, -10.5, .05), ('S18', 'Farewell and aftermath camera', 2, -5.6, .2), ('S25', 'Ruined clinic return, boy hiding', -8, -4, bz)): anc_b(c, i_, n, x, y, z)
 
 # ------------------------------------------------------------------ checkpoint courtyard: fight and boss arena
+_put, _anc, EX = put, anc, 25.0                                            # this end of the map was drawn with the gate at x = 225
+def put(m, x, *a, **k): return _put(m, x + EX, *a, **k)
+def anc(i, n, x, *a, **k): return _anc(i, n, x + EX, *a, **k)
 for x0, y0, x1, y1 in ((189.5, 19.5, 189.5, 66), (189.5, 66.5, 225, 66.5), (189.5, 19.5, 225, 19.5)):
     n = max(1, round(math.hypot(x1 - x0, y1 - y0) / 10)); r = math.degrees(math.atan2(y1 - y0, x1 - x0))
     for j in range(n):
         gate = (x0 == x1 and j == 2) or (y0 == 19.5 == y1 and j == 1); t = (j + .5) / n; put('CourtyardGate' if gate else 'CourtyardWall_10m', x0 + (x1 - x0) * t, y0 + (y1 - y0) * t, height(y0 + (y1 - y0) * t), r + (180 if r > 45 or y0 < 30 else 0), 'Walls', s=(math.hypot(x1 - x0, y1 - y0) / n / 10, 1, 1), story='S12')
 for i, (x, y, m, r) in enumerate(((197, 28, 'CrateStack', 0), (214, 30, 'CrateStack', 90), (199, 44, 'BarrelStack', 30), (217, 46, 'Machine_Generator', -90), (206, 60, 'CrateStack', 45), (194, 61, 'MetalContainer', 0), (218, 60, 'Wagon_Open', 90), (208, 25, 'Barricade', 20), (202, 52, 'Barricade', 80), (213, 53, 'Barricade', -20), (193, 36, 'Machine_Boiler', 90), (221, 38, 'Machine_CrystalCore', 0), (196, 53, 'TrainingDummy', 40), (221.5, 25, 'WeaponRack', -90))): put(m, x, y, height(y), r, 'StreetProps', story='S13', hide='Crates' if 'Crate' in m else None)
 for x, y in ((191.6, 22), (191.6, 64), (222.6, 22.5), (222.6, 64), (206.5, 21.5), (206.5, 64.5)): put('Lamp_B', x, y, height(y), 0, 'Lamps')
-anc('S12', 'Escape route A: north stair', EAST - 3, 32.5, 0, 180); anc('S12', 'Escape route B: south stair and gate plaza', EAST - 3, -42.5, 0, 180); anc('S13', 'Courtyard fight, boss arena centre', 206, 42, height(42)); anc('S13', 'Boss camera clearance', 206, 42, 12)
+anc('S12', 'Escape route A: north stair', EAST - EX - 3, 32.5, 0, 180); anc('S12', 'Escape route B: south stair and gate plaza', EAST - EX - 3, -42.5, 0, 180); anc('S13', 'Courtyard fight, boss arena centre', 206, 42, height(42)); anc('S13', 'Boss camera clearance', 206, 42, 12)
 
 put('ArenaInlay', 206, 43, height(43) + .01, 0, 'Story', story='S13')
 for x, y, m, r in ((198, 33, 'StonePier_A', 0), (214, 33.5, 'StonePier_Broken', 20), (197.5, 53, 'StonePier_Broken', 70), (214.5, 53, 'StonePier_A', 0), (206, 29.5, 'StonePier_Broken', 45), (206, 57, 'StonePier_A', 0), (194.5, 43, 'StoneWallLow', 90), (218.2, 43, 'StoneWallLow', 90), (201, 24.6, 'StoneWallLow', 0), (212, 61.6, 'StoneWallLow', 0)): put(m, x, y, height(y), r, 'Story', story='S13')
@@ -96,6 +99,7 @@ put('Fountain', 205, -55, 0, 0, 'StreetProps') if False else None
 for i, (m, x, y, r) in enumerate((('Wagon_Smuggler', 196, -104, 82), ('Wagon_Open', 212, -96, 60), ('Wagon_Open', 180, -92, 10), ('Cart_Hand', 187, -120, 200), ('Machine_Crane', 176, -122, 0), ('Machine_Lift', 171, -108, 0), ('CrateStack', 172, -96, 0), ('CrateStack', 174.5, -96.4, 90), ('CrateStack', 216, -118, 0), ('BarrelStack', 216, -122, 0), ('BarrelStack', 205, -132, 90), ('CrateStack', 190, -134, 0), ('TimberPile', 180, -132, 0), ('TimberPile', 180, -134, 0), ('GuardBooth', 219, -84, -90), ('NoticeBoard', 200, -83, 180), ('Sacks', 198.6, -109, 0), ('Crate_A', 194, -109.4, 10), ('Crate_B', 199.2, -101, 80), ('Machine_Boiler', 221, -104, -90), ('Machine_PressureEngine', 221, -112, -90), ('StreetCleaner', 208, -110, 140), ('Machine_Condenser', 220.6, -132, -90))): put(m, x, y, height(y), r, 'Vehicles' if 'agon' in m or 'Cart' in m else 'StreetProps', story='S27', hide='Empty wagons' if 'agon' in m else 'Crates' if 'Crate' in m else None)
 for x, y in ((170, -84), (190, -84), (221, -90), (221, -125), (172, -140), (195, -141), (217, -141)): put('Lamp_F', x, y, height(y), 0, 'Lamps')
 anc('S19', 'Permit check', 209, -24, 0); anc('S19', 'Commercial wagon route', 214, -11.9, 0, 0); anc('S19', 'Reconnaissance viewpoint', 180, -36, 13); anc('S27', 'Covered wagon loading', 196, -101, .8, 82); anc('S27', 'Smuggler farewell', 192, -106, .8); anc('S27', 'Scanner inspection and fade-out', 224, -11.9, 0); anc('CAM', 'Wagon loading and scanner crossing', 186, -78, 7, 40)
+put, anc = _put, _anc
 
 # ------------------------------------------------------------------ quest hub interiors
 co = S['Story_LastCoin']; door(co, 'GlazedShop'); co.add('Sign_TheLastCoin', co.k['fascia'][0], co.k['fascia'][1] - .03, co.k['fascia'][2], 0, 'Signs'); co.add('HangSign_Coin', 6.7, -6.55, 5.4, 0, 'Signs'); hx, hy = 7.23, 6.23
@@ -116,8 +120,8 @@ for i, (x, y, z) in enumerate(((-8, 1.0, 1.02), (8.2, 1.5, 1.02), (10.7, 4.6, .9
 anc_b(cw, 'S24', 'Records cart', -2.4, -4.6)
 dp = depot; dp.add('Sign_CollectionDepot', dp.k['fascia'][0], dp.k['fascia'][1], dp.k['fascia'][2], 0, 'Signs'); fur(dp, [('LaundryCart', 0, -6.2, 80), ('LaundryCart', -4.6, -2, 10), ('LaundryCart', -6.4, -2.2, -10), ('Laundry_B', 5.4, 1.4, 0), ('Laundry_A', 5.4, 3.0, 0), ('Table', -2, 3, 0), ('PaperStack', -2.2, 3, 0, .78), ('PaperStack', -1.4, 1.6, 40), ('Shelf_Goods', -9.8, 1, 90), ('Shelf_Goods', -9.8, 3, 90), ('CrateStack', 8.4, -4.4, 0), ('Barrel_Water', 3.0, 4.6, 0), ('Barrel_Water', 4.0, 4.6, 0), ('MapBoard', 2, 8.55, 0, 1.8), ('Cot', 7, 7.4, 90, 4.2), ('Sacks', -7.4, 5.0, 0), ('Desk', 9.6, 4.6, -90), ('Machine_Boiler', -8.6, -5.6, 90)], z0=.1, story='S25'); anc_b(dp, 'S25', 'Covered laundry cart entry', 0, -7.6); anc_b(dp, 'S25', 'Paper clues', -2, 2); anc_b(dp, 'S26', 'Depot escape route', 0, -9.6)
 for b_, k_ in ((smug, 'S23'), (conf, 'S23'), (depot, 'S25')): fur(b_, [('CeilingLamp', x, 0, 0, b_.H - 1.2) for x in (-b_.W / 4, b_.W / 4)], z0=0)
-for i in range(16): at(pick(['CrateStack', 'BarrelStack', 'TimberPile', 'Barrel_A', 'Crate_A', 'Cart_Hand']), U(118, 212), pick([-146.4, -194.8, -196.8, -220.4]) + U(-.6, .6), 0, pick([0, 90, 180]), 'StreetProps', hide='Crates')
-for u, v in ((118, -145), (142, -145), (170, -145), (196, -195), (150, -196), (120, -196), (175, -196), (214, -170), (214, -200), (140, -224), (180, -224)): at('Lamp_F', u, v, 0, 0, 'Lamps')
+for i in range(26): at(pick(['CrateStack', 'BarrelStack', 'TimberPile', 'Barrel_A', 'Crate_A', 'Cart_Hand']), U(118, 238), pick([-146.4, -194.8, -196.8, -220.4, -222.6]) + U(-.6, .6), 0, pick([0, 90, 180]), 'StreetProps', hide='Crates')
+for u, v in ((118, -145), (142, -145), (170, -145), (196, -195), (150, -196), (120, -196), (175, -196), (214, -170), (214, -200), (140, -222), (180, -222), (222, -222), (240, -196), (240, -170), (222, -145)): at('Lamp_F', u, v, 0, 0, 'Lamps')
 
 c.add('Basement_Clinic', 0, 0, 0, 0, 'Story', story='S09'); om.add('Basement_Training', 0, 0, 0, 0, 'Story', story='S21')
 for i, b in enumerate(b for b in BLD if b.row > 0 and b.row % 2 == 0): (b.add('Drain', pick([-1, 1]) * (b.W / 2 - .3), -b.D / 2 - 1.55, .012, 0, 'StreetProps') if i % 2 == 0 else None)
@@ -131,7 +135,7 @@ for b in BLD:                                                              # lad
 # cloth lines and bunting strung across streets, alleys and the market
 n = 0
 for h in (1, -1):
-    for k in range(0, 13):
+    for k in range(ROWS - 1):
         f, back, _ = row(k); L = [b for b in BLD if b.half == h and b.row == k]; O = [b for b in BLD if b.half == h and b.row == (k + 1)]
         for b in L:
             q = [o for o in O if abs(o.u - b.u) < 5]; n += 1
@@ -140,18 +144,24 @@ for h in (1, -1):
 for i, (u, v, z, r) in enumerate([(-45, 27 + 0, 7.5, 0), (-24, 36, 7.6, 20), (-24, 26, 7.4, -20), (-45, 35, 7.5, 10), (-10, 17, 7.0, 0), (6, 27, 7.2, 90), (-10, 74, 8.0, 0), (-10, 90, 8.4, 0), (-10, 112, 8.2, 0), (-10, 58, 8.6, 0), (-130, 52, 8.0, 0), (-130, 46, 8.2, 0), (110, 47, 8.0, 0), (110, 30, 8.3, 0), (-10, -24, 8.0, 0), (-10, -45, 8.2, 0)]): at('Bunting_12m', u, v, z, r, 'Market', s=(.8 if abs(u) in (10, 130, 110) and v != 17 else 1.0, 1, 1))
 
 # ------------------------------------------------------------------ perimeter trees, chalk, puddles, stains, posters
-for i in range(74):
-    u = -230 + 6.2 * i
-    for s in (-1, 1):
-        if s < 0 and u > 112: continue
-        q = rnd.random(); v = s * 236
-        x, y = warp(u, v); y = s * U(234.5, 239.5); m = pick(['Tree_Green', 'Tree_Plum', 'Tree_Rust', 'Shrub', 'Shrub']) if q < .52 else pick(['CrateStack', 'Outhouse', 'RubblePile', 'BarrelStack', 'WheelBroken', 'TimberPile', 'Bench_A', 'Planter_A']) if q < .75 else None
-        if m: put(m, x, y, height(v), U(0, 360) if 'Tree' in m or 'Sh' in m else 0 if s < 0 else 180, 'Trees' if 'Tree' in m or 'Sh' in m else 'StreetProps')
-for i in range(40): v = -230 + 11.8 * i; put(pick(['RubblePile', 'Shrub', 'BarrelStack', 'Tree_Rust', 'Shrub']), -236.8 + U(-.8, 1.5), v, height(v), U(0, 360), 'Trees') if abs(v - 6) > 9 and rnd.random() < .6 else None
+def on_roofless(x, y, g): return all(max(abs(cosd(b.rz) * (x - b.x) + sind(b.rz) * (y - b.y)) - b.W / 2, abs(-sind(b.rz) * (x - b.x) + cosd(b.rz) * (y - b.y)) - b.D / 2) > g for b in BLD if abs(b.x - x) < 25 and abs(b.y - y) < 25)
+for s in (-1, 1):                                                          # the ground between the last houses and the aqueducts: gardens, sheds, wash lines and a perimeter street
+    for i in range(80):
+        u = -243 + 6.1 * i
+        if (s < 0 and u > 110) or any(abs(u - q) < 6 for q in AVENUES) or any(abs(u - q) < 3.6 for q in LANES): continue
+        y0 = abs(warp(u, s * 228)[1]); x = warp(u, s * 236)[0]; y = y0 + 3.2; j = 0
+        while y < SIDE - 6.2:
+            q = (i * 5 + j * 3) % 11; m = ['Tree_Green', 'Shrub', 'Laundry_A', 'Tree_Plum', 'Planter_A', 'Outhouse', 'Shrub', 'Tree_Rust', 'CrateStack', 'WaterPump', 'Bench_A'][q]
+            if on_roofless(x, s * y, 2.6): put(m, x + U(-1, 1), s * (y + U(-.5, .5)), height(s * 236), U(0, 360) if 'Tree' in m or 'Sh' in m else 0 if s < 0 else 180, 'Trees' if 'Tree' in m or 'Sh' in m else 'StreetProps', hide={'Outhouse': 'Outhouses', 'Laundry_A': 'Hanging laundry', 'CrateStack': 'Crates'}.get(m))
+            y += 5.2; j += 1
+        if i % 3 == 0: put('Lamp_F', x, s * (SIDE - 2.2), height(s * 236), 90 if s < 0 else -90, 'Lamps')
+        elif i % 3 == 1: put(pick(['CrateStack', 'BarrelStack', 'RubblePile', 'TimberPile', 'WheelBroken', 'Shrub', 'Bench_A']), x, s * (SIDE - 1.9), height(s * 236), 0 if s < 0 else 180, 'StreetProps')
+for u, v, m, r in ((-242, 18, 'Tree_Green', 0), (-240, 26, 'Shrub', 0), (-243, 32, 'Outhouse', 90), (-236, 17, 'Bench_A', 0), (-234, 28, 'Planter_A', 90), (-240, 39, 'Tree_Rust', 40), (-233, 21, 'WaterPump', 90)): at(m, u, v, 0, r, 'StreetProps')
+for i in range(42): v = -241 + 11.8 * i; put(pick(['RubblePile', 'Shrub', 'BarrelStack', 'Tree_Rust', 'Shrub']), WEST + 3.2 + U(-.8, 1.5), v, height(v), U(0, 360), 'Trees') if abs(v - 6) > 9 and rnd.random() < .6 else None
 DEC = ['Puddle_A', 'Puddle_B', 'Mud', 'Damp_B', 'TrampledFlowers', 'PawPrints', 'Damp_A', 'Moss_A', 'Moss_B', 'Crack_A', 'Crack_B']
 for i in range(150):
     if i % 3 == 0: u, v = pick(AVENUES) + U(-1.8, 1.8), U(-228, 228)
-    else: k = rnd.randrange(0, 13, 2); u, v = U(-230, 210), pick([-1, 1]) * (row(k)[0] - U(1.4, 3.8) - (1.5 if k == 0 else 0))
+    else: k = rnd.randrange(0, 13, 2); u, v = U(-240, 234), pick([-1, 1]) * (row(k)[0] - U(1.4, 3.8) - (1.5 if k == 0 else 0))
     if any(z[0] < u < z[2] and z[1] < v < z[3] for n, z in ZONES.items() if n in ('hero_house', 'hero_tower')) : continue
     if ZONES['warehouses'][0] < u and v < -140 or abs(v) > 226: continue
     at('Decal_' + DEC[i % len(DEC)], u, v, .012, U(0, 360) if i % 3 else 90 + U(-8, 8), 'Decals')
@@ -164,6 +174,42 @@ for i, b in enumerate(b for b in BLD if b.row >= 0):
     if i % 3 == 0: b.add('Decal_' + PO[i // 3 % 3], pick([-1, 1]) * (b.W / 2 - .55), -b.D / 2 - .13, 1.75, U(-2, 2), 'Decals', rx=90)
     if i % 5 == 0: b.add('Decal_' + PO[i % 3], b.W / 2 + .03, -b.D / 2 + 1.0, 1.7, 90, 'Decals', rx=90)
 for y in (-17.2, 17.2, -24, -30, 24): put('Decal_Restricted', EAST - 1.55 if abs(y) < 20 else EAST - .62, y, 2.2, -90, 'Decals', rx=90, story='S19')
+
+# ------------------------------------------------------------------ weeds, litter, banners, lanterns, mended machines
+for n, b in enumerate(b for b in BLD if b.m != 'Landmark_ClockTower'):
+    dx = (b.k.get('door') or [0])[0]
+    for j in range(3):
+        w = 'Weeds_' + 'ABC'[(n + j) % 3]; q = (n * 7 + j * 5) % 9
+        if q < 4: q = pick([-1, 1]); b.add(w, q * (b.W / 2 + .02), U(-b.D / 2 + 1.2, b.D / 2 - 1.2), 0, 90 * q, 'Plants')
+        elif q < 7: b.add(w, U(-b.W / 2 + 1.2, b.W / 2 - 1.2), b.D / 2 + .02, 0, 180, 'Plants')
+        elif b.row != 0:
+            x = U(-b.W / 2 + 1.1, b.W / 2 - 1.1)
+            if abs(x - dx) > 2.0: b.add(w, x, -b.D / 2 - .06, 0, 0, 'Plants')
+    if n % 4 == 0: b.add('LeafLitter_' + 'AB'[n // 4 % 2], U(-b.W / 2, b.W / 2), pick([-b.D / 2 - .7, b.D / 2 + .8]), .012, U(0, 360), 'Plants')
+    if b.row > 0 and n % 8 == 3: b.add('Machine_MendedRegulator', U(-b.W / 2 + 1.5, b.W / 2 - 1.5), b.D / 2 + .1, .35, 180, 'Machinery')
+    av = [s for s in (-1, 1) if any(abs(b.u + (s if b.face == '-v' else -s) * (b.W / 2 + 4.5) - a) < .2 for a in AVENUES)]
+    if b.row >= 0 and av:
+        if n % 2 == 0: b.add('Banner_' + ['CogAndShard', 'TwoKeys', 'Heron'][n // 2 % 3], av[0] * (b.W / 2 + .03), -b.D / 2 + 1.0, 7.4, 90 * av[0], 'Signs')
+        elif n % 5 == 0: b.add('GhostSign_' + pick(['LampOil', 'Boots', 'Loaves', 'Clocks']), av[0] * (b.W / 2 + .02), .6, 9.4, 90 * av[0], 'Signs')
+for i, (g0, g1, vc) in enumerate(YARD):
+    c = (g0 + g1) / 2; at('GrassPatch_' + 'AB'[i % 2], c, vc + U(-3, 3), .0, U(0, 360), 'Plants')
+    if g1 - g0 > 4.5: at('GrassPatch_' + 'BA'[i % 2], c, vc + 4 * pick([-1, 1]), 0, U(0, 360), 'Plants'); at('Machine_MendedPump', c + (g1 - g0) / 2 - 1.1, vc + .4, 0, 90, 'Machinery')
+for e in [e for e in OUT if 'SM_Tree_' in e['model']]: [put('LeafLitter_' + 'AB'[j], e['loc'][0] + U(-1.6, 1.6), e['loc'][1] + U(-1.6, 1.6), e['loc'][2] + .012 + .004 * j, U(0, 360), 'Plants') for j in (0, 1)]
+for s in (-1, 1):
+    for i in range(150):
+        u = U(-243, 236 if s > 0 else 108); x, y0 = warp(u, s * 228); y = s * U(abs(y0) + 1.5, SIDE - 1.5)
+        if min(abs(u - q) for q in AVENUES) > 6 and min(abs(u - q) for q in LANES) > 3.6 and abs(y) < SIDE - 5.6 and on_roofless(x, y, 1.6): put('GrassPatch_' + 'AB'[i % 2], x, y, height(s * 236), U(0, 360), 'Plants', s=round(U(.8, 1.25), 2))
+for i in range(26): u, v = U(-243, -206), U(31.5, 43.5); at('GrassPatch_' + 'AB'[i % 2], u, v, 0, U(0, 360), 'Plants')
+for i in range(46): u = (-46 + U(-14, 14)) if i < 16 else (4 + U(-12, 12)) if i < 24 else U(-235, 235); at('FloatLantern_' + 'AB'[i % 2], u, U(-3.4, 3.4), -1.8, U(0, 360), 'Canal', tag='float')
+for i, (u, v, z, r) in enumerate([(-45, 24.2, 6.6, 0), (-45, 38, 6.6, 0), (-24, 31, 6.8, 90), (6, 22, 6.6, 0), (6, 38, 6.6, 0), (-10, 21, 7.2, 0), (-10, 40, 7.4, 0), (-10, 66, 7.4, 0), (-10, 82, 7.6, 0), (-10, 100, 7.4, 0), (-10, -36, 7.4, 0), (-10, -60, 7.4, 0), (-130, 64, 7.4, 0), (-130, -40, 7.4, 0), (110, 60, 7.4, 0), (110, -40, 7.4, 0)]): at('LanternString_12m', u, v, z, r, 'Lamps', s=(.78 if abs(u) in (10, 130, 110) else 1.0, 1, 1))
+n = 0
+for h in (1, -1):
+    for k in range(1, ROWS - 1, 2):
+        f = row(k)[0]
+        for b in [b for b in BLD if b.half == h and b.row == k]:
+            n += 1
+            if n % 5 == 0: v = h * (f + STREET / 2); x, y = warp(b.u + U(2.2, 3.4), v); put('LanternString_5m', x, y, height(v) + 5.2, theta(b.u, v) + 90, 'Lamps')
+put('CanalSwimVolume', 0, 0, 0, 0, 'VOL_CanalSwim')
 
 # ------------------------------------------------------------------ airships and the world beyond the walls
 put('Airship_Transport', -17, 196, 97, 10, 'Airships', tag='hero'); put('Airship_Patrol', 2, 345, 92, 6, 'Airships', tag='hero'); put('Airship_Patrol', 150, -120, 105, 20, 'Airships')

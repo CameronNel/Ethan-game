@@ -16,6 +16,10 @@ TILE = {}
 GRAIN = {'WoodDark', 'WoodPlank', 'WoodPainted_Green', 'WoodPainted_Red', 'WoodPainted_Blue', 'WoodPale'}
 
 
+# separate stones and tiles: each takes its own piece of the scan
+JIT = {'StoneBlock', 'StoneBlockWarm', 'StoneBlockDark', 'Trim', 'TrimDark', 'SlateTile', 'ClayTile', 'RoofSlab', 'Iron', 'Brass', 'Copper', 'BrickRed'}
+
+
 def T(x=0, y=0, z=0):
     return Matrix.Translation((x, y, z))
 
@@ -416,7 +420,8 @@ class MB:
         for i, u in enumerate(s.UV):
             if u is not None:
                 uv[start[i]:start[i] + cnt[i]] = u
-        off = np.array([(ft * 7.31 % 1, ft * 3.77 % 1) if g is not None else (0, 0) for ft, g in zip(s.FT, s.FG)]).reshape(-1, 2)
+        jit = np.array([m in JIT for m in s.mats])[np.array(s.FM)]
+        off = np.array([(ft * 7.31 % 1, ft * 3.77 % 1) if g is not None or j else (0, 0) for ft, g, j in zip(s.FT, s.FG, jit)]).reshape(-1, 2)
         ts = np.array([TILE.get(m, 2.0) for m in s.mats])[np.array(s.FM)]
         uv = uv / ts[fi][:, None] + off[fi]
         l = me.uv_layers.new(name='UVMap'); l.data.foreach_set('uv', uv.astype(np.float32).ravel())

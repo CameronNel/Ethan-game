@@ -18,8 +18,8 @@ def ground(x, y, far=2.5):
 
 
 # one patrol route per street, the quays and avenues included
-STREETS = [(f'Street_{"N" if s > 0 else "S"}{j + 1}', [(u, s * (QUAY + PERIOD * j + 2 * DEPTH + ALLEY + STREET / 2)) for u in range(-228, 213, 20)]) for s in (1, -1) for j in range(6)] + [(f'Quay_{"North" if s > 0 else "South"}', [(u, s * 9) for u in range(-228, 213, 20)]) for s in (1, -1)]
-STREETS += [(f'Avenue_{i + 1}', [(u, v) for v in range(-228, 229, 20)]) for i, u in enumerate(AVENUES)] + [(f'Lane_{i + 1}', [(u, v) for v in range(-228, 229, 20)]) for i, u in enumerate(LANES)]; short = []
+STREETS = [(f'Street_{"N" if s > 0 else "S"}{j + 1}', [(u, s * (QUAY + PERIOD * j + 2 * DEPTH + ALLEY + STREET / 2)) for u in range(-238, 236, 20)]) for s in (1, -1) for j in range(6)] + [(f'Quay_{"North" if s > 0 else "South"}', [(u, s * 9) for u in range(-238, 236, 20)]) for s in (1, -1)]
+STREETS += [(f'Avenue_{i + 1}', [(u, v) for v in range(-240, 241, 20)]) for i, u in enumerate(AVENUES)] + [(f'Lane_{i + 1}', [(u, v) for v in range(-240, 241, 20)]) for i, u in enumerate(LANES)]; short = []
 for n, L in STREETS:
     k = 0
     for u, v in L:

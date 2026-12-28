@@ -24,7 +24,7 @@ def lines(brk, step):
 
 
 def ground():
-    ub = [WEST, EAST] + [x for q in BLOCKS for x in q] + [a + s * 2.5 for a in AVENUES for s in (-1, 1)] + [a + s * 4.5 for a in AVENUES for s in (-1, 1)] + [l + s * 2.25 for l in LANES for s in (-1, 1)] + [-54.75, 15, 166, 187]
+    ub = [WEST, EAST] + [x for q in BLOCKS for x in q] + [a + s * 2.5 for a in AVENUES for s in (-1, 1)] + [a + s * 4.5 for a in AVENUES for s in (-1, 1)] + [l + s * 2.25 for l in LANES for s in (-1, 1)] + [-54.75, 15, 191, 212]
     half = [CANAL, 6.2, 11.2, QUAY, SIDE]
     for k in range(ROWS): f, bk, d = row(k); half += [f, bk, f + d * .7]
     U_ = lines(ub, 2.3); V_ = lines([s * x for s in (-1, 1) for x in half] + [-146, -78.5, 78.5], 2.3); nu, nv = len(U_), len(V_)
@@ -44,11 +44,11 @@ def ground():
             u, v = (U_[i] + U_[i + 1]) / 2, (V_[j] + V_[j + 1]) / 2; a = abs(v); h = 0.0
             if a < CANAL: mat[i, j] = None; continue
             av = min(AVENUES, key=lambda q: abs(q - u)); da = abs(u - av); st = next((q for q in streets if q[0] < a < q[1]), None); al = any(p < a < q for p, q in alleys)
-            if u > 212 or a > 228 or u < -234: m = 'Cobble' if (a < 40 or u > 212) else 'Dirt'
+            if u > 237 or a > 228 or u < -244: m = 'Cobble' if a < 40 or u > 237 or a > 242.5 or (v < 0 and u > 113) or da < 4.5 or any(abs(u - q) < 2.25 for q in LANES) else 'Dirt'
             elif inz('clinic', u, v): m = 'Dirt' if a > 32 and (int(u * .7) + int(v * .6)) % 5 else 'Flagstone'
             elif inz('court', u, v): m = 'Flagstone'
-            elif inz('yard', u, v): m = 'Dirt' if ((u - 196) / 17) ** 2 + ((v + 112) / 22) ** 2 < 1 else 'Cobble'
-            elif inz('scanner', u, v): m = 'CobbleWarm' if 197 < u < 215 else 'Flagstone'
+            elif inz('yard', u, v): m = 'Dirt' if ((u - 221) / 17) ** 2 + ((v + 112) / 22) ** 2 < 1 else 'Cobble'
+            elif inz('scanner', u, v): m = 'CobbleWarm' if 222 < u < 240 else 'Flagstone'
             elif PLAZA[0] < u < PLAZA[2] and PLAZA[1] < v < PLAZA[3]: m = 'CobbleWarm' if da < 4.5 else 'Flagstone'
             elif da < 4.5 and not (a > 146 and u > 100 and v < 0):
                 m = 'CobbleWarm'
@@ -58,7 +58,7 @@ def ground():
             else: m = 'Cobble'
             if a < QUAY:
                 m, h = ('Trim', 0.0) if a < 6.2 else ('CobbleWarm', 0.0) if a < 11.2 else ('Flagstone', .12)
-                if h and any(abs(u - q) < 4.5 for q in AVENUES) or (h and (u > 187 or inz('checksquare', u, v))): m, h = 'CobbleWarm', 0.0
+                if h and any(abs(u - q) < 4.5 for q in AVENUES) or (h and (u > 212 or inz('checksquare', u, v))): m, h = 'CobbleWarm', 0.0
             c = [inside[i, j], inside[i + 1, j], inside[i + 1, j + 1], inside[i, j + 1]]
             if c[0] >= 0 and all(q == c[0] for q in c): m = None
             mat[i, j], dz[i, j] = m, h
@@ -74,10 +74,23 @@ def ground():
                     if h:                                     # kerb faces toward every lower neighbour
                         for (a, c), (p, r) in zip(((i, j - 1), (i + 1, j), (i, j + 1), (i - 1, j)), ((0, 1), (1, 2), (2, 3), (3, 0))):
                             if 0 <= a < nu - 1 and 0 <= c < nv - 1 and dz[a, c] < h and (mat[a, c] is not None): b.poly([(q[p][0], q[p][1], q[p][2] - h), (q[r][0], q[r][1], q[r][2] - h), q[r], q[p]], 'Trim')
+            # kerb stones: every edge where paving meets another surface or drops a step
+            rk = np.random.default_rng(ci * 9 + cj)
+            def kerb(p, q, mt='Trim', w=.24, up=.022):
+                p, q = np.array(p), np.array(q); L = np.linalg.norm(q - p); k = max(1, round(L / .85)); d = (q - p) / L; e = np.array((-d[1], d[0], 0)) * w
+                for t in range(k):
+                    a, c = p + (q - p) * (t / k) + d * .006, p + (q - p) * ((t + 1) / k) - d * .006; h = up + rk.uniform(-.006, .008); bv = .012; lo = np.array((0, 0, -.05)); hi = np.array((0, 0, h)); hb = np.array((0, 0, h - bv)); o = [a, c, c + e, a + e]; i_ = [a + d * bv + e / w * bv, c - d * bv + e / w * bv, c - d * bv + e * (1 - bv / w), a + d * bv + e * (1 - bv / w)]
+                    b.add([tuple(x + lo) for x in o] + [tuple(x + hb) for x in o] + [tuple(x + hi) for x in i_], [(8, 9, 10, 11)] + [(4 + j, 4 + (j + 1) % 4, 8 + (j + 1) % 4, 8 + j) for j in range(4)] + [(j, (j + 1) % 4, 4 + (j + 1) % 4, 4 + j) for j in range(4)], mt)
+            for i in range(i0, i1):
+                for j in range(j0, j1):
+                    if mat[i, j] != 'Flagstone' or abs((V_[j] + V_[j + 1]) / 2) < 6.2: continue
+                    h = dz[i, j]; q = [(X[a, c], Y[a, c], Z[a, c] + h) for a, c in ((i, j), (i + 1, j), (i + 1, j + 1), (i, j + 1))]
+                    for (a, c), (p, r) in zip(((i, j - 1), (i + 1, j), (i, j + 1), (i - 1, j)), ((0, 1), (1, 2), (2, 3), (3, 0))):
+                        if 0 <= a < nu - 1 and 0 <= c < nv - 1 and mat[a, c] in ('Cobble', 'CobbleWarm', 'Dirt') and dz[a, c] <= h: kerb(q[p], q[r])
             save(n, b); names.append(n)
     # canal: walls, floor, coping, then the water sheet
     for ci, (i0, i1) in enumerate(zip(cu, cu[1:])):
-        reset(); b = MB(ci); us = U_[i0:i1 + 1] + ([250, 275, 300, 330] if ci == 7 else [])
+        reset(); b = MB(ci); us = U_[i0:i1 + 1] + ([275, 300, 325, 355] if ci == 7 else [])
         for ua, uc in zip(us, us[1:]):
             for s in (-1, 1):
                 pa, pc = [warp(q, s * CANAL) if q > WEST else (WEST - .3, warp(q, s * CANAL)[1]) for q in (ua, uc)]; w = [(pa[0], pa[1], -5), (pc[0], pc[1], -5), (pc[0], pc[1], .0), (pa[0], pa[1], .0)]; b.poly(w if s < 0 else w[::-1], 'CanalStone') if False else b.poly(w[::-1] if s < 0 else w, 'CanalStone')
@@ -85,12 +98,12 @@ def ground():
             a0, a1, c0, c1 = warp(ua, -5), warp(ua, 5), warp(uc, -5), warp(uc, 5); b.poly([(*a0, -5), (*c0, -5), (*c1, -5), (*a1, -5)], 'CanalStone')
         if ci == 0: a0, a1 = warp(WEST, -5), warp(WEST, 5); b.poly([(WEST - .28, a0[1], -5), (WEST - .28, a1[1], -5), (WEST - .28, a1[1], .1), (WEST - .28, a0[1], .1)][::-1], 'CanalStone')
         save(f'SM_CanalBed_{"ABCDEFGH"[ci]}', b, 'Infrastructure/Canal'); names.append(f'SM_CanalBed_{"ABCDEFGH"[ci]}')
-    reset(); b = MB(1); us = U_ + [250, 275, 300, 330]
+    reset(); b = MB(1); us = U_ + [275, 300, 325, 355]
     for ua, uc in zip(us, us[1:]):
         for va, vc in ((-5, -1.7), (-1.7, 1.7), (1.7, 5)): b.poly([(*warp(ua, va), -1.8), (*warp(uc, va), -1.8), (*warp(uc, vc), -1.8), (*warp(ua, vc), -1.8)], 'Water')
     save('SM_CanalWater', b, 'Infrastructure/Canal'); names.append('SM_CanalWater')
     reset(); b = MB(2)
-    for x0, y0, x1, y1 in ((-900, 241, 1100, 1100), (-900, -1100, 1100, -241), (-900, -241, -250.4, 241), (224, 5, 1100, 241), (224, -241, 1100, -5), (330, -5, 1100, 5)):
+    for x0, y0, x1, y1 in ((-900, 249, 1100, 1100), (-900, -1100, 1100, -249), (-900, -249, -260.4, 249), (249, 5, 1100, 249), (249, -249, 1100, -5), (355, -5, 1100, 5)):
         for x in np.linspace(x0, x1, 9)[:-1]: w = (x1 - x0) / 8; b.quad((x, y0, -.35), (x + w, y0, -.35), (x + w, y1, -.35), (x, y1, -.35), 'Dirt')
     b.quad((EAST, 5, .01), (EAST + 60, 5, .01), (EAST + 60, 40, .01), (EAST, 40, .01), 'Flagstone'); b.quad((EAST, -40, .01), (EAST + 60, -40, .01), (EAST + 60, -5, .01), (EAST, -5, .01), 'Flagstone')
     save('SM_FarGround', b); names.append('SM_FarGround'); json.dump(names, open(f'{ROOT}/Data/ground.json', 'w')); print('ground pieces', len(names), 'grid', nu, nv)
@@ -98,7 +111,7 @@ def ground():
 
 def build_map():
     from d5.light import setups
-    reset(); sc = bpy.context.scene; sc.name = 'D5_Daylight'; root = bpy.data.collections.new('D5_District5'); sc.collection.children.link(root)
+    reset(); sc = bpy.context.scene; sc.name = 'D5_Sunny_24h'; root = bpy.data.collections.new('D5_District5'); sc.collection.children.link(root)
     items = [dict(id=n, model=n, loc=[0, 0, 0], rot=[0, 0, 0], scale=1, col='Ground' if 'Canal' not in n else 'Canal') for n in json.load(open(f'{ROOT}/Data/ground.json'))] + P['placements']; cols = {}; mesh = {}
     info = lambda n: json.load(open(f'{ROOT}/Data/models/{n}.json'))
     for n in sorted({e['model'] for e in items}):
@@ -113,7 +126,7 @@ def build_map():
             if e.get(k): o['d5_' + k] = e[k]
     ac = bpy.data.collections.new('StoryAnchors'); root.children.link(ac)
     for i, a in enumerate(P['anchors']): o = bpy.data.objects.new(f"ANC_{a['id']}_{i:03d}", None); o.empty_display_type = 'ARROWS'; o.empty_display_size = .6; o.location = a['loc']; o.rotation_euler[2] = math.radians(a['yaw']); o['d5_story'] = a['id']; o['d5_name'] = a['name']; o['d5_note'] = a['note']; ac.objects.link(o)
-    for c in ('STATE_Clinic_Devastated', 'STATE_Bunkers_Finished'): cols[c].hide_render = True; cols[c].hide_viewport = True
+    for c in ('STATE_Clinic_Devastated', 'STATE_Bunkers_Finished', 'VOL_CanalSwim'): cols[c].hide_render = True; cols[c].hide_viewport = True
     setups(sc, root); bpy.ops.wm.save_as_mainfile(filepath=f'{BLEND}/D5_Map.blend', compress=True); bpy.ops.file.make_paths_relative(); bpy.ops.wm.save_mainfile(compress=True)
     print('map objects', len(items), 'models', len(mesh), 'size %.1f MB' % (os.path.getsize(f'{BLEND}/D5_Map.blend') / 1e6))
 

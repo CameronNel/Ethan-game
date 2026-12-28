@@ -37,6 +37,7 @@ else:
     need = max((X * math.cos(az) + Y * math.sin(abs(az))) / 2 / hf, (H * math.cos(el) + Y * math.sin(el)) / 2 / (hf / asp)) * .8
     cam.location = tgt + Vector((-math.sin(az) * math.cos(el), -math.cos(az) * math.cos(el), math.sin(el))) * need
 cam.rotation_euler = (tgt - cam.location).to_track_quat('-Z', 'Y').to_euler(); cam.data.clip_end = 2000
-sc.render.engine = 'CYCLES'; sc.cycles.samples = int(arg('--spp', 24)); sc.cycles.use_denoising = True; sc.cycles.max_bounces = 5; sc.cycles.transparent_max_bounces = 12
+for k_, v_ in (('d5_lamps', '--lamps'), ('d5_windows', '--windows'), ('d5_wet', '--wet'), ('d5_wind', '--wind'), ('d5_time', '--time')): sc[k_] = float(arg(v_, 0))
+sc.render.engine = 'CYCLES'; sc.cycles.samples = int(arg('--spp', 24)); sc.cycles.use_denoising = True; sc.cycles.max_bounces = 5; sc.cycles.transparent_max_bounces = 12; sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = .06; sc.render.use_simplify = True; sc.cycles.texture_limit_render = '1024'
 sc.view_settings.view_transform = 'AgX'; sc.view_settings.exposure = float(arg('--exp', 0)); sc.render.filepath = os.path.abspath(A[1]); sc.render.image_settings.file_format = 'JPEG' if A[1].endswith('jpg') else 'PNG'; bpy.ops.render.render(write_still=True)
 print('OK', len(names), 'models', X, Y, H)

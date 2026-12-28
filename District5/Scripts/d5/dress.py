@@ -11,10 +11,10 @@ def anc_b(b, id_, name, x, y, z=0.2, rz=0.0, note=''): anc(id_, name, *b.loc(x, 
 
 
 # ------------------------------------------------------------------ boundary walls, gate and tower
-for i in range(49): y = -240 + 10 * i; put('IronWall_Buttress' if i % 5 == 2 else 'IronWall_A' if i % 2 else 'IronWall_B', WEST, y, 0, 90, 'Walls')
-for i in range(47):
-    x = -230 + 10 * i
-    if x < 226: put(['Aqueduct_A', 'Aqueduct_B'][i % 4 == 1], x, SIDE, 0, 0, 'Walls'); put(['Aqueduct_A', 'Aqueduct_B'][i % 4 == 3], x, -SIDE, 0, 180, 'Walls')
+for i in range(51): y = -250 + 10 * i; put('IronWall_Buttress' if i % 5 == 2 else 'IronWall_A' if i % 2 else 'IronWall_B', WEST, y, 0, 90, 'Walls')
+for i in range(50):
+    x = -245 + 10 * i
+    put(['Aqueduct_A', 'Aqueduct_B'][i % 4 == 1], x, SIDE, 0, 0, 'Walls'); put(['Aqueduct_A', 'Aqueduct_B'][i % 4 == 3], x, -SIDE, 0, 180, 'Walls')
 for s in (-1, 1):
     for i in range(23): y = 22.5 + 10 * i; put('CheckWall_Stair' if y in (72.5, 32.5 if s > 0 else 42.5) else 'CheckWall_10m', EAST, s * y, 0, -90, 'Walls')
 put('ScannerTower', EAST, 0, 0, -90, 'Gate')
@@ -34,25 +34,25 @@ for m, x, y, r in (('ScannerConsole', 16.8, 6, -90), ('ScannerConsole', 16.8, 0,
 anc('S11', 'Research room, scanner data', EAST + 14, 0, 25.02, 180); anc('CAM', 'Tower convergence shot', EAST - 34, 30, 22, -40)
 
 # ------------------------------------------------------------------ canal: bridges, rails, steps, boats
-BR = [(a, 'Stone', 4.9) for a in AVENUES] + [(-190, 'Iron', 2.8), (50, 'Iron', 2.8), (-70, 'Covered', 2.7), (165, 'Wood', 1.6), (-162, 'Wood', 1.6), (20, 'Wood', 1.6), (205, 'Iron', 2.8)]
+BR = [(a, 'Stone', 4.9) for a in AVENUES] + [(-190, 'Iron', 2.8), (50, 'Iron', 2.8), (-70, 'Covered', 2.7), (165, 'Wood', 1.6), (190, 'Wood', 1.6), (-162, 'Wood', 1.6), (20, 'Wood', 1.6), (230, 'Iron', 2.8)]
 for u, t, w in BR: at('Bridge_' + t, u, 0, 0, 0, 'Bridges', hide='Beneath bridges'); at('Jetty', u + .3, 3.8, -1.55, 0, 'Canal', hide='Beneath bridges')
 for i, u in enumerate(VIAD): at('Viaduct_Canal', u, 0, 0, 0, 'RoofRoutes')
-steps = [(-205, 1), (-150, -1), (-112, 1), (-52, 1), (-30, -1), (34, 1), (70, -1), (128, 1), (150, -1), (190, 1)]; block = [(u, w, s) for u, t, w in BR for s in (-1, 1)] + [(u, 2.4, s) for u in VIAD for s in (-1, 1)]
+steps = [(-205, 1), (-150, -1), (-112, 1), (-52, 1), (-30, -1), (34, 1), (70, -1), (128, 1), (150, -1), (178, 1), (208, 1)]; block = [(u, w, s) for u, t, w in BR for s in (-1, 1)] + [(u, 2.4, s) for u in VIAD for s in (-1, 1)]
 for u, s in steps: at('CanalSteps', u, s * 4.22, 0, 0 if s > 0 else 180, 'Canal'); block.append((u - s * 2.6, 1.0, s))
-lad = [(u, s) for s in (-1, 1) for u in range(-222, 215, 38)]
+lad = [(u, s) for s in (-1, 1) for u in range(-232, 240, 38)]
 lad = [(u + 7 * (s > 0), s) for u, s in lad]
 for u, s in lad:
     if min(abs(u - q[0]) - q[1] for q in block if q[2] == s) > 1.5 and min([abs(u - q[0]) for q in steps if q[1] == s]) > 6: at('CanalLadder', u, s * 4.98, 0, 0 if s > 0 else 180, 'Canal'); block.append((u, .55, s))
 for s in (-1, 1):
-    u = -237.0
-    while u < 219:
+    u = -247.0
+    while u < 244:
         if all(abs(u + 1.4 - q[0]) > q[1] + 1.55 for q in block if q[2] == s): at('CanalRail_3m', u + 1.5, s * 5.42, 0, 0, 'Canal'); u += 2.98
         else: u += .5
-    for i, u in enumerate(range(-228, 215, 17)):
+    for i, u in enumerate(range(-238, 240, 17)):
         if all(abs(u - q[0]) > q[1] + .8 for q in block if q[2] == s): at(['Lamp_A', 'Lamp_B', 'Lamp_C'][i // 9 % 3], u, s * 5.95, 0, 90 if s > 0 else -90, 'Lamps')
-    for u in range(-215, 215, 23): at('MooringPost', u + 4 * s, s * 5.15, 0, 0, 'Canal'); at('SewerOutfall', u + 9, s * 5.05, -.95, 0 if s > 0 else 180, 'Canal') if u % 2 == 0 else None
-for i, (u, s) in enumerate(((-198, 1), (-172, -1), (-141, 1), (-88, 1), (-60, -1), (-38, 1), (2, -1), (30, -1), (62, 1), (95, -1), (120, 1), (142, 1), (180, -1))): at('Boat_Barge' if i % 4 == 2 else 'Boat_A', u, s * (3.4 if i % 4 == 2 else 4.0), -2.0 + (0 if i % 4 != 2 else -.15), U(-6, 6) + 180 * (i % 2), 'Canal', hide='Empty boats')
-for i in range(26): at(pick(['Fish_OrangeWhite', 'Fish_Blue']), -45 + U(-6, 6) if i < 9 else U(-220, 210), U(-3.5, 3.5), U(-3.2, -2.3), U(0, 360), 'Canal', s=U(.8, 1.3))
+    for u in range(-238, 240, 23): at('MooringPost', u + 4 * s, s * 5.15, 0, 0, 'Canal'); at('SewerOutfall', u + 9, s * 5.05, -.95, 0 if s > 0 else 180, 'Canal') if u % 2 == 0 else None
+for i, (u, s) in enumerate(((-198, 1), (-172, -1), (-141, 1), (-88, 1), (-60, -1), (-38, 1), (2, -1), (30, -1), (62, 1), (95, -1), (120, 1), (142, 1), (180, -1), (199, 1), (218, -1), (-226, -1))): at('Boat_Barge' if i % 4 == 2 else 'Boat_A', u, s * (3.4 if i % 4 == 2 else 4.0), -2.0 + (0 if i % 4 != 2 else -.15), U(-6, 6) + 180 * (i % 2), 'Canal', hide='Empty boats')
+for i in range(26): at(pick(['Fish_OrangeWhite', 'Fish_Blue']), -45 + U(-6, 6) if i < 9 else U(-240, 238), U(-3.5, 3.5), U(-3.2, -2.3), U(0, 360), 'Canal', s=U(.8, 1.3))
 
 # ------------------------------------------------------------------ roof crossings over the avenues
 for h, a, k, t in CROSS:
@@ -89,6 +89,7 @@ for n, b in enumerate(ALL):
         for c in CL[nm]: b.add(c[0], x + c[1], -b.D / 2 - .72 + c[2], (.12 if quay else 0) + (c[4] if len(c) > 4 else 0), c[3], hide=hidet.get(nm))
     for l in b.k.get('lamp', []): b.add(pick(['Lamp_D', 'Lamp_E']), l[0], l[1] - .02, l[2] + .4, 0, 'Lamps')
     fa = b.k.get('fascia')
+    if not b.k.get('lamp') and (not fa or ware): b.add('Lamp_E', dx + (2.6 if ware else 1.15) * (1 if dx < b.W / 2 - 2.8 else -1), -b.D / 2 - .06, 2.9, 0, 'Lamps')   # no house without a light
     if fa and not ware:
         for q in (-1, 1): b.add('Lamp_E', q * (b.W / 2 - .3), -b.D / 2 - .06, 2.9, 0, 'Lamps')
     sg = b.tag.get('sign')
@@ -164,7 +165,7 @@ for b, r in RHN:                                                            # fo
     e = r.put('RoofHouse', rz=0, tries=300, use='roofhouse', col='Enterable', pad=.2)
     if e: RHOUSE.append((e, q))
 for b, r in RB:
-    if len(BUNK) < 9 and b.W >= 11 and b.row >= 1 and any(abs(abs(b.u - a) - 4.5 - b.W / 2) < .3 for a in AVENUES) and all(abs(b.u - q[0].u) + abs(b.v - q[0].v) > 75 for q in BUNK):
+    if len(BUNK) < 9 and b.W >= 11 and b.row >= 1 and any(abs(abs(b.u - a) - 4.5 - b.W / 2) < .3 for a in AVENUES) and all(abs(b.u - q[0].u) + abs(b.v - q[0].v) > 55 for q in BUNK):
         e = r.put('Bunker_Construction', side='edge', tries=200, col='STATE_Bunkers_Construction')
         if e: put('Bunker_Finished', *e['loc'], e['rot'][2], 'STATE_Bunkers_Finished'); BUNK.append((b, e))
 HT = {'WaterTank_A': 'Water tanks', 'WaterTank_B': 'Water tanks', 'Vent_A': 'Ventilation machinery', 'Vent_B': 'Ventilation machinery', 'Vent_C': 'Ventilation machinery', 'RoofMachine_A': 'Raised machinery', 'RoofMachine_B': 'Raised machinery', 'RoofMachine_C': 'Raised machinery', 'RoofShed': 'Storage sheds', 'RoofGarden_A': 'Rooftop gardens', 'RoofGarden_B': 'Rooftop gardens', 'Laundry_A': 'Hanging laundry', 'Laundry_B': 'Hanging laundry', 'Laundry_C': 'Hanging laundry', 'Statue_Lion': 'Stone decorations', 'Gargoyle': 'Stone decorations', 'Scaffold_Bay': 'Scaffolding',

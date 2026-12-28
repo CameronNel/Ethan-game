@@ -7,25 +7,25 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); ROOT = os.path.dirname(HERE); TMP = os.environ.get('D5_TMP', '/tmp'); PX, N = .25, 2000
 from d5.plan import *
 BANDS = [0, .3, .6, .9, 1.2, 1.5, 1.8]
-if sys.argv[1] == 'render':
+if sys.argv[1] in ('render', 'down', 'up'):                                # 'down' and 'up' are the two halves of 'render', so they can run side by side
     import bpy
-    bpy.ops.wm.open_mainfile(filepath=f'{ROOT}/Blender/D5_Map.blend'); sc = bpy.data.scenes['D5_Daylight']; bpy.data.scenes.remove(bpy.data.scenes['D5_GoldenHour'])
+    bpy.ops.wm.open_mainfile(filepath=f'{ROOT}/Blender/D5_Map.blend'); sc = bpy.data.scenes['D5_Sunny_24h']; [bpy.data.scenes.remove(s) for s in list(bpy.data.scenes) if s != sc]; bpy.data.collections['VOL_CanalSwim'].hide_render = True; [o.modifiers.clear() for o in sc.objects if o.modifiers]
     for c in ('Airships', 'Backdrop', 'FX', 'Decals'): bpy.data.collections[c].hide_render = True
     for o in bpy.data.collections['Canal'].objects: o.hide_render = o.name == 'SM_CanalWater'
     cam = sc.camera; cam.rotation_euler = (0, 0, 0); cam.data.type = 'ORTHO'; cam.data.ortho_scale = 500; cam.data.clip_start = .001; cam.data.clip_end = 400; vl = sc.view_layers[0]; vl.use_pass_position = True; vl.use_pass_normal = True; vl.use_pass_mist = False; sc.compositing_node_group = None
     m = bpy.data.materials.new('flat'); vl.material_override = m; c = sc.cycles; c.samples = 1; c.use_denoising = False; c.max_bounces = 0; c.pixel_filter_type = 'BOX'; c.filter_width = .01; c.use_adaptive_sampling = False; sc.render.use_persistent_data = True
     sc.render.resolution_x = sc.render.resolution_y = N; f = sc.render.image_settings; f.media_type = 'MULTI_LAYER_IMAGE'; f.file_format = 'OPEN_EXR_MULTILAYER'; f.color_depth = '32'
-    for i, h in enumerate(BANDS): cam.location = (0, 0, h + 2.0); sc.render.filepath = f'{TMP}/slice{i}.exr'; bpy.ops.render.render(write_still=True)
+    for o in sc.objects:                                                     # doors are left out because the player opens them
+        if o.type == 'LIGHT' or (o.type == 'MESH' and o.data.name.startswith('SM_Door_')): o.hide_render = True
+    for i, h in enumerate(BANDS if sys.argv[1] != 'up' else []): cam.location = (0, 0, h + 2.0); sc.render.filepath = f'{TMP}/slice{i}.exr'; bpy.ops.render.render(write_still=True)
     # looking up: what is solid. Doors are left out because the player opens them
     g = bpy.data.materials.new('back'); g.use_nodes = True; t = g.node_tree; t.nodes.clear(); a, e, u = (t.nodes.new(k) for k in ('ShaderNodeNewGeometry', 'ShaderNodeEmission', 'ShaderNodeOutputMaterial')); t.links.new(a.outputs['Backfacing'], e.inputs['Color']); t.links.new(e.outputs[0], u.inputs[0]); vl.material_override = g; sc.world = None
-    for o in sc.objects:
-        if o.type == 'LIGHT' or (o.type == 'MESH' and o.data.name.startswith('SM_Door_')): o.hide_render = True
-    cam.rotation_euler = (math.pi, 0, 0)
-    for i, h in enumerate(BANDS): cam.location = (0, 0, h + .9); sc.render.filepath = f'{TMP}/up{i}.exr'; bpy.ops.render.render(write_still=True)
+    g.cycles.emission_sampling = 'NONE'; cam.rotation_euler = (math.pi, 0, 0)                 # not a light source: keeps memory and time down
+    for i, h in enumerate(BANDS if sys.argv[1] != 'down' else []): cam.location = (0, 0, h + .9); sc.render.filepath = f'{TMP}/up{i}.exr'; bpy.ops.render.render(write_still=True)
     print('SLICES'); sys.exit()
 import OpenEXR
 from scipy import ndimage
-yy, xx = np.mgrid[0:N, 0:N]; WX, WY = (xx + .5) * PX - 250, (yy + .5) * PX - 250; U_ = WX - 4 * np.sin(2 * PI * WY / 300); fd = 1 - np.clip((U_ - 150) / 65, 0, 1) ** 2 * (3 - 2 * np.clip((U_ - 150) / 65, 0, 1)); V_ = np.abs(WY - 8 * np.sin(2 * PI * U_ / 380) * fd)
+yy, xx = np.mgrid[0:N, 0:N]; WX, WY = (xx + .5) * PX - 250, (yy + .5) * PX - 250; U_ = WX - 4 * np.sin(2 * PI * WY / 300); fd = 1 - np.clip((U_ - 175) / 65, 0, 1) ** 2 * (3 - 2 * np.clip((U_ - 175) / 65, 0, 1)); V_ = np.abs(WY - 8 * np.sin(2 * PI * U_ / 380) * fd)
 hv = np.zeros((N, N))
 for j in range(6): t = np.clip((V_ - (28.25 + PERIOD * j) + 2.5) / 5, 0, 1); hv += .3 * t * t * (3 - 2 * t)
 band = np.clip(np.ceil(hv / .3 - .05), 0, 6).astype(int); Z = np.zeros((N, N), np.float32); NZ = Z.copy(); solid = np.zeros((N, N), bool)

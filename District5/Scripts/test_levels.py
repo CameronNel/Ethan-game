@@ -75,8 +75,8 @@ if only in ('', 'sites'):
     c = A('Old Master house'); check('Old Master house', (c[0] - 9, c[0] + 11, c[1] - 10, c[1] + 12), c, ['Training basement'], 9)
     b = next(b for b in D['buildings'] if 'ConfiscatedWarehouse' in b['id']); q = json.load(open(f"{ROOT}/Data/models/{b['model']}.json"))['sockets']['door']; a = math.radians(b['rz']); f = lambda x, y: (b['x'] + math.cos(a) * x - math.sin(a) * y, b['y'] + math.sin(a) * x + math.cos(a) * y, b['z'])
     check('Confiscated-goods warehouse', (138, 176, -174, -136), f(q[0], q[1] - 2), ['point 1 of 4', 'point 2 of 4', 'point 3 of 4', 'point 4 of 4'], 12)
-    c = A('Approach point north'); check('Checkpoint wall north', (214, 246, -4, 84), c, ['battlement N', 'Metal distraction', 'Research room', 'north stair'], 33)
-    c = A('Approach point south'); check('Checkpoint wall south', (214, 246, -84, 4), c, ['battlement S', 'Research room', 'south stair'], 33)
+    c = A('Approach point north'); check('Checkpoint wall north', (239, 271, -4, 84), c, ['battlement N', 'Metal distraction', 'Research room', 'north stair'], 33)
+    c = A('Approach point south'); check('Checkpoint wall south', (239, 271, -84, 4), c, ['battlement S', 'Research room', 'south stair'], 33)
 if only in ('', 'stairs'):
     B = {b['id']: b for b in D['buildings']}
     for p in D['placements']:

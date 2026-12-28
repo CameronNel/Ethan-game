@@ -1,0 +1,55 @@
+set,asset,id,site,page,authors,licence,metres
+Ashlar,Medieval Blocks 03,medieval_blocks_03,Poly Haven,https://polyhaven.com/a/medieval_blocks_03,Rob Tuytel,CC0 1.0,2.0
+AshlarDark,Stone Wall 05,stone_wall_05,Poly Haven,https://polyhaven.com/a/stone_wall_05,Charlotte Baglioni,CC0 1.0,2.055
+AshlarWarm,Sandstone Blocks 05,sandstone_blocks_05,Poly Haven,https://polyhaven.com/a/sandstone_blocks_05,Rob Tuytel,CC0 1.0,3.0
+Bark,Bark Brown 02,bark_brown_02,Poly Haven,https://polyhaven.com/a/bark_brown_02,Rob Tuytel,CC0 1.0,1.0
+Brass,Metal008,Metal008,ambientCG,https://ambientcg.com/view?id=Metal008,Lennart Demes (ambientCG),CC0 1.0,
+Brick,Church Bricks 03,church_bricks_03,Poly Haven,https://polyhaven.com/a/church_bricks_03,Rob Tuytel,CC0 1.0,1.2
+BrickOchre,Brown Brick 02,brown_brick_02,Poly Haven,https://polyhaven.com/a/brown_brick_02,Rob Tuytel,CC0 1.0,1.0
+BrickRed,Red Bricks 04,red_bricks_04,Poly Haven,https://polyhaven.com/a/red_bricks_04,Rob Tuytel,CC0 1.0,2.5
+BrickSoot,Brick Wall 001,brick_wall_001,Poly Haven,https://polyhaven.com/a/brick_wall_001,Rob Tuytel; Dimitrios Savva,CC0 1.0,3.0
+CanalStone,Mossy Stone Wall,mossy_stone_wall,Poly Haven,https://polyhaven.com/a/mossy_stone_wall,Amal Kumar,CC0 1.0,2.0
+Canvas,Hessian 230,hessian_230,Poly Haven,https://polyhaven.com/a/hessian_230,colormass; Rico Cilliers,CC0 1.0,0.269
+Clay,Rust Coarse 01,rust_coarse_01,Poly Haven,https://polyhaven.com/a/rust_coarse_01,Dimitrios Savva; Rico Cilliers,CC0 1.0,2.2
+Cobble,Cobblestone Floor 07,cobblestone_floor_07,Poly Haven,https://polyhaven.com/a/cobblestone_floor_07,Rob Tuytel,CC0 1.0,2.0
+CobbleWarm,Cobblestone Floor 02,cobblestone_floor_02,Poly Haven,https://polyhaven.com/a/cobblestone_floor_02,Rob Tuytel,CC0 1.0,2.0
+Copper,Metal047B,Metal047B,ambientCG,https://ambientcg.com/view?id=Metal047B,Lennart Demes (ambientCG),CC0 1.0,
+Dirt,Brown Mud Leaves 01,brown_mud_leaves_01,Poly Haven,https://polyhaven.com/a/brown_mud_leaves_01,Rob Tuytel,CC0 1.0,1.3
+Fabric,Rough Linen,rough_linen,Poly Haven,https://polyhaven.com/a/rough_linen,colormass; Rico Cilliers,CC0 1.0,0.271
+Flagstone,Red Sandstone Pavement,red_sandstone_pavement,Poly Haven,https://polyhaven.com/a/red_sandstone_pavement,Amal Kumar,CC0 1.0,2.15
+Grass,Foliage001,Foliage001,ambientCG,https://ambientcg.com/view?id=Foliage001,Lennart Demes (ambientCG),CC0 1.0,
+Iron,Metal063,Metal063,ambientCG,https://ambientcg.com/view?id=Metal063,Lennart Demes (ambientCG),CC0 1.0,
+IronPlate,Metal Plate 02,metal_plate_02,Poly Haven,https://polyhaven.com/a/metal_plate_02,Rob Tuytel,CC0 1.0,2.0
+IronRusty,Metal053C,Metal053C,ambientCG,https://ambientcg.com/view?id=Metal053C,Lennart Demes (ambientCG),CC0 1.0,
+LeafAutumn,LeafSet030,LeafSet030,ambientCG,https://ambientcg.com/view?id=LeafSet030,Lennart Demes (ambientCG),CC0 1.0,
+LeafBeech,LeafSet024,LeafSet024,ambientCG,https://ambientcg.com/view?id=LeafSet024,Lennart Demes (ambientCG),CC0 1.0,
+LeafIvy,LeafSet017,LeafSet017,ambientCG,https://ambientcg.com/view?id=LeafSet017,Lennart Demes (ambientCG),CC0 1.0,
+Leather,Brown Leather,brown_leather,Poly Haven,https://polyhaven.com/a/brown_leather,Rob Tuytel,CC0 1.0,0.4
+Moss,Mossy Rock,mossy_rock,Poly Haven,https://polyhaven.com/a/mossy_rock,Rob Tuytel,CC0 1.0,3.0
+PaintPeel,Wood Peeling Paint Weathered,wood_peeling_paint_weathered,Poly Haven,https://polyhaven.com/a/wood_peeling_paint_weathered,Rob Tuytel; Dimitrios Savva,CC0 1.0,0.762
+Paver,Pavement 01,pavement_01,Poly Haven,https://polyhaven.com/a/pavement_01,Rob Tuytel,CC0 1.0,1.5
+Planks,Weathered Brown Planks,weathered_brown_planks,Poly Haven,https://polyhaven.com/a/weathered_brown_planks,Dimitrios Savva; Rico Cilliers,CC0 1.0,1.8
+PlanksPale,Old Planks 02,old_planks_02,Poly Haven,https://polyhaven.com/a/old_planks_02,Rob Tuytel,CC0 1.0,2.0
+Plaster,White Plaster 02,white_plaster_02,Poly Haven,https://polyhaven.com/a/white_plaster_02,Rob Tuytel,CC0 1.0,1.0
+PlasterBroken,Damaged Plaster,damaged_plaster,Poly Haven,https://polyhaven.com/a/damaged_plaster,Amal Kumar,CC0 1.0,1.85
+PlasterGrey,Plaster Grey 04,plaster_grey_04,Poly Haven,https://polyhaven.com/a/plaster_grey_04,Rob Tuytel,CC0 1.0,1.5
+PlasterOchre,Yellow Plaster,yellow_plaster,Poly Haven,https://polyhaven.com/a/yellow_plaster,Rob Tuytel,CC0 1.0,2.0
+PlasterRose,Red Plaster Weathered,red_plaster_weathered,Poly Haven,https://polyhaven.com/a/red_plaster_weathered,Amal Kumar,CC0 1.0,2.0
+PlasterSage,Grey Plaster,grey_plaster,Poly Haven,https://polyhaven.com/a/grey_plaster,Rob Tuytel,CC0 1.0,1.0
+Rubble,Rustic Stone Wall,rustic_stone_wall,Poly Haven,https://polyhaven.com/a/rustic_stone_wall,Dimitrios Savva,CC0 1.0,1.52
+Rust,Rusty Metal 05,rusty_metal_05,Poly Haven,https://polyhaven.com/a/rusty_metal_05,Amal Kumar,CC0 1.0,1.25
+Slate,Roof Slates 02,roof_slates_02,Poly Haven,https://polyhaven.com/a/roof_slates_02,Rob Tuytel,CC0 1.0,3.0
+StainDark,Leaking001,Leaking001,ambientCG,https://ambientcg.com/view?id=Leaking001,Lennart Demes (ambientCG),CC0 1.0,
+StainDrip,Leaking003,Leaking003,ambientCG,https://ambientcg.com/view?id=Leaking003,Lennart Demes (ambientCG),CC0 1.0,
+StainFoot,Leaking008,Leaking008,ambientCG,https://ambientcg.com/view?id=Leaking008,Lennart Demes (ambientCG),CC0 1.0,
+StainMoss,Leaking009,Leaking009,ambientCG,https://ambientcg.com/view?id=Leaking009,Lennart Demes (ambientCG),CC0 1.0,
+StainRust,Leaking006,Leaking006,ambientCG,https://ambientcg.com/view?id=Leaking006,Lennart Demes (ambientCG),CC0 1.0,
+Steel,Metal055A,Metal055A,ambientCG,https://ambientcg.com/view?id=Metal055A,Lennart Demes (ambientCG),CC0 1.0,
+StoneRough,Rock Surface,rock_surface,Poly Haven,https://polyhaven.com/a/rock_surface,Amal Kumar,CC0 1.0,2.0
+StoneTile,Grey Roof Tiles 02,grey_roof_tiles_02,Poly Haven,https://polyhaven.com/a/grey_roof_tiles_02,Rob Tuytel,CC0 1.0,1.5
+TileClay,Clay Roof Tiles 03,clay_roof_tiles_03,Poly Haven,https://polyhaven.com/a/clay_roof_tiles_03,Amal Kumar,CC0 1.0,2.6
+Timber,Rough Wood,rough_wood,Poly Haven,https://polyhaven.com/a/rough_wood,Rob Tuytel,CC0 1.0,0.5
+Trim,Concrete Wall 003,concrete_wall_003,Poly Haven,https://polyhaven.com/a/concrete_wall_003,Dimitrios Savva; Rico Cilliers,CC0 1.0,3.0
+TrimDark,Concrete Wall 006,concrete_wall_006,Poly Haven,https://polyhaven.com/a/concrete_wall_006,Dario Barresi; Charlotte Baglioni,CC0 1.0,2.0
+Verdigris,Metal018,Metal018,ambientCG,https://ambientcg.com/view?id=Metal018,Lennart Demes (ambientCG),CC0 1.0,
+Wood,Wood Table Worn,wood_table_worn,Poly Haven,https://polyhaven.com/a/wood_table_worn,Dimitrios Savva; Rico Cilliers,CC0 1.0,0.55

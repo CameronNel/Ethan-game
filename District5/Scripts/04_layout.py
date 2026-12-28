@@ -90,6 +90,7 @@ CROSS = []
 for h, a, ks in ((N, -130, (4, 7, 10)), (S_, -130, (1, 4, 7, 10)), (N, -10, (5, 8, 11)), (S_, -10, (2, 5, 8, 11)), (N, 110, (1, 4, 7, 10)), (S_, 110, (1, 4))):
     for j, k in enumerate(ks): edge(h, k, a, -1); edge(h, k, a, 1); CROSS.append((h, a, k, 'arch' if (j + AVENUES.index(a)) % 2 == 0 else 'gantry'))
 pin(N, 1, -118, 'Bld_A08'); pin(N, 1, -140, 'Bld_A01')                        # the big jump of the opening race: flat decks, 0.8 m drop to the west
+pin(N, 0, -146.10, 'Bld_A04')                                               # level step from the quay row up to the race's landing roof
 VIAD = (-96.0, 82.0)
 for u in VIAD:
     for h in (N, S_): pin(h, 0, u, 'Bld_A04' if h > 0 else 'Bld_A01')
@@ -123,6 +124,7 @@ for h, k in order:
                 x = a + (1.1 + g if lp else 0)
                 for j in range(0, len(gs) - 1, 2): q = rnd.uniform(-1, 1) * max(0, min(gs[j] - .95, 2.9 - gs[j])); gs[j] += q; gs[j + 1] -= q
                 for j, w in enumerate(ws):
+                    if k == ROWS - 1 and max(abs(warp(x + q, h * f)[1]) for q in (0, w)) > SIDE - 4.4: x += w + (gs[j] if j < len(gs) else 0); continue   # the wall is too close here: gardens instead
                     b = B(choose(w, x + w / 2, vc, fc), x + w / 2, vc, fc); b.tag = {}; b.row, b.half = k, h; x += w + (gs[j] if j < len(gs) else 0)
 
 
@@ -133,7 +135,7 @@ clinic = special('Story_Clinic', -217.5, 23.0, '-v', story='S06'); special('Bld_
 house = special('Landmark_ClockworkHouse', -21.0, 54.6, '+u', 'Landmarks'); tower = special('Landmark_ClockTower', -.6, 52.6, '-v', 'Landmarks')
 for u, v, f, t, sign, hs, use in ((-61.25, 21, '+u', 'B', 'Chandler', 'Key', 'Lamps'), (-61.25, 35.7, '+u', 'D', 'Pipewright', 'Gear', 'Gears'), (21.5, 21, '-u', 'D', 'TinkerAndSpring', 'Gear', 'Gears'), (21.5, 35.7, '-u', 'B', 'Cooper', 'Key', 'Goods')): special('Enter_Shop_' + t, u, v, f, 'Enterable', use='shop', sign=sign, hang=hs, goods=use)
 smug = special('Story_SmugglerWarehouse', 128.0, -158, '+v', story='S23'); conf = special('Story_ConfiscatedWarehouse', 156.0, -159, '+v', story='S23'); depot = special('Story_CollectionDepot', 183.0, -157, '+v', story='S25')
-for u, v, f, t in ((207.0, -158, '+v', 'B'), (127, -182, '-v', 'A'), (152, -183, '-v', 'B'), (177, -182, '-v', 'A'), (202, -183, '-v', 'B'), (125.5, -209, '+v', 'B'), (150.5, -208, '+v', 'A'), (175.5, -209, '+v', 'B'), (200.5, -208, '+v', 'A')): special('Bld_Warehouse_' + t, u, v, f, 'Buildings')
+for u, v, f, t in ((207.0, -158, '+v', 'B'), (232.0, -157, '+v', 'A'), (227, -182, '-v', 'A'), (225.5, -209, '+v', 'B'), (135.0, -233, '+v', 'A'), (161.0, -232.5, '+v', 'B'), (187.0, -230.5, '+v', 'A'), (212.0, -230.5, '+v', 'B'), (127, -182, '-v', 'A'), (152, -183, '-v', 'B'), (177, -182, '-v', 'A'), (202, -183, '-v', 'B'), (125.5, -209, '+v', 'B'), (150.5, -208, '+v', 'A'), (175.5, -209, '+v', 'B'), (200.5, -208, '+v', 'A')): special('Bld_Warehouse_' + t, u, v, f, 'Buildings')
 
 
 # second pass: with every neighbour known, swap any terrace that would leave a roof more than a jump away

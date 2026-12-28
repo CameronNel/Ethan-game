@@ -6,7 +6,7 @@ from d5.core import *
 import d5.core_tiles
 import importlib
 from d5.registry import ASSETS
-for m in ('buildings', 'props', 'infra', 'story', 'interior', 'decals'):
+for m in ('buildings', 'props', 'infra', 'story', 'interior', 'decals', 'extras'):
     if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'd5', m + '.py')):
         importlib.import_module('d5.' + m)
 
